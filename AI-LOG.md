@@ -17,3 +17,5 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 | 11 | En küçük bileşenleri ayır | On atom mevcut formlarda, yorumlarda ve hata durumlarında kullanıldı. Molecule'ler için store ve API bağımlılıkları kontrol edildi. |
 | 12 | Firebase için örnek hesap hazırla | Emülatöre özel seed komutu kullanıcı, adres ve sipariş üretir. Test bilgileri .invalid adresli örnek hesaba aittir. |
 | 13 | Üç farklı ekran boyutunda ana akışı dene | 390, 768 ve 1440 pikselde ana görünüm, mobil menü, arama, ürün, sepet, ödeme ve sipariş onayı tarayıcı testiyle kontrol edildi. |
+| 14 | Firebase kurallarını yerel ortamda doğrula | Kaynak projeyle çakışan portlar ayrıldı. Örnek veri komutu tekrar çalıştırıldı. İkinci hesabın başka kullanıcıya ait siparişi okuması ve sepeti değiştirmesi Firestore kurallarıyla engellendi. |
+| 15 | Kısa rapor ve demo hazırla | Bir sayfalık PDF görsel olarak kontrol edildi. Ekran kaydı kaynak yerel proje ile yeni Nuxt sürümünü karşılaştırıyor ve simüle sipariş akışını gösteriyor. |

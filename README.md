@@ -15,7 +15,7 @@ npm run api
 
 ### Yerel hesap ve örnek sipariş
 
-1. Java 21 veya daha yenisiyle `npm run emulators` çalıştırın. Auth ve Firestore sırasıyla 9099 ve 8080 numaralı yerel portları kullanır.
+1. Java 21 veya daha yenisiyle `npm run emulators` çalıştırın. Auth ve Firestore sırasıyla 9199 ve 8180 numaralı yerel portları kullanır.
 2. `.env` içinde `NUXT_PUBLIC_FIREBASE_EMULATORS=true` ayarlayıp Nuxt'u yeniden başlatın.
 3. `npm run seed:firebase` ile örnek kullanıcı, adres ve sipariş oluşturun.
 4. `/giris` sayfasında `taraftar@example.invalid` ve `KartalDemo-2026` değerleriyle yerel hesaba girin. Örnek sipariş `/hesabim/siparisler/ornek-siparis` adresindedir.
@@ -52,10 +52,12 @@ npm run generate
 npm run test:browser
 ```
 
-Katalog senaryoları için Express açık olmalıdır. Tarayıcı testi Google Chrome ve çalışan Nuxt adresi kullanır. Gerektiğinde `CHROME_PATH` ve `KARTAL_URL` ortam değişkenlerini ayarlayın. Üretim SSR çıktısı `node .output/server/index.mjs` ile açılır. `generate` statik dosyaları `.output/public` içine yazar. Değişken katalog sonuçları için SSR çıktısı ve Express servisi birlikte çalıştırılır.
+Katalog senaryoları için Express açık olmalıdır. Tarayıcı testi Google Chrome ve çalışan Nuxt adresi kullanır. Emülatörler ve örnek hesap hazırken `npm run test:firebase` ile kullanıcı izolasyonunu, `KARTAL_FIREBASE=true` ile tarayıcı testinde giriş, sipariş ve adres ekranlarını da doğrulayabilirsiniz. Gerektiğinde `CHROME_PATH` ve `KARTAL_URL` ortam değişkenlerini ayarlayın. Üretim SSR çıktısı `node .output/server/index.mjs` ile açılır. `generate` statik dosyaları `.output/public` içine yazar. Değişken katalog sonuçları için SSR çıktısı ve Express servisi birlikte çalıştırılır.
 
 ## Teslim kapsamı
 
 Önceki projenin gezinme yapısı, sepeti ve ana sayfa yerleşimi korunarak görseller, marka adları ve katalog verileri örnek içerikle uyarlanmıştır. Canlı mağazanın tüm sayfalarının envanteri ve piksel karşılaştırması kapsam dışındadır. Öğretim üyesi onayı, uzak depo erişimi ve sözlü savunma kullanıcı tarafından tamamlanır.
+
+[Demo videosu](docs/demo-video.mp4) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
 
 [İlerleme ve doğrulama](PROJECT_PROGRESS.md) · [Yönerge kontrolü](REQUIREMENTS_CHECKLIST.md) · [Yapay zekâ günlüğü](AI-LOG.md)

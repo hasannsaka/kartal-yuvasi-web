@@ -15,4 +15,6 @@ Mevcut Nuxt çalışma kopyası yeni klasöre alındı. Kaynak çalışma kopyas
 - `npm ci` kurulumuyla yerel bağımlılıklar yeniden kuruldu.
 - Test paketi Express uçlarını, tutarlı hata kodlarını, fiyat filtresini, sayfalamayı, indirim ve hediye paketi hesabını, favorileri ve forma numarasını kapsar.
 - Chrome testi 390, 768 ve 1440 pikselde çalıştırıldı. Mobil menü, hızlı önizleme, arama, ürün, sepet, ödeme ve sipariş onayı denendi. Hidrasyon hataları, işlenmemiş istisnalar ve eksik görseller kontrol edildi.
+- `nuxt build` ve `nuxt generate` tamamlandı. Statik çıktı ana sayfayı ve bilgi sayfalarını içeriyor.
+- Firebase örnek veri komutu iki kez çalıştırıldı. Chrome'da örnek hesabın girişi, sipariş detayı ve adres ekranı açıldı. Örnek siparişin kullanıcı tarafından okunması ve diğer kullanıcının sipariş okuma ile sepet yazma girişimlerinin reddedilmesi emülatörde doğrulandı.
 - Öğretim üyesi onayı, dış depo erişimi ve sözlü savunma kullanıcıya aittir.
