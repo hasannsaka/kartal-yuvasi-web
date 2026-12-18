@@ -171,7 +171,7 @@ const print = computed(() => props.product.jerseyVariantId && personalize.value 
 }
 
 .personalization-toggle input { width: 17px; height: 17px; margin: 0; accent-color: #222; }
-.new-product { color: #245486; font-size: 14px; }
+.new-product { color: #222529; font-size: 14px; }
 
 .detail-print-controls {
   display: flex;

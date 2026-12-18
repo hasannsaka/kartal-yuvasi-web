@@ -38,7 +38,7 @@ function dismissMenu() {
 
 <style scoped>
 .ceremony-header { position: relative; z-index: 1; display: flex; align-items: center; gap: clamp(28px, 7.6vw, 110px); min-height: 89px; padding: 8px clamp(12px, 4.15vw, 60px); background: #090909; color: white; font-family: 'DM Sans', Arial, sans-serif; }
-.ceremony-header :deep(.brand-logo img) { width: clamp(108px, 15vw, 214px); }
+.ceremony-header :deep(.brand-logo) { width: clamp(108px, 15vw, 214px); }
 nav { display: flex; flex-wrap: wrap; gap: 4px clamp(12px, 2vw, 26px); font-size: 14px; font-weight: 600; line-height: 16.8px; text-transform: uppercase; }
 nav a { color: inherit; }
 nav a[aria-current], nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
@@ -48,7 +48,7 @@ button { position: relative; flex: none; display: grid; place-items: center; wid
 button span { position: absolute; top: 3px; right: 2px; min-width: 16px; padding: 0 3px; border-radius: 12px; background: #b32332; font-size: 11px; }
 @media (max-width: 600px) {
   .ceremony-header { min-height: 70px; gap: 12px; padding-inline: 8px 20px; }
-  .ceremony-header :deep(.brand-logo img) { width: clamp(124px, 52vw, 200px); }
+  .ceremony-header :deep(.brand-logo) { width: clamp(124px, 52vw, 200px); }
   nav { display: none; position: absolute; inset: 100% 0 auto; min-height: calc(100dvh - 70px); padding-top: clamp(22px, 14vh, 118px); background: #090909; }
   nav.is-open { display: grid; align-content: start; justify-items: center; gap: 12px; }
   nav a { padding: 0 20px; font-family: 'Inter Tight', Arial, sans-serif; font-size: clamp(22px, 7.2vw, 28px); line-height: 40px; }

@@ -10,8 +10,13 @@ defineProps<{ onDark?: boolean }>()
 </template>
 
 <style scoped>
-.brand-logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -.035em; white-space: nowrap; font-size: clamp(17px, 2vw, 26px); }
-.brand-logo img { width: 38px; height: 38px; border-radius: 8px; object-fit: contain; }
+.brand-logo { display: inline-flex; align-items: center; gap: 9px; width: 205px; min-height: 40px; font-weight: 700; letter-spacing: -.025em; white-space: nowrap; font-size: 27px; line-height: 1; }
+.brand-logo img { width: 40px; height: 40px; flex: none; object-fit: contain; }
 .brand-logo--on-dark { color: white; }
-.brand-logo b { font-weight: 400; }
+.brand-logo b { font-weight: 600; }
+.brand-logo--on-dark img { filter: invert(1); }
+@media (max-width: 768px) {
+  .brand-logo { width: 112px; min-height: 22px; gap: 5px; font-size: 14px; }
+  .brand-logo img { width: 22px; height: 22px; }
+}
 </style>

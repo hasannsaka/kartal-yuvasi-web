@@ -92,7 +92,7 @@ function openFilters() {
     <ul v-if="products.length" class="catalog-products" :class="{ 'wide-products': columns === 2 }">
       <li v-for="product in products" :key="product.id">
         <ProductCard :product="product" listing />
-        <button class="quick-preview-button" type="button" @click="catalog.showPreview(product)">
+        <button class="quick-preview-button" type="button" :aria-label="product.name + ' hızlı önizleme'" @click="catalog.showPreview(product)">
           Hızlı önizleme
         </button>
       </li>
@@ -299,5 +299,8 @@ function openFilters() {
     cursor: pointer;
   }
 }
-.quick-preview-button { width: 100%; min-height: 34px; margin-top: 4px; border: 1px solid var(--control-border); background: var(--color-surface, #fff); color: inherit; }
+.catalog-products > li { position: relative; }
+.quick-preview-button { position: absolute; z-index: 1; top: 6px; right: 6px; min-height: 36px; padding: 4px 10px; border: 1px solid var(--control-border); background: white; color: var(--color-black); font-size: 13px; }
+.quick-preview-button:hover { border-color: var(--color-black); }
+.quick-preview-button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 </style>

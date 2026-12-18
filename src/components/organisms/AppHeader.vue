@@ -321,7 +321,7 @@ onUnmounted(() => compactHeader?.removeEventListener('change', closeNavigation))
 
 .menu-toggle,
 .submenu-toggle,
-.mobile-cart,
+.search-section :deep(.mobile-cart),
 .mobile-account-link,
 .mobile-links {
   display: none;
@@ -431,7 +431,7 @@ onUnmounted(() => compactHeader?.removeEventListener('change', closeNavigation))
   .logo-section { justify-content: flex-start; }
   .logo-section :deep(img) { max-width: 112px; }
   .search-section { gap: 8px; }
-  .mobile-cart { display: flex; }
+  .search-section :deep(.mobile-cart) { display: flex; }
   .menu-overlay { background: rgb(0 0 0 / 34%); }
   .main-nav { right: auto; width: min(300px, calc(100% - 48px)); max-height: calc(100dvh - var(--header-mobile-height)); }
   .mobile-account-link { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 16px; border: 0; background: var(--color-gray-100); color: inherit; font-weight: 700; }

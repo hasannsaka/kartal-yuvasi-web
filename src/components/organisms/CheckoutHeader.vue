@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { defineAsyncComponent, nextTick, ref, watch } from 'vue'
+import BaseLogo from '../atoms/BaseLogo.vue'
 import BaseIcon from '../atoms/BaseIcon.vue'
 const route = useRoute()
 const AccountPanel = defineAsyncComponent(() => import('./AccountPanel.vue'))
@@ -18,19 +19,13 @@ const steps = [
   { name: 'checkout-delivery', icon: 'checkout-building', label: 'Teslimat ve Ödeme' },
   { name: 'checkout-summary', icon: 'checkout-summary', label: 'Sipariş Özeti' }
 ]
-const activeStep = (step: typeof steps[number]) => route.name === step.name || (step.name === 'checkout-delivery' && route.name === 'checkout-payment')
+const activeStep = (step: typeof steps[number]) => route.name === step.name || (step.name === 'checkout-delivery' && ['checkout-payment', 'checkout-shipping'].includes(String(route.name)))
 </script>
 
 <template>
   <header class="checkout-header">
 
-    <RouterLink to="/">
-      <img
-        src="/images/studio/mark.png"
-        alt="Kartal Atölye"
-        class="logo"
-      />
-    </RouterLink>
+    <BaseLogo class="checkout-brand" />
 
     <nav class="steps" aria-label="Alışveriş adımları">
       <RouterLink
@@ -61,9 +56,8 @@ const activeStep = (step: typeof steps[number]) => route.name === step.name || (
   background: white;
 }
 
-.logo {
-  width: 170px;
-}
+.checkout-brand { width: min(170px, 100%); min-height: 36px; font-size: 21px; }
+.checkout-brand :deep(img) { width: 34px; height: 34px; }
 
 .steps {
   display: flex;
@@ -114,7 +108,7 @@ const activeStep = (step: typeof steps[number]) => route.name === step.name || (
   }
 
   .checkout-header > :first-child, .checkout-header .account { min-height: 75px; display: flex; align-items: center; }
-  .checkout-header > :first-child { padding-inline-start: clamp(12px, 9vw, 56px); }
+  .checkout-header > :first-child { box-sizing: content-box; padding-inline-start: clamp(12px, 9vw, 56px); }
   .checkout-header .account { padding-inline-end: clamp(12px, 6vw, 32px); }
   .steps {
     order: 3;

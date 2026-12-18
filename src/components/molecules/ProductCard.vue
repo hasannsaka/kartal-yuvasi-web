@@ -196,7 +196,7 @@ function requestHover(event: PointerEvent) {
 }
 
 .new-label {
-  color: #164777;
+  color: #222529;
 }
 
 @media (max-width: 600px) {

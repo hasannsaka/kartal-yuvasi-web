@@ -22,7 +22,7 @@ async function leave() {
 <style scoped>
 .account-navigation { display: flex; flex-direction: column; align-self: start; border: 1px solid var(--color-border); }
 .account-navigation a { display: flex; align-items: center; padding: 10px 12px; min-height: 44px; }
-.account-navigation a[aria-current] { background: #e7f2ec; font-weight: 700; }
+.account-navigation a[aria-current] { background: #eeeeee; font-weight: 700; }
 @media (max-width: 768px) {
   .account-navigation { flex-direction: row; overflow: auto; white-space: nowrap; }
 }

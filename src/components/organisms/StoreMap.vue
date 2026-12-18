@@ -176,7 +176,7 @@ function drawLabels(ctx: CanvasRenderingContext2D, project: Project, width: numb
   ctx.lineJoin = 'round'
   ctx.lineWidth = 3
   ctx.strokeStyle = '#fff'
-  ctx.fillStyle = '#394650'
+  ctx.fillStyle = '#393939'
   for (const { name, coordinate } of labels.value) {
     const [x, anchor] = project(coordinate)
     const y = anchor + 26
@@ -200,7 +200,7 @@ function draw() {
   const ctx = target.getContext('2d')
   if (!ctx) return
   ctx.scale(scale, scale)
-  ctx.fillStyle = '#dce9ee'
+  ctx.fillStyle = '#e2e2e2'
   ctx.fillRect(0, 0, width, height)
   const project = projector.value
   const areas: MapArea[] = [...geography.areas, ...regions.areas]
@@ -214,9 +214,9 @@ function draw() {
         ctx.closePath()
       }
     }
-    ctx.fillStyle = area.city ? area.city === props.city ? '#f8e9d1' : '#f5ede2' : area.code === 'TUR' ? '#f8f4ec' : '#ebeae4'
+    ctx.fillStyle = area.city ? area.city === props.city ? '#e9d2d5' : '#f1eded' : area.code === 'TUR' ? '#f8f8f8' : '#eaeaea'
     ctx.fill('evenodd')
-    ctx.strokeStyle = area.city ? '#c2ae9d' : '#9fa9a9'
+    ctx.strokeStyle = area.city ? '#aeaeae' : '#aaaaaa'
     ctx.lineWidth = area.city ? .65 : 1
     ctx.stroke()
   }
@@ -286,13 +286,13 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .store-map { min-width: 0; margin: 0; }
-.map-viewport { position: relative; isolation: isolate; height: clamp(340px, 44vw, 660px); border: 1px solid var(--color-border); overflow: hidden; background: #dce9ee; touch-action: none; cursor: grab; }
+.map-viewport { position: relative; isolation: isolate; height: clamp(340px, 44vw, 660px); border: 1px solid var(--color-border); overflow: hidden; background: #e2e2e2; touch-action: none; cursor: grab; }
 .map-viewport:fullscreen, .map-viewport.expanded { width: 100%; height: 100%; }
 .map-viewport.expanded { position: fixed; inset: 0; z-index: 100; }
 .map-viewport:active { cursor: grabbing; }
 canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .store-pin { position: absolute; display: inline-flex; align-items: center; justify-content: center; transform: translate(-50%, -50%); width: 32px; height: 32px; padding: 0; border: 1px solid #333; border-radius: 50%; background: #fff; color: #222; box-shadow: 0 2px 5px #0003; font: inherit; }
-.store-pin.cluster { background: #243b48; color: #fff; border: 2px solid #fff; font-weight: var(--font-weight-bold); }
+.store-pin.cluster { background: #303030; color: #fff; border: 2px solid #fff; font-weight: var(--font-weight-bold); }
 .store-pin:hover, .store-pin.selected { z-index: 1; background: var(--color-action); color: #fff; }
 .map-buttons { position: absolute; z-index: 2; right: 10px; bottom: 32px; display: grid; gap: 2px; }
 .map-buttons button { display: grid; place-items: center; width: 42px; height: 42px; padding: 0; border: 1px solid #777; background: #fff; font-size: 22px; }

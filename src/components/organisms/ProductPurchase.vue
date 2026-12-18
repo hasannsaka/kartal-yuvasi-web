@@ -221,7 +221,7 @@ function requestAdd() {
 }
 
 .size-options input:focus-visible + span {
-  outline: 2px solid #26577a;
+  outline: 2px solid #444444;
   outline-offset: 2px;
 }
 
@@ -283,9 +283,9 @@ function requestAdd() {
   padding: 10px 12px;
   font-size: 14px;
   font-weight: 700;
-  border-inline-start: 3px solid #256240;
+  border-inline-start: 3px solid #222529;
   background: #edf7f0;
-  color: #20472f;
+  color: #222529;
 }
 .purchase-success a { text-decoration: underline; }
 

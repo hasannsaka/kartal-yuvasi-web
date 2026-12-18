@@ -14,7 +14,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <NuxtLoadingIndicator color="#176a50" />
+  <NuxtLoadingIndicator color="#d4001a" />
   <NuxtLayout :name="route.meta.layout ?? false"><NuxtPage /></NuxtLayout>
   <QuickPreview />
   <p v-if="ui.toast" class="market-toast" role="status">{{ ui.toast }}</p>

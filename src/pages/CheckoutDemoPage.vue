@@ -58,7 +58,7 @@ async function complete() {
 <template>
     <div class="checkout-demo">
       <h1>{{ title }}</h1>
-      <DemoNotice>Ödeme, kargo ve stok eğitim amaçlı simüle edilir. Kart bilgisi gerekmez.</DemoNotice>
+      <DemoNotice>Bu işlem için kart bilgisi gerekmez.</DemoNotice>
       <section v-if="isSummary && checkout.order" class="market-panel">
         <h2>Siparişiniz onaylandı</h2>
         <p role="status">{{ checkout.order.id }}</p>
@@ -90,14 +90,14 @@ async function complete() {
             </label>
             <button class="market-button">Sipariş özetine geç</button>
           </form>
-          <form v-else class="market-form" novalidate @submit.prevent="next">
-            <label v-if="savedAddresses.length">Kayıtlı adres
+          <form v-else class="market-form address-fields" novalidate @submit.prevent="next">
+            <label v-if="savedAddresses.length" class="address-wide">Kayıtlı adres
               <select v-model="selected"><option value="">Yeni adres</option><option v-for="item in savedAddresses" :key="item.id" :value="item.id">{{ item.label }}</option></select>
             </label>
             <label>Alıcı<input v-model.trim="checkout.address.name" maxlength="80" required></label>
             <label>İl<input v-model.trim="checkout.address.city" maxlength="60" required></label>
             <label>İlçe<input v-model.trim="checkout.address.district" maxlength="60" required></label>
-            <label>Açık adres<textarea v-model.trim="checkout.address.line" maxlength="300" required /></label>
+            <label class="address-wide">Açık adres<textarea v-model.trim="checkout.address.line" maxlength="300" required /></label>
             <label>Posta kodu<input v-model.trim="checkout.address.postalCode" inputmode="numeric" maxlength="5" required></label>
             <label>Örnek kargo
               <select v-model="checkout.shipping"><option value="standard">Standart · ücretsiz</option><option value="express">Hızlı · 79 TL</option></select>
@@ -119,5 +119,9 @@ async function complete() {
 <style scoped>
 .checkout-demo { max-width: 1100px; margin: 0 auto; padding: 24px 16px 56px; }
 .checkout-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; }
+.checkout-demo > h1 { margin: 0 0 14px; }
+.checkout-grid > .market-panel { margin-block: 0; }
+.address-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.address-wide, .address-fields > button { grid-column: 1 / -1; }
 @media (max-width: 650px) { .checkout-grid { grid-template-columns: minmax(0, 1fr); } }
 </style>
