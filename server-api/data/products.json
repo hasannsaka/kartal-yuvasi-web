@@ -1,0 +1,7618 @@
+[
+  {
+    "id": "erkek-home",
+    "code": "KA-0001",
+    "slug": "erkek-ic-saha-forma-ka-0001",
+    "name": "Erkek İç Saha Forma",
+    "brand": "Kıyı Spor",
+    "price": 1850,
+    "description": "Kıyı Spor tarafından kurgulanan erkek i̇ç saha forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": false,
+    "oldPrice": 619,
+    "gender": "Erkek",
+    "jerseyVariantId": "home",
+    "variantOptions": [
+      {
+        "id": "erkek-home",
+        "slug": "erkek-ic-saha-forma-ka-0001",
+        "color": "Fildişi",
+        "image": "/images/studio/piece-0.webp"
+      },
+      {
+        "id": "erkek-away",
+        "slug": "erkek-deplasman-forma-ka-0002",
+        "color": "Çubuklu",
+        "image": "/images/studio/piece-1.webp"
+      },
+      {
+        "id": "erkek-third",
+        "slug": "erkek-alternatif-forma-ka-0003",
+        "color": "Kiremit",
+        "image": "/images/studio/piece-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "erkek-away",
+    "code": "KA-0002",
+    "slug": "erkek-deplasman-forma-ka-0002",
+    "name": "Erkek Deplasman Forma",
+    "brand": "Çamlık",
+    "price": 1850,
+    "description": "Çamlık tarafından kurgulanan erkek deplasman forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Çubuklu",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "gender": "Erkek",
+    "jerseyVariantId": "away",
+    "variantOptions": [
+      {
+        "id": "erkek-home",
+        "slug": "erkek-ic-saha-forma-ka-0001",
+        "color": "Fildişi",
+        "image": "/images/studio/piece-0.webp"
+      },
+      {
+        "id": "erkek-away",
+        "slug": "erkek-deplasman-forma-ka-0002",
+        "color": "Çubuklu",
+        "image": "/images/studio/piece-1.webp"
+      },
+      {
+        "id": "erkek-third",
+        "slug": "erkek-alternatif-forma-ka-0003",
+        "color": "Kiremit",
+        "image": "/images/studio/piece-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "erkek-third",
+    "code": "KA-0003",
+    "slug": "erkek-alternatif-forma-ka-0003",
+    "name": "Erkek Alternatif Forma",
+    "brand": "Saha 12",
+    "price": 1850,
+    "description": "Saha 12 tarafından kurgulanan erkek alternatif forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "gender": "Erkek",
+    "jerseyVariantId": "third",
+    "variantOptions": [
+      {
+        "id": "erkek-home",
+        "slug": "erkek-ic-saha-forma-ka-0001",
+        "color": "Fildişi",
+        "image": "/images/studio/piece-0.webp"
+      },
+      {
+        "id": "erkek-away",
+        "slug": "erkek-deplasman-forma-ka-0002",
+        "color": "Çubuklu",
+        "image": "/images/studio/piece-1.webp"
+      },
+      {
+        "id": "erkek-third",
+        "slug": "erkek-alternatif-forma-ka-0003",
+        "color": "Kiremit",
+        "image": "/images/studio/piece-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "cocuk-home",
+    "code": "KA-0004",
+    "slug": "cocuk-ic-saha-forma-ka-0004",
+    "name": "Çocuk İç Saha Forma",
+    "brand": "Duru Dokuma",
+    "price": 1450,
+    "description": "Duru Dokuma tarafından kurgulanan çocuk i̇ç saha forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "availableSizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "gender": "Çocuk",
+    "jerseyVariantId": "home",
+    "variantOptions": [
+      {
+        "id": "cocuk-home",
+        "slug": "cocuk-ic-saha-forma-ka-0004",
+        "color": "Fildişi",
+        "image": "/images/studio/piece-0.webp"
+      },
+      {
+        "id": "cocuk-away",
+        "slug": "cocuk-deplasman-forma-ka-0005",
+        "color": "Çubuklu",
+        "image": "/images/studio/piece-1.webp"
+      },
+      {
+        "id": "cocuk-third",
+        "slug": "cocuk-alternatif-forma-ka-0006",
+        "color": "Kiremit",
+        "image": "/images/studio/piece-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "cocuk-away",
+    "code": "KA-0005",
+    "slug": "cocuk-deplasman-forma-ka-0005",
+    "name": "Çocuk Deplasman Forma",
+    "brand": "Kuzey Parkur",
+    "price": 1450,
+    "description": "Kuzey Parkur tarafından kurgulanan çocuk deplasman forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Çubuklu",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "availableSizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "oldPrice": 919,
+    "gender": "Çocuk",
+    "jerseyVariantId": "away",
+    "variantOptions": [
+      {
+        "id": "cocuk-home",
+        "slug": "cocuk-ic-saha-forma-ka-0004",
+        "color": "Fildişi",
+        "image": "/images/studio/piece-0.webp"
+      },
+      {
+        "id": "cocuk-away",
+        "slug": "cocuk-deplasman-forma-ka-0005",
+        "color": "Çubuklu",
+        "image": "/images/studio/piece-1.webp"
+      },
+      {
+        "id": "cocuk-third",
+        "slug": "cocuk-alternatif-forma-ka-0006",
+        "color": "Kiremit",
+        "image": "/images/studio/piece-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "cocuk-third",
+    "code": "KA-0006",
+    "slug": "cocuk-alternatif-forma-ka-0006",
+    "name": "Çocuk Alternatif Forma",
+    "brand": "Eşik",
+    "price": 1450,
+    "description": "Eşik tarafından kurgulanan çocuk alternatif forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "availableSizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": false,
+    "gender": "Çocuk",
+    "jerseyVariantId": "third",
+    "variantOptions": [
+      {
+        "id": "cocuk-home",
+        "slug": "cocuk-ic-saha-forma-ka-0004",
+        "color": "Fildişi",
+        "image": "/images/studio/piece-0.webp"
+      },
+      {
+        "id": "cocuk-away",
+        "slug": "cocuk-deplasman-forma-ka-0005",
+        "color": "Çubuklu",
+        "image": "/images/studio/piece-1.webp"
+      },
+      {
+        "id": "cocuk-third",
+        "slug": "cocuk-alternatif-forma-ka-0006",
+        "color": "Kiremit",
+        "image": "/images/studio/piece-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "KA-0007",
+    "code": "KA-0007",
+    "slug": "parkur-forma-ka-0007",
+    "name": "Parkur Forma",
+    "brand": "Ada Atletik",
+    "price": 899,
+    "description": "Ada Atletik tarafından kurgulanan parkur forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0008",
+    "code": "KA-0008",
+    "slug": "parkur-forma-ka-0008",
+    "name": "Parkur Forma",
+    "brand": "Gün Işığı",
+    "price": 974,
+    "description": "Gün Işığı tarafından kurgulanan parkur forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0009",
+    "code": "KA-0009",
+    "slug": "parkur-forma-ka-0009",
+    "name": "Parkur Forma",
+    "brand": "Kıyı Spor",
+    "price": 1049,
+    "description": "Kıyı Spor tarafından kurgulanan parkur forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "oldPrice": 1219
+  },
+  {
+    "id": "KA-0010",
+    "code": "KA-0010",
+    "slug": "parkur-t-shirt-ka-0010",
+    "name": "Parkur T-shirt",
+    "brand": "Çamlık",
+    "price": 1124,
+    "description": "Çamlık tarafından kurgulanan parkur t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0011",
+    "code": "KA-0011",
+    "slug": "parkur-t-shirt-ka-0011",
+    "name": "Parkur T-shirt",
+    "brand": "Saha 12",
+    "price": 1199,
+    "description": "Saha 12 tarafından kurgulanan parkur t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0012",
+    "code": "KA-0012",
+    "slug": "parkur-sweatshirt-ka-0012",
+    "name": "Parkur Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1274,
+    "description": "Duru Dokuma tarafından kurgulanan parkur sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0013",
+    "code": "KA-0013",
+    "slug": "parkur-sweatshirt-ka-0013",
+    "name": "Parkur Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1349,
+    "description": "Kuzey Parkur tarafından kurgulanan parkur sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "oldPrice": 1519
+  },
+  {
+    "id": "KA-0014",
+    "code": "KA-0014",
+    "slug": "parkur-mont-ceket-ka-0014",
+    "name": "Parkur Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1424,
+    "description": "Eşik tarafından kurgulanan parkur mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0015",
+    "code": "KA-0015",
+    "slug": "parkur-sort-ka-0015",
+    "name": "Parkur Şort",
+    "brand": "Ada Atletik",
+    "price": 1499,
+    "description": "Ada Atletik tarafından kurgulanan parkur şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0016",
+    "code": "KA-0016",
+    "slug": "parkur-bebek-body-ka-0016",
+    "name": "Parkur Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1574,
+    "description": "Gün Işığı tarafından kurgulanan parkur bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": true
+  },
+  {
+    "id": "KA-0017",
+    "code": "KA-0017",
+    "slug": "gece-bere-ka-0017",
+    "name": "Gece Bere",
+    "brand": "Kıyı Spor",
+    "price": 473,
+    "description": "Kıyı Spor tarafından kurgulanan gece bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": false,
+    "isNew": true,
+    "gift": true,
+    "oldPrice": 643
+  },
+  {
+    "id": "KA-0018",
+    "code": "KA-0018",
+    "slug": "gece-canta-ka-0018",
+    "name": "Gece Çanta",
+    "brand": "Çamlık",
+    "price": 548,
+    "description": "Çamlık tarafından kurgulanan gece çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": true
+  },
+  {
+    "id": "KA-0019",
+    "code": "KA-0019",
+    "slug": "gece-sapka-ka-0019",
+    "name": "Gece Şapka",
+    "brand": "Saha 12",
+    "price": 623,
+    "description": "Saha 12 tarafından kurgulanan gece şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": true
+  },
+  {
+    "id": "KA-0020",
+    "code": "KA-0020",
+    "slug": "gece-tek-alt-ka-0020",
+    "name": "Gece Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 698,
+    "description": "Duru Dokuma tarafından kurgulanan gece tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0021",
+    "code": "KA-0021",
+    "slug": "gece-canta-ka-0021",
+    "name": "Gece Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 773,
+    "description": "Kuzey Parkur tarafından kurgulanan gece çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": true,
+    "oldPrice": 943
+  },
+  {
+    "id": "KA-0022",
+    "code": "KA-0022",
+    "slug": "gece-atki-ka-0022",
+    "name": "Gece Atkı",
+    "brand": "Eşik",
+    "price": 848,
+    "description": "Eşik tarafından kurgulanan gece atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": true
+  },
+  {
+    "id": "KA-0023",
+    "code": "KA-0023",
+    "slug": "gece-forma-ka-0023",
+    "name": "Gece Forma",
+    "brand": "Ada Atletik",
+    "price": 923,
+    "description": "Ada Atletik tarafından kurgulanan gece forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0024",
+    "code": "KA-0024",
+    "slug": "gece-forma-ka-0024",
+    "name": "Gece Forma",
+    "brand": "Gün Işığı",
+    "price": 998,
+    "description": "Gün Işığı tarafından kurgulanan gece forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0025",
+    "code": "KA-0025",
+    "slug": "gece-forma-ka-0025",
+    "name": "Gece Forma",
+    "brand": "Kıyı Spor",
+    "price": 1073,
+    "description": "Kıyı Spor tarafından kurgulanan gece forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "oldPrice": 1243
+  },
+  {
+    "id": "KA-0026",
+    "code": "KA-0026",
+    "slug": "gece-t-shirt-ka-0026",
+    "name": "Gece T-shirt",
+    "brand": "Çamlık",
+    "price": 1148,
+    "description": "Çamlık tarafından kurgulanan gece t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0027",
+    "code": "KA-0027",
+    "slug": "gece-t-shirt-ka-0027",
+    "name": "Gece T-shirt",
+    "brand": "Saha 12",
+    "price": 1223,
+    "description": "Saha 12 tarafından kurgulanan gece t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0028",
+    "code": "KA-0028",
+    "slug": "gece-sweatshirt-ka-0028",
+    "name": "Gece Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1298,
+    "description": "Duru Dokuma tarafından kurgulanan gece sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0029",
+    "code": "KA-0029",
+    "slug": "gece-sweatshirt-ka-0029",
+    "name": "Gece Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1373,
+    "description": "Kuzey Parkur tarafından kurgulanan gece sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "oldPrice": 1543
+  },
+  {
+    "id": "KA-0030",
+    "code": "KA-0030",
+    "slug": "gece-mont-ceket-ka-0030",
+    "name": "Gece Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1448,
+    "description": "Eşik tarafından kurgulanan gece mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0031",
+    "code": "KA-0031",
+    "slug": "gece-sort-ka-0031",
+    "name": "Gece Şort",
+    "brand": "Ada Atletik",
+    "price": 1523,
+    "description": "Ada Atletik tarafından kurgulanan gece şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0032",
+    "code": "KA-0032",
+    "slug": "gece-bebek-body-ka-0032",
+    "name": "Gece Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1598,
+    "description": "Gün Işığı tarafından kurgulanan gece bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": true
+  },
+  {
+    "id": "KA-0033",
+    "code": "KA-0033",
+    "slug": "rota-bere-ka-0033",
+    "name": "Rota Bere",
+    "brand": "Kıyı Spor",
+    "price": 497,
+    "description": "Kıyı Spor tarafından kurgulanan rota bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": true,
+    "oldPrice": 667
+  },
+  {
+    "id": "KA-0034",
+    "code": "KA-0034",
+    "slug": "rota-canta-ka-0034",
+    "name": "Rota Çanta",
+    "brand": "Çamlık",
+    "price": 572,
+    "description": "Çamlık tarafından kurgulanan rota çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": true
+  },
+  {
+    "id": "KA-0035",
+    "code": "KA-0035",
+    "slug": "rota-sapka-ka-0035",
+    "name": "Rota Şapka",
+    "brand": "Saha 12",
+    "price": 647,
+    "description": "Saha 12 tarafından kurgulanan rota şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0036",
+    "code": "KA-0036",
+    "slug": "rota-tek-alt-ka-0036",
+    "name": "Rota Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 722,
+    "description": "Duru Dokuma tarafından kurgulanan rota tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0037",
+    "code": "KA-0037",
+    "slug": "rota-canta-ka-0037",
+    "name": "Rota Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 797,
+    "description": "Kuzey Parkur tarafından kurgulanan rota çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 967
+  },
+  {
+    "id": "KA-0038",
+    "code": "KA-0038",
+    "slug": "rota-atki-ka-0038",
+    "name": "Rota Atkı",
+    "brand": "Eşik",
+    "price": 872,
+    "description": "Eşik tarafından kurgulanan rota atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0039",
+    "code": "KA-0039",
+    "slug": "rota-forma-ka-0039",
+    "name": "Rota Forma",
+    "brand": "Ada Atletik",
+    "price": 947,
+    "description": "Ada Atletik tarafından kurgulanan rota forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0040",
+    "code": "KA-0040",
+    "slug": "rota-forma-ka-0040",
+    "name": "Rota Forma",
+    "brand": "Gün Işığı",
+    "price": 1022,
+    "description": "Gün Işığı tarafından kurgulanan rota forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0041",
+    "code": "KA-0041",
+    "slug": "rota-forma-ka-0041",
+    "name": "Rota Forma",
+    "brand": "Kıyı Spor",
+    "price": 1097,
+    "description": "Kıyı Spor tarafından kurgulanan rota forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1267
+  },
+  {
+    "id": "KA-0042",
+    "code": "KA-0042",
+    "slug": "rota-t-shirt-ka-0042",
+    "name": "Rota T-shirt",
+    "brand": "Çamlık",
+    "price": 1172,
+    "description": "Çamlık tarafından kurgulanan rota t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0043",
+    "code": "KA-0043",
+    "slug": "rota-t-shirt-ka-0043",
+    "name": "Rota T-shirt",
+    "brand": "Saha 12",
+    "price": 1247,
+    "description": "Saha 12 tarafından kurgulanan rota t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0044",
+    "code": "KA-0044",
+    "slug": "rota-sweatshirt-ka-0044",
+    "name": "Rota Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1322,
+    "description": "Duru Dokuma tarafından kurgulanan rota sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0045",
+    "code": "KA-0045",
+    "slug": "rota-sweatshirt-ka-0045",
+    "name": "Rota Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1397,
+    "description": "Kuzey Parkur tarafından kurgulanan rota sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1567
+  },
+  {
+    "id": "KA-0046",
+    "code": "KA-0046",
+    "slug": "rota-mont-ceket-ka-0046",
+    "name": "Rota Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1472,
+    "description": "Eşik tarafından kurgulanan rota mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0047",
+    "code": "KA-0047",
+    "slug": "rota-sort-ka-0047",
+    "name": "Rota Şort",
+    "brand": "Ada Atletik",
+    "price": 1547,
+    "description": "Ada Atletik tarafından kurgulanan rota şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0048",
+    "code": "KA-0048",
+    "slug": "rota-bebek-body-ka-0048",
+    "name": "Rota Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1622,
+    "description": "Gün Işığı tarafından kurgulanan rota bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0049",
+    "code": "KA-0049",
+    "slug": "sahil-bere-ka-0049",
+    "name": "Sahil Bere",
+    "brand": "Kıyı Spor",
+    "price": 521,
+    "description": "Kıyı Spor tarafından kurgulanan sahil bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 691
+  },
+  {
+    "id": "KA-0050",
+    "code": "KA-0050",
+    "slug": "sahil-canta-ka-0050",
+    "name": "Sahil Çanta",
+    "brand": "Çamlık",
+    "price": 596,
+    "description": "Çamlık tarafından kurgulanan sahil çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0051",
+    "code": "KA-0051",
+    "slug": "sahil-sapka-ka-0051",
+    "name": "Sahil Şapka",
+    "brand": "Saha 12",
+    "price": 671,
+    "description": "Saha 12 tarafından kurgulanan sahil şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0052",
+    "code": "KA-0052",
+    "slug": "sahil-tek-alt-ka-0052",
+    "name": "Sahil Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 746,
+    "description": "Duru Dokuma tarafından kurgulanan sahil tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0053",
+    "code": "KA-0053",
+    "slug": "sahil-canta-ka-0053",
+    "name": "Sahil Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 821,
+    "description": "Kuzey Parkur tarafından kurgulanan sahil çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 991
+  },
+  {
+    "id": "KA-0054",
+    "code": "KA-0054",
+    "slug": "sahil-atki-ka-0054",
+    "name": "Sahil Atkı",
+    "brand": "Eşik",
+    "price": 896,
+    "description": "Eşik tarafından kurgulanan sahil atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0055",
+    "code": "KA-0055",
+    "slug": "sahil-forma-ka-0055",
+    "name": "Sahil Forma",
+    "brand": "Ada Atletik",
+    "price": 971,
+    "description": "Ada Atletik tarafından kurgulanan sahil forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0056",
+    "code": "KA-0056",
+    "slug": "sahil-forma-ka-0056",
+    "name": "Sahil Forma",
+    "brand": "Gün Işığı",
+    "price": 1046,
+    "description": "Gün Işığı tarafından kurgulanan sahil forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0057",
+    "code": "KA-0057",
+    "slug": "sahil-forma-ka-0057",
+    "name": "Sahil Forma",
+    "brand": "Kıyı Spor",
+    "price": 1121,
+    "description": "Kıyı Spor tarafından kurgulanan sahil forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1291
+  },
+  {
+    "id": "KA-0058",
+    "code": "KA-0058",
+    "slug": "sahil-t-shirt-ka-0058",
+    "name": "Sahil T-shirt",
+    "brand": "Çamlık",
+    "price": 1196,
+    "description": "Çamlık tarafından kurgulanan sahil t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0059",
+    "code": "KA-0059",
+    "slug": "sahil-t-shirt-ka-0059",
+    "name": "Sahil T-shirt",
+    "brand": "Saha 12",
+    "price": 1271,
+    "description": "Saha 12 tarafından kurgulanan sahil t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0060",
+    "code": "KA-0060",
+    "slug": "sahil-sweatshirt-ka-0060",
+    "name": "Sahil Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1346,
+    "description": "Duru Dokuma tarafından kurgulanan sahil sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0061",
+    "code": "KA-0061",
+    "slug": "sahil-sweatshirt-ka-0061",
+    "name": "Sahil Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1421,
+    "description": "Kuzey Parkur tarafından kurgulanan sahil sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1591
+  },
+  {
+    "id": "KA-0062",
+    "code": "KA-0062",
+    "slug": "sahil-mont-ceket-ka-0062",
+    "name": "Sahil Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1496,
+    "description": "Eşik tarafından kurgulanan sahil mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0063",
+    "code": "KA-0063",
+    "slug": "sahil-sort-ka-0063",
+    "name": "Sahil Şort",
+    "brand": "Ada Atletik",
+    "price": 1571,
+    "description": "Ada Atletik tarafından kurgulanan sahil şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0064",
+    "code": "KA-0064",
+    "slug": "sahil-bebek-body-ka-0064",
+    "name": "Sahil Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1646,
+    "description": "Gün Işığı tarafından kurgulanan sahil bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0065",
+    "code": "KA-0065",
+    "slug": "vadi-bere-ka-0065",
+    "name": "Vadi Bere",
+    "brand": "Kıyı Spor",
+    "price": 545,
+    "description": "Kıyı Spor tarafından kurgulanan vadi bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 715
+  },
+  {
+    "id": "KA-0066",
+    "code": "KA-0066",
+    "slug": "vadi-canta-ka-0066",
+    "name": "Vadi Çanta",
+    "brand": "Çamlık",
+    "price": 620,
+    "description": "Çamlık tarafından kurgulanan vadi çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0067",
+    "code": "KA-0067",
+    "slug": "vadi-sapka-ka-0067",
+    "name": "Vadi Şapka",
+    "brand": "Saha 12",
+    "price": 695,
+    "description": "Saha 12 tarafından kurgulanan vadi şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0068",
+    "code": "KA-0068",
+    "slug": "vadi-tek-alt-ka-0068",
+    "name": "Vadi Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 770,
+    "description": "Duru Dokuma tarafından kurgulanan vadi tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0069",
+    "code": "KA-0069",
+    "slug": "vadi-canta-ka-0069",
+    "name": "Vadi Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 845,
+    "description": "Kuzey Parkur tarafından kurgulanan vadi çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 1015
+  },
+  {
+    "id": "KA-0070",
+    "code": "KA-0070",
+    "slug": "vadi-atki-ka-0070",
+    "name": "Vadi Atkı",
+    "brand": "Eşik",
+    "price": 920,
+    "description": "Eşik tarafından kurgulanan vadi atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0071",
+    "code": "KA-0071",
+    "slug": "vadi-forma-ka-0071",
+    "name": "Vadi Forma",
+    "brand": "Ada Atletik",
+    "price": 995,
+    "description": "Ada Atletik tarafından kurgulanan vadi forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0072",
+    "code": "KA-0072",
+    "slug": "vadi-forma-ka-0072",
+    "name": "Vadi Forma",
+    "brand": "Gün Işığı",
+    "price": 1070,
+    "description": "Gün Işığı tarafından kurgulanan vadi forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0073",
+    "code": "KA-0073",
+    "slug": "vadi-forma-ka-0073",
+    "name": "Vadi Forma",
+    "brand": "Kıyı Spor",
+    "price": 1145,
+    "description": "Kıyı Spor tarafından kurgulanan vadi forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1315
+  },
+  {
+    "id": "KA-0074",
+    "code": "KA-0074",
+    "slug": "vadi-t-shirt-ka-0074",
+    "name": "Vadi T-shirt",
+    "brand": "Çamlık",
+    "price": 1220,
+    "description": "Çamlık tarafından kurgulanan vadi t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0075",
+    "code": "KA-0075",
+    "slug": "vadi-t-shirt-ka-0075",
+    "name": "Vadi T-shirt",
+    "brand": "Saha 12",
+    "price": 1295,
+    "description": "Saha 12 tarafından kurgulanan vadi t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0076",
+    "code": "KA-0076",
+    "slug": "vadi-sweatshirt-ka-0076",
+    "name": "Vadi Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1370,
+    "description": "Duru Dokuma tarafından kurgulanan vadi sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0077",
+    "code": "KA-0077",
+    "slug": "vadi-sweatshirt-ka-0077",
+    "name": "Vadi Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1445,
+    "description": "Kuzey Parkur tarafından kurgulanan vadi sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1615
+  },
+  {
+    "id": "KA-0078",
+    "code": "KA-0078",
+    "slug": "vadi-mont-ceket-ka-0078",
+    "name": "Vadi Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1520,
+    "description": "Eşik tarafından kurgulanan vadi mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0079",
+    "code": "KA-0079",
+    "slug": "vadi-sort-ka-0079",
+    "name": "Vadi Şort",
+    "brand": "Ada Atletik",
+    "price": 1595,
+    "description": "Ada Atletik tarafından kurgulanan vadi şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0080",
+    "code": "KA-0080",
+    "slug": "vadi-bebek-body-ka-0080",
+    "name": "Vadi Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1670,
+    "description": "Gün Işığı tarafından kurgulanan vadi bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0081",
+    "code": "KA-0081",
+    "slug": "yamac-bere-ka-0081",
+    "name": "Yamaç Bere",
+    "brand": "Kıyı Spor",
+    "price": 569,
+    "description": "Kıyı Spor tarafından kurgulanan yamaç bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 739
+  },
+  {
+    "id": "KA-0082",
+    "code": "KA-0082",
+    "slug": "yamac-canta-ka-0082",
+    "name": "Yamaç Çanta",
+    "brand": "Çamlık",
+    "price": 644,
+    "description": "Çamlık tarafından kurgulanan yamaç çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0083",
+    "code": "KA-0083",
+    "slug": "yamac-sapka-ka-0083",
+    "name": "Yamaç Şapka",
+    "brand": "Saha 12",
+    "price": 719,
+    "description": "Saha 12 tarafından kurgulanan yamaç şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0084",
+    "code": "KA-0084",
+    "slug": "yamac-tek-alt-ka-0084",
+    "name": "Yamaç Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 794,
+    "description": "Duru Dokuma tarafından kurgulanan yamaç tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0085",
+    "code": "KA-0085",
+    "slug": "yamac-canta-ka-0085",
+    "name": "Yamaç Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 869,
+    "description": "Kuzey Parkur tarafından kurgulanan yamaç çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 1039
+  },
+  {
+    "id": "KA-0086",
+    "code": "KA-0086",
+    "slug": "yamac-atki-ka-0086",
+    "name": "Yamaç Atkı",
+    "brand": "Eşik",
+    "price": 944,
+    "description": "Eşik tarafından kurgulanan yamaç atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0087",
+    "code": "KA-0087",
+    "slug": "yamac-forma-ka-0087",
+    "name": "Yamaç Forma",
+    "brand": "Ada Atletik",
+    "price": 1019,
+    "description": "Ada Atletik tarafından kurgulanan yamaç forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0088",
+    "code": "KA-0088",
+    "slug": "yamac-forma-ka-0088",
+    "name": "Yamaç Forma",
+    "brand": "Gün Işığı",
+    "price": 1094,
+    "description": "Gün Işığı tarafından kurgulanan yamaç forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0089",
+    "code": "KA-0089",
+    "slug": "yamac-forma-ka-0089",
+    "name": "Yamaç Forma",
+    "brand": "Kıyı Spor",
+    "price": 1169,
+    "description": "Kıyı Spor tarafından kurgulanan yamaç forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1339
+  },
+  {
+    "id": "KA-0090",
+    "code": "KA-0090",
+    "slug": "yamac-t-shirt-ka-0090",
+    "name": "Yamaç T-shirt",
+    "brand": "Çamlık",
+    "price": 1244,
+    "description": "Çamlık tarafından kurgulanan yamaç t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0091",
+    "code": "KA-0091",
+    "slug": "yamac-t-shirt-ka-0091",
+    "name": "Yamaç T-shirt",
+    "brand": "Saha 12",
+    "price": 1319,
+    "description": "Saha 12 tarafından kurgulanan yamaç t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0092",
+    "code": "KA-0092",
+    "slug": "yamac-sweatshirt-ka-0092",
+    "name": "Yamaç Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1394,
+    "description": "Duru Dokuma tarafından kurgulanan yamaç sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0093",
+    "code": "KA-0093",
+    "slug": "yamac-sweatshirt-ka-0093",
+    "name": "Yamaç Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1469,
+    "description": "Kuzey Parkur tarafından kurgulanan yamaç sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1639
+  },
+  {
+    "id": "KA-0094",
+    "code": "KA-0094",
+    "slug": "yamac-mont-ceket-ka-0094",
+    "name": "Yamaç Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1544,
+    "description": "Eşik tarafından kurgulanan yamaç mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0095",
+    "code": "KA-0095",
+    "slug": "yamac-sort-ka-0095",
+    "name": "Yamaç Şort",
+    "brand": "Ada Atletik",
+    "price": 1619,
+    "description": "Ada Atletik tarafından kurgulanan yamaç şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0096",
+    "code": "KA-0096",
+    "slug": "yamac-bebek-body-ka-0096",
+    "name": "Yamaç Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1694,
+    "description": "Gün Işığı tarafından kurgulanan yamaç bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0097",
+    "code": "KA-0097",
+    "slug": "kiyi-bere-ka-0097",
+    "name": "Kıyı Bere",
+    "brand": "Kıyı Spor",
+    "price": 593,
+    "description": "Kıyı Spor tarafından kurgulanan kıyı bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 763
+  },
+  {
+    "id": "KA-0098",
+    "code": "KA-0098",
+    "slug": "kiyi-canta-ka-0098",
+    "name": "Kıyı Çanta",
+    "brand": "Çamlık",
+    "price": 668,
+    "description": "Çamlık tarafından kurgulanan kıyı çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0099",
+    "code": "KA-0099",
+    "slug": "kiyi-sapka-ka-0099",
+    "name": "Kıyı Şapka",
+    "brand": "Saha 12",
+    "price": 743,
+    "description": "Saha 12 tarafından kurgulanan kıyı şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0100",
+    "code": "KA-0100",
+    "slug": "kiyi-tek-alt-ka-0100",
+    "name": "Kıyı Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 818,
+    "description": "Duru Dokuma tarafından kurgulanan kıyı tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0101",
+    "code": "KA-0101",
+    "slug": "kiyi-canta-ka-0101",
+    "name": "Kıyı Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 893,
+    "description": "Kuzey Parkur tarafından kurgulanan kıyı çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 1063
+  },
+  {
+    "id": "KA-0102",
+    "code": "KA-0102",
+    "slug": "kiyi-atki-ka-0102",
+    "name": "Kıyı Atkı",
+    "brand": "Eşik",
+    "price": 968,
+    "description": "Eşik tarafından kurgulanan kıyı atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0103",
+    "code": "KA-0103",
+    "slug": "kiyi-forma-ka-0103",
+    "name": "Kıyı Forma",
+    "brand": "Ada Atletik",
+    "price": 1043,
+    "description": "Ada Atletik tarafından kurgulanan kıyı forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0104",
+    "code": "KA-0104",
+    "slug": "kiyi-forma-ka-0104",
+    "name": "Kıyı Forma",
+    "brand": "Gün Işığı",
+    "price": 1118,
+    "description": "Gün Işığı tarafından kurgulanan kıyı forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0105",
+    "code": "KA-0105",
+    "slug": "kiyi-forma-ka-0105",
+    "name": "Kıyı Forma",
+    "brand": "Kıyı Spor",
+    "price": 1193,
+    "description": "Kıyı Spor tarafından kurgulanan kıyı forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1363
+  },
+  {
+    "id": "KA-0106",
+    "code": "KA-0106",
+    "slug": "kiyi-t-shirt-ka-0106",
+    "name": "Kıyı T-shirt",
+    "brand": "Çamlık",
+    "price": 1268,
+    "description": "Çamlık tarafından kurgulanan kıyı t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0107",
+    "code": "KA-0107",
+    "slug": "kiyi-t-shirt-ka-0107",
+    "name": "Kıyı T-shirt",
+    "brand": "Saha 12",
+    "price": 1343,
+    "description": "Saha 12 tarafından kurgulanan kıyı t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0108",
+    "code": "KA-0108",
+    "slug": "kiyi-sweatshirt-ka-0108",
+    "name": "Kıyı Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1418,
+    "description": "Duru Dokuma tarafından kurgulanan kıyı sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0109",
+    "code": "KA-0109",
+    "slug": "kiyi-sweatshirt-ka-0109",
+    "name": "Kıyı Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1493,
+    "description": "Kuzey Parkur tarafından kurgulanan kıyı sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1663
+  },
+  {
+    "id": "KA-0110",
+    "code": "KA-0110",
+    "slug": "kiyi-mont-ceket-ka-0110",
+    "name": "Kıyı Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1568,
+    "description": "Eşik tarafından kurgulanan kıyı mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0111",
+    "code": "KA-0111",
+    "slug": "kiyi-sort-ka-0111",
+    "name": "Kıyı Şort",
+    "brand": "Ada Atletik",
+    "price": 1643,
+    "description": "Ada Atletik tarafından kurgulanan kıyı şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0112",
+    "code": "KA-0112",
+    "slug": "kiyi-bebek-body-ka-0112",
+    "name": "Kıyı Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1718,
+    "description": "Gün Işığı tarafından kurgulanan kıyı bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0113",
+    "code": "KA-0113",
+    "slug": "koru-bere-ka-0113",
+    "name": "Koru Bere",
+    "brand": "Kıyı Spor",
+    "price": 617,
+    "description": "Kıyı Spor tarafından kurgulanan koru bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 787
+  },
+  {
+    "id": "KA-0114",
+    "code": "KA-0114",
+    "slug": "koru-canta-ka-0114",
+    "name": "Koru Çanta",
+    "brand": "Çamlık",
+    "price": 692,
+    "description": "Çamlık tarafından kurgulanan koru çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0115",
+    "code": "KA-0115",
+    "slug": "koru-sapka-ka-0115",
+    "name": "Koru Şapka",
+    "brand": "Saha 12",
+    "price": 767,
+    "description": "Saha 12 tarafından kurgulanan koru şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0116",
+    "code": "KA-0116",
+    "slug": "koru-tek-alt-ka-0116",
+    "name": "Koru Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 842,
+    "description": "Duru Dokuma tarafından kurgulanan koru tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0117",
+    "code": "KA-0117",
+    "slug": "koru-canta-ka-0117",
+    "name": "Koru Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 917,
+    "description": "Kuzey Parkur tarafından kurgulanan koru çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 1087
+  },
+  {
+    "id": "KA-0118",
+    "code": "KA-0118",
+    "slug": "koru-atki-ka-0118",
+    "name": "Koru Atkı",
+    "brand": "Eşik",
+    "price": 992,
+    "description": "Eşik tarafından kurgulanan koru atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0119",
+    "code": "KA-0119",
+    "slug": "koru-forma-ka-0119",
+    "name": "Koru Forma",
+    "brand": "Ada Atletik",
+    "price": 1067,
+    "description": "Ada Atletik tarafından kurgulanan koru forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0120",
+    "code": "KA-0120",
+    "slug": "koru-forma-ka-0120",
+    "name": "Koru Forma",
+    "brand": "Gün Işığı",
+    "price": 1142,
+    "description": "Gün Işığı tarafından kurgulanan koru forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0121",
+    "code": "KA-0121",
+    "slug": "koru-forma-ka-0121",
+    "name": "Koru Forma",
+    "brand": "Kıyı Spor",
+    "price": 1217,
+    "description": "Kıyı Spor tarafından kurgulanan koru forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1387
+  },
+  {
+    "id": "KA-0122",
+    "code": "KA-0122",
+    "slug": "koru-t-shirt-ka-0122",
+    "name": "Koru T-shirt",
+    "brand": "Çamlık",
+    "price": 1292,
+    "description": "Çamlık tarafından kurgulanan koru t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0123",
+    "code": "KA-0123",
+    "slug": "koru-t-shirt-ka-0123",
+    "name": "Koru T-shirt",
+    "brand": "Saha 12",
+    "price": 1367,
+    "description": "Saha 12 tarafından kurgulanan koru t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0124",
+    "code": "KA-0124",
+    "slug": "koru-sweatshirt-ka-0124",
+    "name": "Koru Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1442,
+    "description": "Duru Dokuma tarafından kurgulanan koru sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0125",
+    "code": "KA-0125",
+    "slug": "koru-sweatshirt-ka-0125",
+    "name": "Koru Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1517,
+    "description": "Kuzey Parkur tarafından kurgulanan koru sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1687
+  },
+  {
+    "id": "KA-0126",
+    "code": "KA-0126",
+    "slug": "koru-mont-ceket-ka-0126",
+    "name": "Koru Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1592,
+    "description": "Eşik tarafından kurgulanan koru mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0127",
+    "code": "KA-0127",
+    "slug": "koru-sort-ka-0127",
+    "name": "Koru Şort",
+    "brand": "Ada Atletik",
+    "price": 1667,
+    "description": "Ada Atletik tarafından kurgulanan koru şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0128",
+    "code": "KA-0128",
+    "slug": "koru-bebek-body-ka-0128",
+    "name": "Koru Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1742,
+    "description": "Gün Işığı tarafından kurgulanan koru bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0129",
+    "code": "KA-0129",
+    "slug": "mola-bere-ka-0129",
+    "name": "Mola Bere",
+    "brand": "Kıyı Spor",
+    "price": 641,
+    "description": "Kıyı Spor tarafından kurgulanan mola bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 811
+  },
+  {
+    "id": "KA-0130",
+    "code": "KA-0130",
+    "slug": "mola-canta-ka-0130",
+    "name": "Mola Çanta",
+    "brand": "Çamlık",
+    "price": 716,
+    "description": "Çamlık tarafından kurgulanan mola çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0131",
+    "code": "KA-0131",
+    "slug": "mola-sapka-ka-0131",
+    "name": "Mola Şapka",
+    "brand": "Saha 12",
+    "price": 791,
+    "description": "Saha 12 tarafından kurgulanan mola şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": true,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0132",
+    "code": "KA-0132",
+    "slug": "mola-tek-alt-ka-0132",
+    "name": "Mola Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 866,
+    "description": "Duru Dokuma tarafından kurgulanan mola tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0133",
+    "code": "KA-0133",
+    "slug": "mola-canta-ka-0133",
+    "name": "Mola Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 941,
+    "description": "Kuzey Parkur tarafından kurgulanan mola çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 1111
+  },
+  {
+    "id": "KA-0134",
+    "code": "KA-0134",
+    "slug": "mola-atki-ka-0134",
+    "name": "Mola Atkı",
+    "brand": "Eşik",
+    "price": 1016,
+    "description": "Eşik tarafından kurgulanan mola atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0135",
+    "code": "KA-0135",
+    "slug": "mola-forma-ka-0135",
+    "name": "Mola Forma",
+    "brand": "Ada Atletik",
+    "price": 1091,
+    "description": "Ada Atletik tarafından kurgulanan mola forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0136",
+    "code": "KA-0136",
+    "slug": "mola-forma-ka-0136",
+    "name": "Mola Forma",
+    "brand": "Gün Işığı",
+    "price": 1166,
+    "description": "Gün Işığı tarafından kurgulanan mola forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0137",
+    "code": "KA-0137",
+    "slug": "mola-forma-ka-0137",
+    "name": "Mola Forma",
+    "brand": "Kıyı Spor",
+    "price": 1241,
+    "description": "Kıyı Spor tarafından kurgulanan mola forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1411
+  },
+  {
+    "id": "KA-0138",
+    "code": "KA-0138",
+    "slug": "mola-t-shirt-ka-0138",
+    "name": "Mola T-shirt",
+    "brand": "Çamlık",
+    "price": 1316,
+    "description": "Çamlık tarafından kurgulanan mola t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0139",
+    "code": "KA-0139",
+    "slug": "mola-t-shirt-ka-0139",
+    "name": "Mola T-shirt",
+    "brand": "Saha 12",
+    "price": 1391,
+    "description": "Saha 12 tarafından kurgulanan mola t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0140",
+    "code": "KA-0140",
+    "slug": "mola-sweatshirt-ka-0140",
+    "name": "Mola Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1466,
+    "description": "Duru Dokuma tarafından kurgulanan mola sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0141",
+    "code": "KA-0141",
+    "slug": "mola-sweatshirt-ka-0141",
+    "name": "Mola Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1541,
+    "description": "Kuzey Parkur tarafından kurgulanan mola sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1711
+  },
+  {
+    "id": "KA-0142",
+    "code": "KA-0142",
+    "slug": "mola-mont-ceket-ka-0142",
+    "name": "Mola Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1616,
+    "description": "Eşik tarafından kurgulanan mola mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0143",
+    "code": "KA-0143",
+    "slug": "mola-sort-ka-0143",
+    "name": "Mola Şort",
+    "brand": "Ada Atletik",
+    "price": 1691,
+    "description": "Ada Atletik tarafından kurgulanan mola şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0144",
+    "code": "KA-0144",
+    "slug": "mola-bebek-body-ka-0144",
+    "name": "Mola Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1766,
+    "description": "Gün Işığı tarafından kurgulanan mola bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0145",
+    "code": "KA-0145",
+    "slug": "safak-bere-ka-0145",
+    "name": "Şafak Bere",
+    "brand": "Kıyı Spor",
+    "price": 665,
+    "description": "Kıyı Spor tarafından kurgulanan şafak bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 835
+  },
+  {
+    "id": "KA-0146",
+    "code": "KA-0146",
+    "slug": "safak-canta-ka-0146",
+    "name": "Şafak Çanta",
+    "brand": "Çamlık",
+    "price": 740,
+    "description": "Çamlık tarafından kurgulanan şafak çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0147",
+    "code": "KA-0147",
+    "slug": "safak-sapka-ka-0147",
+    "name": "Şafak Şapka",
+    "brand": "Saha 12",
+    "price": 815,
+    "description": "Saha 12 tarafından kurgulanan şafak şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0148",
+    "code": "KA-0148",
+    "slug": "safak-tek-alt-ka-0148",
+    "name": "Şafak Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 890,
+    "description": "Duru Dokuma tarafından kurgulanan şafak tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0149",
+    "code": "KA-0149",
+    "slug": "safak-canta-ka-0149",
+    "name": "Şafak Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 965,
+    "description": "Kuzey Parkur tarafından kurgulanan şafak çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 1135
+  },
+  {
+    "id": "KA-0150",
+    "code": "KA-0150",
+    "slug": "safak-atki-ka-0150",
+    "name": "Şafak Atkı",
+    "brand": "Eşik",
+    "price": 1040,
+    "description": "Eşik tarafından kurgulanan şafak atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": false,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0151",
+    "code": "KA-0151",
+    "slug": "safak-forma-ka-0151",
+    "name": "Şafak Forma",
+    "brand": "Ada Atletik",
+    "price": 1115,
+    "description": "Ada Atletik tarafından kurgulanan şafak forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-0.webp",
+    "hoverImage": "/images/studio/piece-0-back.webp",
+    "secondImage": "/images/studio/piece-0-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0152",
+    "code": "KA-0152",
+    "slug": "safak-forma-ka-0152",
+    "name": "Şafak Forma",
+    "brand": "Gün Işığı",
+    "price": 1190,
+    "description": "Gün Işığı tarafından kurgulanan şafak forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "futbol",
+    "audiences": [
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Orman",
+    "image": "/images/studio/piece-1.webp",
+    "hoverImage": "/images/studio/piece-1-back.webp",
+    "secondImage": "/images/studio/piece-1-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0153",
+    "code": "KA-0153",
+    "slug": "safak-forma-ka-0153",
+    "name": "Şafak Forma",
+    "brand": "Kıyı Spor",
+    "price": 1265,
+    "description": "Kıyı Spor tarafından kurgulanan şafak forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol",
+      "retro-koleksiyon",
+      "umbro",
+      "imzali-forma",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-2.webp",
+    "hoverImage": "/images/studio/piece-2-back.webp",
+    "secondImage": "/images/studio/piece-2-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1435
+  },
+  {
+    "id": "KA-0154",
+    "code": "KA-0154",
+    "slug": "safak-t-shirt-ka-0154",
+    "name": "Şafak T-shirt",
+    "brand": "Çamlık",
+    "price": 1340,
+    "description": "Çamlık tarafından kurgulanan şafak t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0155",
+    "code": "KA-0155",
+    "slug": "safak-t-shirt-ka-0155",
+    "name": "Şafak T-shirt",
+    "brand": "Saha 12",
+    "price": 1415,
+    "description": "Saha 12 tarafından kurgulanan şafak t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Kum",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0156",
+    "code": "KA-0156",
+    "slug": "safak-sweatshirt-ka-0156",
+    "name": "Şafak Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1490,
+    "description": "Duru Dokuma tarafından kurgulanan şafak sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0157",
+    "code": "KA-0157",
+    "slug": "safak-sweatshirt-ka-0157",
+    "name": "Şafak Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1565,
+    "description": "Kuzey Parkur tarafından kurgulanan şafak sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Fildişi",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false,
+    "oldPrice": 1735
+  },
+  {
+    "id": "KA-0158",
+    "code": "KA-0158",
+    "slug": "safak-mont-ceket-ka-0158",
+    "name": "Şafak Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1640,
+    "description": "Eşik tarafından kurgulanan şafak mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Orman",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0159",
+    "code": "KA-0159",
+    "slug": "safak-sort-ka-0159",
+    "name": "Şafak Şort",
+    "brand": "Ada Atletik",
+    "price": 1715,
+    "description": "Ada Atletik tarafından kurgulanan şafak şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0160",
+    "code": "KA-0160",
+    "slug": "safak-bebek-body-ka-0160",
+    "name": "Şafak Bebek Body",
+    "brand": "Gün Işığı",
+    "price": 1790,
+    "description": "Gün Işığı tarafından kurgulanan şafak bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Bebek Body",
+    "color": "Antrasit",
+    "image": "/images/studio/piece-9.webp",
+    "hoverImage": "/images/studio/piece-9-back.webp",
+    "secondImage": "/images/studio/piece-9-back.webp",
+    "sizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "availableSizes": [
+      "3-6 Ay",
+      "6-9 Ay",
+      "9-12 Ay"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0161",
+    "code": "KA-0161",
+    "slug": "parkur-bere-ka-0161",
+    "name": "Parkur Bere",
+    "brand": "Kıyı Spor",
+    "price": 689,
+    "description": "Kıyı Spor tarafından kurgulanan parkur bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Bere",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 859
+  },
+  {
+    "id": "KA-0162",
+    "code": "KA-0162",
+    "slug": "parkur-canta-ka-0162",
+    "name": "Parkur Çanta",
+    "brand": "Çamlık",
+    "price": 764,
+    "description": "Çamlık tarafından kurgulanan parkur çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0163",
+    "code": "KA-0163",
+    "slug": "parkur-sapka-ka-0163",
+    "name": "Parkur Şapka",
+    "brand": "Saha 12",
+    "price": 839,
+    "description": "Saha 12 tarafından kurgulanan parkur şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Şapka",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true
+  },
+  {
+    "id": "KA-0164",
+    "code": "KA-0164",
+    "slug": "parkur-tek-alt-ka-0164",
+    "name": "Parkur Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 914,
+    "description": "Duru Dokuma tarafından kurgulanan parkur tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Kiremit",
+    "image": "/images/studio/piece-8.webp",
+    "hoverImage": "/images/studio/piece-8-back.webp",
+    "secondImage": "/images/studio/piece-8-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": false
+  },
+  {
+    "id": "KA-0165",
+    "code": "KA-0165",
+    "slug": "parkur-canta-ka-0165",
+    "name": "Parkur Çanta",
+    "brand": "Kuzey Parkur",
+    "price": 989,
+    "description": "Kuzey Parkur tarafından kurgulanan parkur çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "bez-poset",
+      "karaca-koleksiyonu",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Çanta",
+    "color": "Adaçayı",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": false,
+    "gift": true,
+    "oldPrice": 1159
+  },
+  {
+    "id": "KA-0166",
+    "code": "KA-0166",
+    "slug": "parkur-atki-ka-0166",
+    "name": "Parkur Atkı",
+    "brand": "Eşik",
+    "price": 1064,
+    "description": "Eşik tarafından kurgulanan parkur atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "category": "unisex",
+    "audiences": [
+      "unisex"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı",
+    "color": "Kum",
+    "image": "/images/studio/piece-10.webp",
+    "hoverImage": "/images/studio/piece-10-back.webp",
+    "secondImage": "/images/studio/piece-10-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": false,
+    "gift": true
+  }
+]
