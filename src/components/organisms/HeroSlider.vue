@@ -153,8 +153,9 @@ onUnmounted(() => {
   border: none;
   padding: 0;
   background: transparent;
-  display: flex;
-  align-items: center;
+  position: relative;
+  display: block;
+  overflow: hidden;
 }
 
 .slide picture,
@@ -164,7 +165,28 @@ onUnmounted(() => {
   display: block;
 }
 
-.slide img { object-fit: contain; }
+.slide img { object-fit: cover; object-position: center 37%; }
+
+.campaign-headline {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: end;
+  justify-items: start;
+  gap: 6px;
+  padding: clamp(20px, 6vw, 100px);
+  padding-right: 105px;
+  color: white;
+  background: linear-gradient(90deg, #070e0bcf 0%, #070e0b50 45%, transparent 75%);
+  font-size: clamp(22px, 4.25vw, 68px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.campaign-headline small {
+  font-size: clamp(13px, 1.4vw, 19px);
+  line-height: 1.4;
+}
 
 .controls-position {
   position: absolute;
@@ -175,7 +197,11 @@ onUnmounted(() => {
 
 @media (max-width: 768px) {
   .slide { aspect-ratio: 5 / 6; }
-  .slide img { object-position: top; }
+  .slide img { object-position: 62% center; }
+  .campaign-headline {
+    background: linear-gradient(0deg, #070e0be8 0%, #070e0b24 60%, transparent);
+    padding-bottom: 68px;
+  }
 
   .controls-position {
     right: 12px;
