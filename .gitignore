@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+.nuxt/
+.output/
+.nitro/
+.cache/
+coverage/
+
+# Environment
+.env
+.env.*
+!.env.example
+*.local
+
+# Firebase
+.firebase/
+firebase-debug.log
+serviceAccountKey.json
+*firebase-adminsdk*.json
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backups
+.local-backups/
+.local-audit/
+*.zip
+*.rar
+
+# Visual audit screenshots
+docs/comparisons/
