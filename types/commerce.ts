@@ -6,7 +6,7 @@ export interface Category extends CategoryLink {
   routeName?: string; parent?: string; collectionUrl?: string; emptyMessage?: string
 }
 export interface Brand { slug: string; name: string; description: string }
-export interface Banner { title: string; image: string; mobileImage?: string; to: RouteLocationRaw; alt?: string }
+export interface Banner { align?: string; title: string; image: string; mobileImage?: string; to: RouteLocationRaw; alt?: string }
 export interface CampaignTile { id: string | number; title: string; image: string; to: RouteLocationRaw; subtitle?: string }
 export interface Campaign { slug: string; title: string; description: string; image: string }
 export interface ProductVariant { id: string; slug: string; color: string; image: string }

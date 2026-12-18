@@ -98,6 +98,7 @@ onUnmounted(() => {
         :key="banner.title"
         :to="banner.to"
         class="slide"
+        :class="{ 'slide--title-right': banner.align === 'right', 'slide--mobile-crop': banner.mobileImage }"
         :tabindex="currentIndex === index ? 0 : -1"
         :aria-label="banner.title"
       >
@@ -110,7 +111,7 @@ onUnmounted(() => {
             alt=""
           />
         </picture>
-        <span class="campaign-headline">{{ banner.title }}<small>Koleksiyonu keşfet ↗</small></span>
+        <span class="campaign-headline">{{ banner.title }}<small>Koleksiyonu keşfet</small></span>
       </RouterLink>
 
     </div>
@@ -171,19 +172,33 @@ onUnmounted(() => {
   position: absolute;
   inset: 0;
   display: grid;
-  align-content: end;
+  align-content: center;
   justify-items: start;
   gap: 6px;
-  padding: clamp(20px, 6vw, 100px);
+  padding: clamp(20px, 7vw, 104px);
   padding-right: 105px;
   color: white;
-  background: linear-gradient(90deg, #070e0bcf 0%, #070e0b50 45%, transparent 75%);
+  background: linear-gradient(90deg, #090909cf 0%, #09090950 45%, transparent 75%);
   font-size: clamp(22px, 4.25vw, 68px);
   font-weight: 700;
   line-height: 1.1;
 }
 
+.slide--title-right .campaign-headline {
+  justify-items: end;
+  padding-left: 48%;
+  padding-right: 8%;
+  text-align: right;
+  background: linear-gradient(270deg, #09090952, transparent 67%);
+}
+
 .campaign-headline small {
+  margin-top: 10px;
+  width: max-content;
+  background: white;
+  color: #a60015;
+  padding: 5px 12px;
+  text-transform: uppercase;
   font-size: clamp(13px, 1.4vw, 19px);
   line-height: 1.4;
 }
@@ -197,9 +212,15 @@ onUnmounted(() => {
 
 @media (max-width: 768px) {
   .slide { aspect-ratio: 5 / 6; }
-  .slide img { object-position: 62% center; }
-  .campaign-headline {
-    background: linear-gradient(0deg, #070e0be8 0%, #070e0b24 60%, transparent);
+  .slide img { object-position: 65% center; }
+  .slide--title-right img { object-position: 29% center; }
+  .slide--mobile-crop img { object-position: center; }
+  .campaign-headline, .slide--title-right .campaign-headline {
+    align-content: end;
+    justify-items: start;
+    padding: 16px 85px 67px 17px;
+    text-align: left;
+    background: linear-gradient(0deg, #090909e8 0%, #09090924 60%, transparent);
     padding-bottom: 68px;
   }
 

@@ -1,12 +1,256 @@
 [
   {
+    "id": "KA-0014",
+    "code": "KA-0014",
+    "slug": "parkur-mont-ceket-ka-0014",
+    "name": "Parkur Mont / Ceket",
+    "brand": "Eşik",
+    "price": 1424,
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-7.webp",
+    "hoverImage": "/images/studio/piece-7-back.webp",
+    "secondImage": "/images/studio/piece-7-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0012",
+    "code": "KA-0012",
+    "slug": "parkur-sweatshirt-ka-0012",
+    "name": "Parkur Sweatshirt",
+    "brand": "Duru Dokuma",
+    "price": 1274,
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "color": "Siyah",
+    "image": "/images/studio/piece-5.webp",
+    "hoverImage": "/images/studio/piece-5-back.webp",
+    "secondImage": "/images/studio/piece-5-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0020",
+    "code": "KA-0020",
+    "slug": "gece-tek-alt-ka-0020",
+    "name": "Gece Tek Alt",
+    "brand": "Duru Dokuma",
+    "price": 698,
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex",
+      "erkek-antrenman-tek-alt"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0013",
+    "code": "KA-0013",
+    "slug": "parkur-sweatshirt-ka-0013",
+    "name": "Parkur Sweatshirt",
+    "brand": "Kuzey Parkur",
+    "price": 1349,
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk",
+      "sonbahar-kis",
+      "erkek-antrenman-sweatshirt",
+      "reflect-studio",
+      "indirim",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "sections": [
+      "kamp-antrenman"
+    ],
+    "type": "Sweatshirt",
+    "color": "Gri",
+    "image": "/images/studio/piece-6.webp",
+    "hoverImage": "/images/studio/piece-6-back.webp",
+    "secondImage": "/images/studio/piece-6-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false,
+    "oldPrice": 1519
+  },
+  {
+    "id": "KA-0010",
+    "code": "KA-0010",
+    "slug": "parkur-t-shirt-ka-0010",
+    "name": "Parkur T-shirt",
+    "brand": "Çamlık",
+    "price": 1124,
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Siyah",
+    "image": "/images/studio/piece-3.webp",
+    "hoverImage": "/images/studio/piece-3-back.webp",
+    "secondImage": "/images/studio/piece-3-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": false
+  },
+  {
     "id": "erkek-home",
     "code": "KA-0001",
     "slug": "erkek-ic-saha-forma-ka-0001",
     "name": "Erkek İç Saha Forma",
     "brand": "Kıyı Spor",
     "price": 1850,
-    "description": "Kıyı Spor tarafından kurgulanan erkek i̇ç saha forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -21,7 +265,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -57,22 +301,107 @@
       {
         "id": "erkek-home",
         "slug": "erkek-ic-saha-forma-ka-0001",
-        "color": "Fildişi",
+        "color": "Siyah-Beyaz",
         "image": "/images/studio/piece-0.webp"
       },
       {
         "id": "erkek-away",
         "slug": "erkek-deplasman-forma-ka-0002",
-        "color": "Çubuklu",
+        "color": "Siyah",
         "image": "/images/studio/piece-1.webp"
       },
       {
         "id": "erkek-third",
         "slug": "erkek-alternatif-forma-ka-0003",
-        "color": "Kiremit",
+        "color": "Beyaz-Kırmızı",
         "image": "/images/studio/piece-2.webp"
       }
     ]
+  },
+  {
+    "id": "KA-0011",
+    "code": "KA-0011",
+    "slug": "parkur-t-shirt-ka-0011",
+    "name": "Parkur T-shirt",
+    "brand": "Saha 12",
+    "price": 1199,
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "unisex"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "color": "Beyaz",
+    "image": "/images/studio/piece-4.webp",
+    "hoverImage": "/images/studio/piece-4-back.webp",
+    "secondImage": "/images/studio/piece-4-back.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": true,
+    "isNew": true,
+    "gift": false
+  },
+  {
+    "id": "KA-0018",
+    "code": "KA-0018",
+    "slug": "gece-canta-ka-0018",
+    "name": "Gece Çanta",
+    "brand": "Çamlık",
+    "price": 548,
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar",
+      "bez-poset",
+      "karaca-koleksiyonu"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "color": "Siyah",
+    "image": "/images/studio/piece-11.webp",
+    "hoverImage": "/images/studio/piece-11-back.webp",
+    "secondImage": "/images/studio/piece-11-back.webp",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "material": "Dokuma kumaş",
+    "care": [
+      "30 °C’de benzer renklerle yıkayın."
+    ],
+    "inStock": true,
+    "featured": false,
+    "isNew": true,
+    "gift": true
   },
   {
     "id": "erkek-away",
@@ -81,7 +410,7 @@
     "name": "Erkek Deplasman Forma",
     "brand": "Çamlık",
     "price": 1850,
-    "description": "Çamlık tarafından kurgulanan erkek deplasman forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -94,7 +423,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Çubuklu",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -129,19 +458,19 @@
       {
         "id": "erkek-home",
         "slug": "erkek-ic-saha-forma-ka-0001",
-        "color": "Fildişi",
+        "color": "Siyah-Beyaz",
         "image": "/images/studio/piece-0.webp"
       },
       {
         "id": "erkek-away",
         "slug": "erkek-deplasman-forma-ka-0002",
-        "color": "Çubuklu",
+        "color": "Siyah",
         "image": "/images/studio/piece-1.webp"
       },
       {
         "id": "erkek-third",
         "slug": "erkek-alternatif-forma-ka-0003",
-        "color": "Kiremit",
+        "color": "Beyaz-Kırmızı",
         "image": "/images/studio/piece-2.webp"
       }
     ]
@@ -153,7 +482,7 @@
     "name": "Erkek Alternatif Forma",
     "brand": "Saha 12",
     "price": 1850,
-    "description": "Saha 12 tarafından kurgulanan erkek alternatif forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -166,7 +495,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -201,19 +530,19 @@
       {
         "id": "erkek-home",
         "slug": "erkek-ic-saha-forma-ka-0001",
-        "color": "Fildişi",
+        "color": "Siyah-Beyaz",
         "image": "/images/studio/piece-0.webp"
       },
       {
         "id": "erkek-away",
         "slug": "erkek-deplasman-forma-ka-0002",
-        "color": "Çubuklu",
+        "color": "Siyah",
         "image": "/images/studio/piece-1.webp"
       },
       {
         "id": "erkek-third",
         "slug": "erkek-alternatif-forma-ka-0003",
-        "color": "Kiremit",
+        "color": "Beyaz-Kırmızı",
         "image": "/images/studio/piece-2.webp"
       }
     ]
@@ -225,7 +554,7 @@
     "name": "Çocuk İç Saha Forma",
     "brand": "Duru Dokuma",
     "price": 1450,
-    "description": "Duru Dokuma tarafından kurgulanan çocuk i̇ç saha forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -238,7 +567,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -269,19 +598,19 @@
       {
         "id": "cocuk-home",
         "slug": "cocuk-ic-saha-forma-ka-0004",
-        "color": "Fildişi",
+        "color": "Siyah-Beyaz",
         "image": "/images/studio/piece-0.webp"
       },
       {
         "id": "cocuk-away",
         "slug": "cocuk-deplasman-forma-ka-0005",
-        "color": "Çubuklu",
+        "color": "Siyah",
         "image": "/images/studio/piece-1.webp"
       },
       {
         "id": "cocuk-third",
         "slug": "cocuk-alternatif-forma-ka-0006",
-        "color": "Kiremit",
+        "color": "Beyaz-Kırmızı",
         "image": "/images/studio/piece-2.webp"
       }
     ]
@@ -293,7 +622,7 @@
     "name": "Çocuk Deplasman Forma",
     "brand": "Kuzey Parkur",
     "price": 1450,
-    "description": "Kuzey Parkur tarafından kurgulanan çocuk deplasman forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -308,7 +637,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Çubuklu",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -340,19 +669,19 @@
       {
         "id": "cocuk-home",
         "slug": "cocuk-ic-saha-forma-ka-0004",
-        "color": "Fildişi",
+        "color": "Siyah-Beyaz",
         "image": "/images/studio/piece-0.webp"
       },
       {
         "id": "cocuk-away",
         "slug": "cocuk-deplasman-forma-ka-0005",
-        "color": "Çubuklu",
+        "color": "Siyah",
         "image": "/images/studio/piece-1.webp"
       },
       {
         "id": "cocuk-third",
         "slug": "cocuk-alternatif-forma-ka-0006",
-        "color": "Kiremit",
+        "color": "Beyaz-Kırmızı",
         "image": "/images/studio/piece-2.webp"
       }
     ]
@@ -364,7 +693,7 @@
     "name": "Çocuk Alternatif Forma",
     "brand": "Eşik",
     "price": 1450,
-    "description": "Eşik tarafından kurgulanan çocuk alternatif forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -377,7 +706,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -408,19 +737,19 @@
       {
         "id": "cocuk-home",
         "slug": "cocuk-ic-saha-forma-ka-0004",
-        "color": "Fildişi",
+        "color": "Siyah-Beyaz",
         "image": "/images/studio/piece-0.webp"
       },
       {
         "id": "cocuk-away",
         "slug": "cocuk-deplasman-forma-ka-0005",
-        "color": "Çubuklu",
+        "color": "Siyah",
         "image": "/images/studio/piece-1.webp"
       },
       {
         "id": "cocuk-third",
         "slug": "cocuk-alternatif-forma-ka-0006",
-        "color": "Kiremit",
+        "color": "Beyaz-Kırmızı",
         "image": "/images/studio/piece-2.webp"
       }
     ]
@@ -432,7 +761,7 @@
     "name": "Parkur Forma",
     "brand": "Ada Atletik",
     "price": 899,
-    "description": "Ada Atletik tarafından kurgulanan parkur forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -444,7 +773,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -481,7 +810,7 @@
     "name": "Parkur Forma",
     "brand": "Gün Işığı",
     "price": 974,
-    "description": "Gün Işığı tarafından kurgulanan parkur forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -493,7 +822,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -530,7 +859,7 @@
     "name": "Parkur Forma",
     "brand": "Kıyı Spor",
     "price": 1049,
-    "description": "Kıyı Spor tarafından kurgulanan parkur forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -545,7 +874,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -577,256 +906,13 @@
     "oldPrice": 1219
   },
   {
-    "id": "KA-0010",
-    "code": "KA-0010",
-    "slug": "parkur-t-shirt-ka-0010",
-    "name": "Parkur T-shirt",
-    "brand": "Çamlık",
-    "price": 1124,
-    "description": "Çamlık tarafından kurgulanan parkur t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
-    "category": "erkek",
-    "audiences": [
-      "erkek",
-      "unisex"
-    ],
-    "sections": [
-      "giyim"
-    ],
-    "type": "T-shirt",
-    "color": "Antrasit",
-    "image": "/images/studio/piece-3.webp",
-    "hoverImage": "/images/studio/piece-3-back.webp",
-    "secondImage": "/images/studio/piece-3-back.webp",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "availableSizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "requiresSize": true,
-    "material": "Dokuma kumaş",
-    "care": [
-      "30 °C’de benzer renklerle yıkayın."
-    ],
-    "inStock": true,
-    "featured": false,
-    "isNew": true,
-    "gift": false
-  },
-  {
-    "id": "KA-0011",
-    "code": "KA-0011",
-    "slug": "parkur-t-shirt-ka-0011",
-    "name": "Parkur T-shirt",
-    "brand": "Saha 12",
-    "price": 1199,
-    "description": "Saha 12 tarafından kurgulanan parkur t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
-    "category": "kadin",
-    "audiences": [
-      "kadin",
-      "unisex"
-    ],
-    "sections": [
-      "giyim"
-    ],
-    "type": "T-shirt",
-    "color": "Kum",
-    "image": "/images/studio/piece-4.webp",
-    "hoverImage": "/images/studio/piece-4-back.webp",
-    "secondImage": "/images/studio/piece-4-back.webp",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "availableSizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "requiresSize": true,
-    "material": "Dokuma kumaş",
-    "care": [
-      "30 °C’de benzer renklerle yıkayın."
-    ],
-    "inStock": true,
-    "featured": true,
-    "isNew": true,
-    "gift": false
-  },
-  {
-    "id": "KA-0012",
-    "code": "KA-0012",
-    "slug": "parkur-sweatshirt-ka-0012",
-    "name": "Parkur Sweatshirt",
-    "brand": "Duru Dokuma",
-    "price": 1274,
-    "description": "Duru Dokuma tarafından kurgulanan parkur sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
-    "category": "kadin",
-    "audiences": [
-      "kadin",
-      "unisex",
-      "sonbahar-kis",
-      "erkek-antrenman-sweatshirt",
-      "reflect-studio"
-    ],
-    "sections": [
-      "giyim"
-    ],
-    "type": "Sweatshirt",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-5.webp",
-    "hoverImage": "/images/studio/piece-5-back.webp",
-    "secondImage": "/images/studio/piece-5-back.webp",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "availableSizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "requiresSize": true,
-    "material": "Dokuma kumaş",
-    "care": [
-      "30 °C’de benzer renklerle yıkayın."
-    ],
-    "inStock": true,
-    "featured": false,
-    "isNew": true,
-    "gift": false
-  },
-  {
-    "id": "KA-0013",
-    "code": "KA-0013",
-    "slug": "parkur-sweatshirt-ka-0013",
-    "name": "Parkur Sweatshirt",
-    "brand": "Kuzey Parkur",
-    "price": 1349,
-    "description": "Kuzey Parkur tarafından kurgulanan parkur sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
-    "category": "cocuk",
-    "audiences": [
-      "cocuk",
-      "sonbahar-kis",
-      "erkek-antrenman-sweatshirt",
-      "reflect-studio",
-      "indirim",
-      "yeni-yil-hediye-onerileri-55"
-    ],
-    "sections": [
-      "kamp-antrenman"
-    ],
-    "type": "Sweatshirt",
-    "color": "Fildişi",
-    "image": "/images/studio/piece-6.webp",
-    "hoverImage": "/images/studio/piece-6-back.webp",
-    "secondImage": "/images/studio/piece-6-back.webp",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "availableSizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "requiresSize": true,
-    "material": "Dokuma kumaş",
-    "care": [
-      "30 °C’de benzer renklerle yıkayın."
-    ],
-    "inStock": true,
-    "featured": false,
-    "isNew": true,
-    "gift": false,
-    "oldPrice": 1519
-  },
-  {
-    "id": "KA-0014",
-    "code": "KA-0014",
-    "slug": "parkur-mont-ceket-ka-0014",
-    "name": "Parkur Mont / Ceket",
-    "brand": "Eşik",
-    "price": 1424,
-    "description": "Eşik tarafından kurgulanan parkur mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
-    "category": "erkek",
-    "audiences": [
-      "erkek",
-      "unisex"
-    ],
-    "sections": [
-      "giyim"
-    ],
-    "type": "Mont / Ceket",
-    "color": "Orman",
-    "image": "/images/studio/piece-7.webp",
-    "hoverImage": "/images/studio/piece-7-back.webp",
-    "secondImage": "/images/studio/piece-7-back.webp",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "availableSizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "requiresSize": true,
-    "material": "Dokuma kumaş",
-    "care": [
-      "30 °C’de benzer renklerle yıkayın."
-    ],
-    "inStock": true,
-    "featured": false,
-    "isNew": true,
-    "gift": false
-  },
-  {
     "id": "KA-0015",
     "code": "KA-0015",
     "slug": "parkur-sort-ka-0015",
     "name": "Parkur Şort",
     "brand": "Ada Atletik",
     "price": 1499,
-    "description": "Ada Atletik tarafından kurgulanan parkur şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -835,7 +921,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -872,7 +958,7 @@
     "name": "Parkur Bebek Body",
     "brand": "Gün Işığı",
     "price": 1574,
-    "description": "Gün Işığı tarafından kurgulanan parkur bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -881,7 +967,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -912,7 +998,7 @@
     "name": "Gece Bere",
     "brand": "Kıyı Spor",
     "price": 473,
-    "description": "Kıyı Spor tarafından kurgulanan gece bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -923,7 +1009,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -945,51 +1031,13 @@
     "oldPrice": 643
   },
   {
-    "id": "KA-0018",
-    "code": "KA-0018",
-    "slug": "gece-canta-ka-0018",
-    "name": "Gece Çanta",
-    "brand": "Çamlık",
-    "price": 548,
-    "description": "Çamlık tarafından kurgulanan gece çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
-    "category": "aksesuar",
-    "audiences": [
-      "aksesuar",
-      "bez-poset",
-      "karaca-koleksiyonu"
-    ],
-    "sections": [
-      "aksesuar"
-    ],
-    "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
-    "sizes": [
-      "Standart"
-    ],
-    "availableSizes": [
-      "Standart"
-    ],
-    "requiresSize": false,
-    "material": "Dokuma kumaş",
-    "care": [
-      "30 °C’de benzer renklerle yıkayın."
-    ],
-    "inStock": true,
-    "featured": false,
-    "isNew": true,
-    "gift": true
-  },
-  {
     "id": "KA-0019",
     "code": "KA-0019",
     "slug": "gece-sapka-ka-0019",
     "name": "Gece Şapka",
     "brand": "Saha 12",
     "price": 623,
-    "description": "Saha 12 tarafından kurgulanan gece şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -999,10 +1047,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -1020,61 +1068,13 @@
     "gift": true
   },
   {
-    "id": "KA-0020",
-    "code": "KA-0020",
-    "slug": "gece-tek-alt-ka-0020",
-    "name": "Gece Tek Alt",
-    "brand": "Duru Dokuma",
-    "price": 698,
-    "description": "Duru Dokuma tarafından kurgulanan gece tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
-    "category": "erkek",
-    "audiences": [
-      "erkek",
-      "unisex",
-      "erkek-antrenman-tek-alt"
-    ],
-    "sections": [
-      "giyim"
-    ],
-    "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
-    "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "availableSizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-    ],
-    "requiresSize": true,
-    "material": "Dokuma kumaş",
-    "care": [
-      "30 °C’de benzer renklerle yıkayın."
-    ],
-    "inStock": true,
-    "featured": false,
-    "isNew": true,
-    "gift": false
-  },
-  {
     "id": "KA-0021",
     "code": "KA-0021",
     "slug": "gece-canta-ka-0021",
     "name": "Gece Çanta",
     "brand": "Kuzey Parkur",
     "price": 773,
-    "description": "Kuzey Parkur tarafından kurgulanan gece çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -1087,10 +1087,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -1115,7 +1115,7 @@
     "name": "Gece Atkı",
     "brand": "Eşik",
     "price": 848,
-    "description": "Eşik tarafından kurgulanan gece atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -1124,10 +1124,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -1151,7 +1151,7 @@
     "name": "Gece Forma",
     "brand": "Ada Atletik",
     "price": 923,
-    "description": "Ada Atletik tarafından kurgulanan gece forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -1163,7 +1163,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -1200,7 +1200,7 @@
     "name": "Gece Forma",
     "brand": "Gün Işığı",
     "price": 998,
-    "description": "Gün Işığı tarafından kurgulanan gece forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -1212,7 +1212,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -1249,7 +1249,7 @@
     "name": "Gece Forma",
     "brand": "Kıyı Spor",
     "price": 1073,
-    "description": "Kıyı Spor tarafından kurgulanan gece forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -1264,7 +1264,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -1302,7 +1302,7 @@
     "name": "Gece T-shirt",
     "brand": "Çamlık",
     "price": 1148,
-    "description": "Çamlık tarafından kurgulanan gece t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -1312,7 +1312,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -1349,7 +1349,7 @@
     "name": "Gece T-shirt",
     "brand": "Saha 12",
     "price": 1223,
-    "description": "Saha 12 tarafından kurgulanan gece t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -1359,7 +1359,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -1396,7 +1396,7 @@
     "name": "Gece Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1298,
-    "description": "Duru Dokuma tarafından kurgulanan gece sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -1409,7 +1409,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -1446,7 +1446,7 @@
     "name": "Gece Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1373,
-    "description": "Kuzey Parkur tarafından kurgulanan gece sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -1460,7 +1460,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -1498,7 +1498,7 @@
     "name": "Gece Mont / Ceket",
     "brand": "Eşik",
     "price": 1448,
-    "description": "Eşik tarafından kurgulanan gece mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -1508,7 +1508,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -1545,7 +1545,7 @@
     "name": "Gece Şort",
     "brand": "Ada Atletik",
     "price": 1523,
-    "description": "Ada Atletik tarafından kurgulanan gece şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -1554,7 +1554,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -1591,7 +1591,7 @@
     "name": "Gece Bebek Body",
     "brand": "Gün Işığı",
     "price": 1598,
-    "description": "Gün Işığı tarafından kurgulanan gece bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -1600,7 +1600,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -1631,7 +1631,7 @@
     "name": "Rota Bere",
     "brand": "Kıyı Spor",
     "price": 497,
-    "description": "Kıyı Spor tarafından kurgulanan rota bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -1642,7 +1642,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -1670,7 +1670,7 @@
     "name": "Rota Çanta",
     "brand": "Çamlık",
     "price": 572,
-    "description": "Çamlık tarafından kurgulanan rota çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -1681,7 +1681,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -1708,7 +1708,7 @@
     "name": "Rota Şapka",
     "brand": "Saha 12",
     "price": 647,
-    "description": "Saha 12 tarafından kurgulanan rota şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -1718,10 +1718,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -1745,7 +1745,7 @@
     "name": "Rota Tek Alt",
     "brand": "Duru Dokuma",
     "price": 722,
-    "description": "Duru Dokuma tarafından kurgulanan rota tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -1756,10 +1756,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -1793,7 +1793,7 @@
     "name": "Rota Çanta",
     "brand": "Kuzey Parkur",
     "price": 797,
-    "description": "Kuzey Parkur tarafından kurgulanan rota çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -1806,10 +1806,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -1834,7 +1834,7 @@
     "name": "Rota Atkı",
     "brand": "Eşik",
     "price": 872,
-    "description": "Eşik tarafından kurgulanan rota atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -1843,10 +1843,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -1870,7 +1870,7 @@
     "name": "Rota Forma",
     "brand": "Ada Atletik",
     "price": 947,
-    "description": "Ada Atletik tarafından kurgulanan rota forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -1882,7 +1882,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -1919,7 +1919,7 @@
     "name": "Rota Forma",
     "brand": "Gün Işığı",
     "price": 1022,
-    "description": "Gün Işığı tarafından kurgulanan rota forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -1931,7 +1931,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -1968,7 +1968,7 @@
     "name": "Rota Forma",
     "brand": "Kıyı Spor",
     "price": 1097,
-    "description": "Kıyı Spor tarafından kurgulanan rota forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -1983,7 +1983,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -2021,7 +2021,7 @@
     "name": "Rota T-shirt",
     "brand": "Çamlık",
     "price": 1172,
-    "description": "Çamlık tarafından kurgulanan rota t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -2031,7 +2031,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -2068,7 +2068,7 @@
     "name": "Rota T-shirt",
     "brand": "Saha 12",
     "price": 1247,
-    "description": "Saha 12 tarafından kurgulanan rota t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -2078,7 +2078,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -2115,7 +2115,7 @@
     "name": "Rota Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1322,
-    "description": "Duru Dokuma tarafından kurgulanan rota sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -2128,7 +2128,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -2165,7 +2165,7 @@
     "name": "Rota Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1397,
-    "description": "Kuzey Parkur tarafından kurgulanan rota sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -2179,7 +2179,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -2217,7 +2217,7 @@
     "name": "Rota Mont / Ceket",
     "brand": "Eşik",
     "price": 1472,
-    "description": "Eşik tarafından kurgulanan rota mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -2227,7 +2227,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -2264,7 +2264,7 @@
     "name": "Rota Şort",
     "brand": "Ada Atletik",
     "price": 1547,
-    "description": "Ada Atletik tarafından kurgulanan rota şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -2273,7 +2273,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -2310,7 +2310,7 @@
     "name": "Rota Bebek Body",
     "brand": "Gün Işığı",
     "price": 1622,
-    "description": "Gün Işığı tarafından kurgulanan rota bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -2319,7 +2319,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -2350,7 +2350,7 @@
     "name": "Sahil Bere",
     "brand": "Kıyı Spor",
     "price": 521,
-    "description": "Kıyı Spor tarafından kurgulanan sahil bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -2361,7 +2361,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -2389,7 +2389,7 @@
     "name": "Sahil Çanta",
     "brand": "Çamlık",
     "price": 596,
-    "description": "Çamlık tarafından kurgulanan sahil çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -2400,7 +2400,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -2427,7 +2427,7 @@
     "name": "Sahil Şapka",
     "brand": "Saha 12",
     "price": 671,
-    "description": "Saha 12 tarafından kurgulanan sahil şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -2437,10 +2437,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -2464,7 +2464,7 @@
     "name": "Sahil Tek Alt",
     "brand": "Duru Dokuma",
     "price": 746,
-    "description": "Duru Dokuma tarafından kurgulanan sahil tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -2475,10 +2475,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -2512,7 +2512,7 @@
     "name": "Sahil Çanta",
     "brand": "Kuzey Parkur",
     "price": 821,
-    "description": "Kuzey Parkur tarafından kurgulanan sahil çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -2525,10 +2525,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -2553,7 +2553,7 @@
     "name": "Sahil Atkı",
     "brand": "Eşik",
     "price": 896,
-    "description": "Eşik tarafından kurgulanan sahil atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -2562,10 +2562,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -2589,7 +2589,7 @@
     "name": "Sahil Forma",
     "brand": "Ada Atletik",
     "price": 971,
-    "description": "Ada Atletik tarafından kurgulanan sahil forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -2601,7 +2601,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -2638,7 +2638,7 @@
     "name": "Sahil Forma",
     "brand": "Gün Işığı",
     "price": 1046,
-    "description": "Gün Işığı tarafından kurgulanan sahil forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -2650,7 +2650,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -2687,7 +2687,7 @@
     "name": "Sahil Forma",
     "brand": "Kıyı Spor",
     "price": 1121,
-    "description": "Kıyı Spor tarafından kurgulanan sahil forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -2702,7 +2702,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -2740,7 +2740,7 @@
     "name": "Sahil T-shirt",
     "brand": "Çamlık",
     "price": 1196,
-    "description": "Çamlık tarafından kurgulanan sahil t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -2750,7 +2750,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -2787,7 +2787,7 @@
     "name": "Sahil T-shirt",
     "brand": "Saha 12",
     "price": 1271,
-    "description": "Saha 12 tarafından kurgulanan sahil t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -2797,7 +2797,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -2834,7 +2834,7 @@
     "name": "Sahil Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1346,
-    "description": "Duru Dokuma tarafından kurgulanan sahil sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -2847,7 +2847,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -2884,7 +2884,7 @@
     "name": "Sahil Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1421,
-    "description": "Kuzey Parkur tarafından kurgulanan sahil sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -2898,7 +2898,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -2936,7 +2936,7 @@
     "name": "Sahil Mont / Ceket",
     "brand": "Eşik",
     "price": 1496,
-    "description": "Eşik tarafından kurgulanan sahil mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -2946,7 +2946,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -2983,7 +2983,7 @@
     "name": "Sahil Şort",
     "brand": "Ada Atletik",
     "price": 1571,
-    "description": "Ada Atletik tarafından kurgulanan sahil şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -2992,7 +2992,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -3029,7 +3029,7 @@
     "name": "Sahil Bebek Body",
     "brand": "Gün Işığı",
     "price": 1646,
-    "description": "Gün Işığı tarafından kurgulanan sahil bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -3038,7 +3038,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -3069,7 +3069,7 @@
     "name": "Vadi Bere",
     "brand": "Kıyı Spor",
     "price": 545,
-    "description": "Kıyı Spor tarafından kurgulanan vadi bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -3080,7 +3080,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -3108,7 +3108,7 @@
     "name": "Vadi Çanta",
     "brand": "Çamlık",
     "price": 620,
-    "description": "Çamlık tarafından kurgulanan vadi çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -3119,7 +3119,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -3146,7 +3146,7 @@
     "name": "Vadi Şapka",
     "brand": "Saha 12",
     "price": 695,
-    "description": "Saha 12 tarafından kurgulanan vadi şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -3156,10 +3156,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -3183,7 +3183,7 @@
     "name": "Vadi Tek Alt",
     "brand": "Duru Dokuma",
     "price": 770,
-    "description": "Duru Dokuma tarafından kurgulanan vadi tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -3194,10 +3194,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -3231,7 +3231,7 @@
     "name": "Vadi Çanta",
     "brand": "Kuzey Parkur",
     "price": 845,
-    "description": "Kuzey Parkur tarafından kurgulanan vadi çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -3244,10 +3244,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -3272,7 +3272,7 @@
     "name": "Vadi Atkı",
     "brand": "Eşik",
     "price": 920,
-    "description": "Eşik tarafından kurgulanan vadi atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -3281,10 +3281,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -3308,7 +3308,7 @@
     "name": "Vadi Forma",
     "brand": "Ada Atletik",
     "price": 995,
-    "description": "Ada Atletik tarafından kurgulanan vadi forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -3320,7 +3320,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -3357,7 +3357,7 @@
     "name": "Vadi Forma",
     "brand": "Gün Işığı",
     "price": 1070,
-    "description": "Gün Işığı tarafından kurgulanan vadi forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -3369,7 +3369,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -3406,7 +3406,7 @@
     "name": "Vadi Forma",
     "brand": "Kıyı Spor",
     "price": 1145,
-    "description": "Kıyı Spor tarafından kurgulanan vadi forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -3421,7 +3421,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -3459,7 +3459,7 @@
     "name": "Vadi T-shirt",
     "brand": "Çamlık",
     "price": 1220,
-    "description": "Çamlık tarafından kurgulanan vadi t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -3469,7 +3469,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -3506,7 +3506,7 @@
     "name": "Vadi T-shirt",
     "brand": "Saha 12",
     "price": 1295,
-    "description": "Saha 12 tarafından kurgulanan vadi t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -3516,7 +3516,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -3553,7 +3553,7 @@
     "name": "Vadi Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1370,
-    "description": "Duru Dokuma tarafından kurgulanan vadi sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -3566,7 +3566,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -3603,7 +3603,7 @@
     "name": "Vadi Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1445,
-    "description": "Kuzey Parkur tarafından kurgulanan vadi sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -3617,7 +3617,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -3655,7 +3655,7 @@
     "name": "Vadi Mont / Ceket",
     "brand": "Eşik",
     "price": 1520,
-    "description": "Eşik tarafından kurgulanan vadi mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -3665,7 +3665,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -3702,7 +3702,7 @@
     "name": "Vadi Şort",
     "brand": "Ada Atletik",
     "price": 1595,
-    "description": "Ada Atletik tarafından kurgulanan vadi şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -3711,7 +3711,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -3748,7 +3748,7 @@
     "name": "Vadi Bebek Body",
     "brand": "Gün Işığı",
     "price": 1670,
-    "description": "Gün Işığı tarafından kurgulanan vadi bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -3757,7 +3757,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -3788,7 +3788,7 @@
     "name": "Yamaç Bere",
     "brand": "Kıyı Spor",
     "price": 569,
-    "description": "Kıyı Spor tarafından kurgulanan yamaç bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -3799,7 +3799,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -3827,7 +3827,7 @@
     "name": "Yamaç Çanta",
     "brand": "Çamlık",
     "price": 644,
-    "description": "Çamlık tarafından kurgulanan yamaç çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -3838,7 +3838,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -3865,7 +3865,7 @@
     "name": "Yamaç Şapka",
     "brand": "Saha 12",
     "price": 719,
-    "description": "Saha 12 tarafından kurgulanan yamaç şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -3875,10 +3875,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -3902,7 +3902,7 @@
     "name": "Yamaç Tek Alt",
     "brand": "Duru Dokuma",
     "price": 794,
-    "description": "Duru Dokuma tarafından kurgulanan yamaç tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -3913,10 +3913,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -3950,7 +3950,7 @@
     "name": "Yamaç Çanta",
     "brand": "Kuzey Parkur",
     "price": 869,
-    "description": "Kuzey Parkur tarafından kurgulanan yamaç çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -3963,10 +3963,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -3991,7 +3991,7 @@
     "name": "Yamaç Atkı",
     "brand": "Eşik",
     "price": 944,
-    "description": "Eşik tarafından kurgulanan yamaç atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -4000,10 +4000,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -4027,7 +4027,7 @@
     "name": "Yamaç Forma",
     "brand": "Ada Atletik",
     "price": 1019,
-    "description": "Ada Atletik tarafından kurgulanan yamaç forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -4039,7 +4039,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -4076,7 +4076,7 @@
     "name": "Yamaç Forma",
     "brand": "Gün Işığı",
     "price": 1094,
-    "description": "Gün Işığı tarafından kurgulanan yamaç forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -4088,7 +4088,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -4125,7 +4125,7 @@
     "name": "Yamaç Forma",
     "brand": "Kıyı Spor",
     "price": 1169,
-    "description": "Kıyı Spor tarafından kurgulanan yamaç forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -4140,7 +4140,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -4178,7 +4178,7 @@
     "name": "Yamaç T-shirt",
     "brand": "Çamlık",
     "price": 1244,
-    "description": "Çamlık tarafından kurgulanan yamaç t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -4188,7 +4188,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -4225,7 +4225,7 @@
     "name": "Yamaç T-shirt",
     "brand": "Saha 12",
     "price": 1319,
-    "description": "Saha 12 tarafından kurgulanan yamaç t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -4235,7 +4235,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -4272,7 +4272,7 @@
     "name": "Yamaç Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1394,
-    "description": "Duru Dokuma tarafından kurgulanan yamaç sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -4285,7 +4285,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -4322,7 +4322,7 @@
     "name": "Yamaç Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1469,
-    "description": "Kuzey Parkur tarafından kurgulanan yamaç sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -4336,7 +4336,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -4374,7 +4374,7 @@
     "name": "Yamaç Mont / Ceket",
     "brand": "Eşik",
     "price": 1544,
-    "description": "Eşik tarafından kurgulanan yamaç mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -4384,7 +4384,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -4421,7 +4421,7 @@
     "name": "Yamaç Şort",
     "brand": "Ada Atletik",
     "price": 1619,
-    "description": "Ada Atletik tarafından kurgulanan yamaç şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -4430,7 +4430,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -4467,7 +4467,7 @@
     "name": "Yamaç Bebek Body",
     "brand": "Gün Işığı",
     "price": 1694,
-    "description": "Gün Işığı tarafından kurgulanan yamaç bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -4476,7 +4476,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -4507,7 +4507,7 @@
     "name": "Kıyı Bere",
     "brand": "Kıyı Spor",
     "price": 593,
-    "description": "Kıyı Spor tarafından kurgulanan kıyı bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -4518,7 +4518,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -4546,7 +4546,7 @@
     "name": "Kıyı Çanta",
     "brand": "Çamlık",
     "price": 668,
-    "description": "Çamlık tarafından kurgulanan kıyı çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -4557,7 +4557,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -4584,7 +4584,7 @@
     "name": "Kıyı Şapka",
     "brand": "Saha 12",
     "price": 743,
-    "description": "Saha 12 tarafından kurgulanan kıyı şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -4594,10 +4594,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -4621,7 +4621,7 @@
     "name": "Kıyı Tek Alt",
     "brand": "Duru Dokuma",
     "price": 818,
-    "description": "Duru Dokuma tarafından kurgulanan kıyı tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -4632,10 +4632,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -4669,7 +4669,7 @@
     "name": "Kıyı Çanta",
     "brand": "Kuzey Parkur",
     "price": 893,
-    "description": "Kuzey Parkur tarafından kurgulanan kıyı çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -4682,10 +4682,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -4710,7 +4710,7 @@
     "name": "Kıyı Atkı",
     "brand": "Eşik",
     "price": 968,
-    "description": "Eşik tarafından kurgulanan kıyı atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -4719,10 +4719,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -4746,7 +4746,7 @@
     "name": "Kıyı Forma",
     "brand": "Ada Atletik",
     "price": 1043,
-    "description": "Ada Atletik tarafından kurgulanan kıyı forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -4758,7 +4758,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -4795,7 +4795,7 @@
     "name": "Kıyı Forma",
     "brand": "Gün Işığı",
     "price": 1118,
-    "description": "Gün Işığı tarafından kurgulanan kıyı forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -4807,7 +4807,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -4844,7 +4844,7 @@
     "name": "Kıyı Forma",
     "brand": "Kıyı Spor",
     "price": 1193,
-    "description": "Kıyı Spor tarafından kurgulanan kıyı forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -4859,7 +4859,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -4897,7 +4897,7 @@
     "name": "Kıyı T-shirt",
     "brand": "Çamlık",
     "price": 1268,
-    "description": "Çamlık tarafından kurgulanan kıyı t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -4907,7 +4907,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -4944,7 +4944,7 @@
     "name": "Kıyı T-shirt",
     "brand": "Saha 12",
     "price": 1343,
-    "description": "Saha 12 tarafından kurgulanan kıyı t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -4954,7 +4954,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -4991,7 +4991,7 @@
     "name": "Kıyı Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1418,
-    "description": "Duru Dokuma tarafından kurgulanan kıyı sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -5004,7 +5004,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -5041,7 +5041,7 @@
     "name": "Kıyı Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1493,
-    "description": "Kuzey Parkur tarafından kurgulanan kıyı sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -5055,7 +5055,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -5093,7 +5093,7 @@
     "name": "Kıyı Mont / Ceket",
     "brand": "Eşik",
     "price": 1568,
-    "description": "Eşik tarafından kurgulanan kıyı mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -5103,7 +5103,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -5140,7 +5140,7 @@
     "name": "Kıyı Şort",
     "brand": "Ada Atletik",
     "price": 1643,
-    "description": "Ada Atletik tarafından kurgulanan kıyı şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -5149,7 +5149,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -5186,7 +5186,7 @@
     "name": "Kıyı Bebek Body",
     "brand": "Gün Işığı",
     "price": 1718,
-    "description": "Gün Işığı tarafından kurgulanan kıyı bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -5195,7 +5195,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -5226,7 +5226,7 @@
     "name": "Koru Bere",
     "brand": "Kıyı Spor",
     "price": 617,
-    "description": "Kıyı Spor tarafından kurgulanan koru bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -5237,7 +5237,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -5265,7 +5265,7 @@
     "name": "Koru Çanta",
     "brand": "Çamlık",
     "price": 692,
-    "description": "Çamlık tarafından kurgulanan koru çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -5276,7 +5276,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -5303,7 +5303,7 @@
     "name": "Koru Şapka",
     "brand": "Saha 12",
     "price": 767,
-    "description": "Saha 12 tarafından kurgulanan koru şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -5313,10 +5313,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -5340,7 +5340,7 @@
     "name": "Koru Tek Alt",
     "brand": "Duru Dokuma",
     "price": 842,
-    "description": "Duru Dokuma tarafından kurgulanan koru tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -5351,10 +5351,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -5388,7 +5388,7 @@
     "name": "Koru Çanta",
     "brand": "Kuzey Parkur",
     "price": 917,
-    "description": "Kuzey Parkur tarafından kurgulanan koru çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -5401,10 +5401,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -5429,7 +5429,7 @@
     "name": "Koru Atkı",
     "brand": "Eşik",
     "price": 992,
-    "description": "Eşik tarafından kurgulanan koru atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -5438,10 +5438,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -5465,7 +5465,7 @@
     "name": "Koru Forma",
     "brand": "Ada Atletik",
     "price": 1067,
-    "description": "Ada Atletik tarafından kurgulanan koru forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -5477,7 +5477,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -5514,7 +5514,7 @@
     "name": "Koru Forma",
     "brand": "Gün Işığı",
     "price": 1142,
-    "description": "Gün Işığı tarafından kurgulanan koru forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -5526,7 +5526,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -5563,7 +5563,7 @@
     "name": "Koru Forma",
     "brand": "Kıyı Spor",
     "price": 1217,
-    "description": "Kıyı Spor tarafından kurgulanan koru forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -5578,7 +5578,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -5616,7 +5616,7 @@
     "name": "Koru T-shirt",
     "brand": "Çamlık",
     "price": 1292,
-    "description": "Çamlık tarafından kurgulanan koru t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -5626,7 +5626,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -5663,7 +5663,7 @@
     "name": "Koru T-shirt",
     "brand": "Saha 12",
     "price": 1367,
-    "description": "Saha 12 tarafından kurgulanan koru t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -5673,7 +5673,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -5710,7 +5710,7 @@
     "name": "Koru Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1442,
-    "description": "Duru Dokuma tarafından kurgulanan koru sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -5723,7 +5723,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -5760,7 +5760,7 @@
     "name": "Koru Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1517,
-    "description": "Kuzey Parkur tarafından kurgulanan koru sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -5774,7 +5774,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -5812,7 +5812,7 @@
     "name": "Koru Mont / Ceket",
     "brand": "Eşik",
     "price": 1592,
-    "description": "Eşik tarafından kurgulanan koru mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -5822,7 +5822,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -5859,7 +5859,7 @@
     "name": "Koru Şort",
     "brand": "Ada Atletik",
     "price": 1667,
-    "description": "Ada Atletik tarafından kurgulanan koru şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -5868,7 +5868,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -5905,7 +5905,7 @@
     "name": "Koru Bebek Body",
     "brand": "Gün Işığı",
     "price": 1742,
-    "description": "Gün Işığı tarafından kurgulanan koru bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -5914,7 +5914,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -5945,7 +5945,7 @@
     "name": "Mola Bere",
     "brand": "Kıyı Spor",
     "price": 641,
-    "description": "Kıyı Spor tarafından kurgulanan mola bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -5956,7 +5956,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -5984,7 +5984,7 @@
     "name": "Mola Çanta",
     "brand": "Çamlık",
     "price": 716,
-    "description": "Çamlık tarafından kurgulanan mola çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -5995,7 +5995,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -6022,7 +6022,7 @@
     "name": "Mola Şapka",
     "brand": "Saha 12",
     "price": 791,
-    "description": "Saha 12 tarafından kurgulanan mola şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -6032,10 +6032,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -6059,7 +6059,7 @@
     "name": "Mola Tek Alt",
     "brand": "Duru Dokuma",
     "price": 866,
-    "description": "Duru Dokuma tarafından kurgulanan mola tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -6070,10 +6070,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -6107,7 +6107,7 @@
     "name": "Mola Çanta",
     "brand": "Kuzey Parkur",
     "price": 941,
-    "description": "Kuzey Parkur tarafından kurgulanan mola çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -6120,10 +6120,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -6148,7 +6148,7 @@
     "name": "Mola Atkı",
     "brand": "Eşik",
     "price": 1016,
-    "description": "Eşik tarafından kurgulanan mola atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -6157,10 +6157,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -6184,7 +6184,7 @@
     "name": "Mola Forma",
     "brand": "Ada Atletik",
     "price": 1091,
-    "description": "Ada Atletik tarafından kurgulanan mola forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -6196,7 +6196,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -6233,7 +6233,7 @@
     "name": "Mola Forma",
     "brand": "Gün Işığı",
     "price": 1166,
-    "description": "Gün Işığı tarafından kurgulanan mola forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -6245,7 +6245,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -6282,7 +6282,7 @@
     "name": "Mola Forma",
     "brand": "Kıyı Spor",
     "price": 1241,
-    "description": "Kıyı Spor tarafından kurgulanan mola forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -6297,7 +6297,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -6335,7 +6335,7 @@
     "name": "Mola T-shirt",
     "brand": "Çamlık",
     "price": 1316,
-    "description": "Çamlık tarafından kurgulanan mola t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -6345,7 +6345,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -6382,7 +6382,7 @@
     "name": "Mola T-shirt",
     "brand": "Saha 12",
     "price": 1391,
-    "description": "Saha 12 tarafından kurgulanan mola t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -6392,7 +6392,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -6429,7 +6429,7 @@
     "name": "Mola Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1466,
-    "description": "Duru Dokuma tarafından kurgulanan mola sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -6442,7 +6442,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -6479,7 +6479,7 @@
     "name": "Mola Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1541,
-    "description": "Kuzey Parkur tarafından kurgulanan mola sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -6493,7 +6493,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -6531,7 +6531,7 @@
     "name": "Mola Mont / Ceket",
     "brand": "Eşik",
     "price": 1616,
-    "description": "Eşik tarafından kurgulanan mola mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -6541,7 +6541,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -6578,7 +6578,7 @@
     "name": "Mola Şort",
     "brand": "Ada Atletik",
     "price": 1691,
-    "description": "Ada Atletik tarafından kurgulanan mola şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -6587,7 +6587,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -6624,7 +6624,7 @@
     "name": "Mola Bebek Body",
     "brand": "Gün Işığı",
     "price": 1766,
-    "description": "Gün Işığı tarafından kurgulanan mola bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -6633,7 +6633,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -6664,7 +6664,7 @@
     "name": "Şafak Bere",
     "brand": "Kıyı Spor",
     "price": 665,
-    "description": "Kıyı Spor tarafından kurgulanan şafak bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -6675,7 +6675,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -6703,7 +6703,7 @@
     "name": "Şafak Çanta",
     "brand": "Çamlık",
     "price": 740,
-    "description": "Çamlık tarafından kurgulanan şafak çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -6714,7 +6714,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -6741,7 +6741,7 @@
     "name": "Şafak Şapka",
     "brand": "Saha 12",
     "price": 815,
-    "description": "Saha 12 tarafından kurgulanan şafak şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -6751,10 +6751,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -6778,7 +6778,7 @@
     "name": "Şafak Tek Alt",
     "brand": "Duru Dokuma",
     "price": 890,
-    "description": "Duru Dokuma tarafından kurgulanan şafak tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -6789,10 +6789,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -6826,7 +6826,7 @@
     "name": "Şafak Çanta",
     "brand": "Kuzey Parkur",
     "price": 965,
-    "description": "Kuzey Parkur tarafından kurgulanan şafak çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -6839,10 +6839,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -6867,7 +6867,7 @@
     "name": "Şafak Atkı",
     "brand": "Eşik",
     "price": 1040,
-    "description": "Eşik tarafından kurgulanan şafak atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -6876,10 +6876,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -6903,7 +6903,7 @@
     "name": "Şafak Forma",
     "brand": "Ada Atletik",
     "price": 1115,
-    "description": "Ada Atletik tarafından kurgulanan şafak forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -6915,7 +6915,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Fildişi",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-0.webp",
     "hoverImage": "/images/studio/piece-0-back.webp",
     "secondImage": "/images/studio/piece-0-back.webp",
@@ -6952,7 +6952,7 @@
     "name": "Şafak Forma",
     "brand": "Gün Işığı",
     "price": 1190,
-    "description": "Gün Işığı tarafından kurgulanan şafak forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "futbol",
     "audiences": [
       "futbol",
@@ -6964,7 +6964,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Orman",
+    "color": "Siyah",
     "image": "/images/studio/piece-1.webp",
     "hoverImage": "/images/studio/piece-1-back.webp",
     "secondImage": "/images/studio/piece-1-back.webp",
@@ -7001,7 +7001,7 @@
     "name": "Şafak Forma",
     "brand": "Kıyı Spor",
     "price": 1265,
-    "description": "Kıyı Spor tarafından kurgulanan şafak forma, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Hafif dokuma, rahat kesim ve maç günü kullanımına uygun kısa kollu forma.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -7016,7 +7016,7 @@
       "mac-urunleri"
     ],
     "type": "Forma",
-    "color": "Kiremit",
+    "color": "Beyaz-Kırmızı",
     "image": "/images/studio/piece-2.webp",
     "hoverImage": "/images/studio/piece-2-back.webp",
     "secondImage": "/images/studio/piece-2-back.webp",
@@ -7054,7 +7054,7 @@
     "name": "Şafak T-shirt",
     "brand": "Çamlık",
     "price": 1340,
-    "description": "Çamlık tarafından kurgulanan şafak t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -7064,7 +7064,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Antrasit",
+    "color": "Siyah",
     "image": "/images/studio/piece-3.webp",
     "hoverImage": "/images/studio/piece-3-back.webp",
     "secondImage": "/images/studio/piece-3-back.webp",
@@ -7101,7 +7101,7 @@
     "name": "Şafak T-shirt",
     "brand": "Saha 12",
     "price": 1415,
-    "description": "Saha 12 tarafından kurgulanan şafak t-shirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -7111,7 +7111,7 @@
       "giyim"
     ],
     "type": "T-shirt",
-    "color": "Kum",
+    "color": "Beyaz",
     "image": "/images/studio/piece-4.webp",
     "hoverImage": "/images/studio/piece-4-back.webp",
     "secondImage": "/images/studio/piece-4-back.webp",
@@ -7148,7 +7148,7 @@
     "name": "Şafak Sweatshirt",
     "brand": "Duru Dokuma",
     "price": 1490,
-    "description": "Duru Dokuma tarafından kurgulanan şafak sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "kadin",
     "audiences": [
       "kadin",
@@ -7161,7 +7161,7 @@
       "giyim"
     ],
     "type": "Sweatshirt",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-5.webp",
     "hoverImage": "/images/studio/piece-5-back.webp",
     "secondImage": "/images/studio/piece-5-back.webp",
@@ -7198,7 +7198,7 @@
     "name": "Şafak Sweatshirt",
     "brand": "Kuzey Parkur",
     "price": 1565,
-    "description": "Kuzey Parkur tarafından kurgulanan şafak sweatshirt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -7212,7 +7212,7 @@
       "kamp-antrenman"
     ],
     "type": "Sweatshirt",
-    "color": "Fildişi",
+    "color": "Gri",
     "image": "/images/studio/piece-6.webp",
     "hoverImage": "/images/studio/piece-6-back.webp",
     "secondImage": "/images/studio/piece-6-back.webp",
@@ -7250,7 +7250,7 @@
     "name": "Şafak Mont / Ceket",
     "brand": "Eşik",
     "price": 1640,
-    "description": "Eşik tarafından kurgulanan şafak mont / ceket, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -7260,7 +7260,7 @@
       "giyim"
     ],
     "type": "Mont / Ceket",
-    "color": "Orman",
+    "color": "Siyah-Beyaz",
     "image": "/images/studio/piece-7.webp",
     "hoverImage": "/images/studio/piece-7-back.webp",
     "secondImage": "/images/studio/piece-7-back.webp",
@@ -7297,7 +7297,7 @@
     "name": "Şafak Şort",
     "brand": "Ada Atletik",
     "price": 1715,
-    "description": "Ada Atletik tarafından kurgulanan şafak şort, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "cocuk",
     "audiences": [
       "cocuk"
@@ -7306,7 +7306,7 @@
       "giyim"
     ],
     "type": "Şort",
-    "color": "Kiremit",
+    "color": "Siyah",
     "image": "/images/studio/piece-8.webp",
     "hoverImage": "/images/studio/piece-8-back.webp",
     "secondImage": "/images/studio/piece-8-back.webp",
@@ -7343,7 +7343,7 @@
     "name": "Şafak Bebek Body",
     "brand": "Gün Işığı",
     "price": 1790,
-    "description": "Gün Işığı tarafından kurgulanan şafak bebek body, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Yumuşak dokulu, çıtçıtlı ve rahat kesimli bebek body.",
     "category": "bebek",
     "audiences": [
       "bebek"
@@ -7352,7 +7352,7 @@
       "giyim"
     ],
     "type": "Bebek Body",
-    "color": "Antrasit",
+    "color": "Beyaz",
     "image": "/images/studio/piece-9.webp",
     "hoverImage": "/images/studio/piece-9-back.webp",
     "secondImage": "/images/studio/piece-9-back.webp",
@@ -7383,7 +7383,7 @@
     "name": "Parkur Bere",
     "brand": "Kıyı Spor",
     "price": 689,
-    "description": "Kıyı Spor tarafından kurgulanan parkur bere, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -7394,7 +7394,7 @@
       "aksesuar"
     ],
     "type": "Bere",
-    "color": "Kum",
+    "color": "Siyah",
     "image": "/images/studio/piece-10.webp",
     "hoverImage": "/images/studio/piece-10-back.webp",
     "secondImage": "/images/studio/piece-10-back.webp",
@@ -7422,7 +7422,7 @@
     "name": "Parkur Çanta",
     "brand": "Çamlık",
     "price": 764,
-    "description": "Çamlık tarafından kurgulanan parkur çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "aksesuar",
     "audiences": [
       "aksesuar",
@@ -7433,7 +7433,7 @@
       "aksesuar"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
+    "color": "Siyah",
     "image": "/images/studio/piece-11.webp",
     "hoverImage": "/images/studio/piece-11-back.webp",
     "secondImage": "/images/studio/piece-11-back.webp",
@@ -7460,7 +7460,7 @@
     "name": "Parkur Şapka",
     "brand": "Saha 12",
     "price": 839,
-    "description": "Saha 12 tarafından kurgulanan parkur şapka, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -7470,10 +7470,10 @@
       "aksesuar"
     ],
     "type": "Şapka",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-12.webp",
+    "hoverImage": "/images/studio/piece-12-back.webp",
+    "secondImage": "/images/studio/piece-12-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -7497,7 +7497,7 @@
     "name": "Parkur Tek Alt",
     "brand": "Duru Dokuma",
     "price": 914,
-    "description": "Duru Dokuma tarafından kurgulanan parkur tek alt, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Spor ve günlük kullanım için rahat kesim ve hareket özgürlüğü.",
     "category": "erkek",
     "audiences": [
       "erkek",
@@ -7508,10 +7508,10 @@
       "giyim"
     ],
     "type": "Tek Alt",
-    "color": "Kiremit",
-    "image": "/images/studio/piece-8.webp",
-    "hoverImage": "/images/studio/piece-8-back.webp",
-    "secondImage": "/images/studio/piece-8-back.webp",
+    "color": "Siyah",
+    "image": "/images/studio/piece-13.webp",
+    "hoverImage": "/images/studio/piece-13-back.webp",
+    "secondImage": "/images/studio/piece-13-back.webp",
     "sizes": [
       "XS",
       "S",
@@ -7545,7 +7545,7 @@
     "name": "Parkur Çanta",
     "brand": "Kuzey Parkur",
     "price": 989,
-    "description": "Kuzey Parkur tarafından kurgulanan parkur çanta, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Antrenman eşyaları için fermuarlı bölme ve rahat taşıma askısı.",
     "category": "cocuk",
     "audiences": [
       "cocuk",
@@ -7558,10 +7558,10 @@
       "kirtasiye"
     ],
     "type": "Çanta",
-    "color": "Adaçayı",
-    "image": "/images/studio/piece-11.webp",
-    "hoverImage": "/images/studio/piece-11-back.webp",
-    "secondImage": "/images/studio/piece-11-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-14.webp",
+    "hoverImage": "/images/studio/piece-14-back.webp",
+    "secondImage": "/images/studio/piece-14-back.webp",
     "sizes": [
       "Standart"
     ],
@@ -7586,7 +7586,7 @@
     "name": "Parkur Atkı",
     "brand": "Eşik",
     "price": 1064,
-    "description": "Eşik tarafından kurgulanan parkur atkı, günlük spor giyim koleksiyonunun bir örneğidir.",
+    "description": "Maç günü ve günlük kullanım için sade tasarım.",
     "category": "unisex",
     "audiences": [
       "unisex"
@@ -7595,10 +7595,10 @@
       "aksesuar"
     ],
     "type": "Atkı",
-    "color": "Kum",
-    "image": "/images/studio/piece-10.webp",
-    "hoverImage": "/images/studio/piece-10-back.webp",
-    "secondImage": "/images/studio/piece-10-back.webp",
+    "color": "Siyah-Beyaz",
+    "image": "/images/studio/piece-15.webp",
+    "hoverImage": "/images/studio/piece-15-back.webp",
+    "secondImage": "/images/studio/piece-15-back.webp",
     "sizes": [
       "Standart"
     ],

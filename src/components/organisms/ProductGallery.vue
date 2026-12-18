@@ -79,7 +79,7 @@ function openZoom() {
         v-if="showPrint"
         :print-name="print?.name"
         :print-number="print?.number"
-        :white="product.jerseyVariantId === 'third'"
+        :white="product.jerseyVariantId === 'away'"
       />
       <span class="zoom-label">Büyüt</span>
     </button>
@@ -92,7 +92,7 @@ function openZoom() {
       <button type="button" class="zoom-close" aria-label="Büyük görseli kapat" @click="zoom?.close()">×</button>
       <div v-if="zoomOpen" class="zoom-stage" :class="{ 'zoom-print': showPrint }">
         <img :src="zoomImage" :alt="imageAlt" />
-        <JerseyPrintPreview v-if="showPrint" :print-name="print?.name" :print-number="print?.number" :white="product.jerseyVariantId === 'third'" />
+        <JerseyPrintPreview v-if="showPrint" :print-name="print?.name" :print-number="print?.number" :white="product.jerseyVariantId === 'away'" />
       </div>
     </dialog>
   </section>

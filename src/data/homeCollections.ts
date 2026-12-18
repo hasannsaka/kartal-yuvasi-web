@@ -8,16 +8,16 @@ const tile = (id: string, title: string, image: string) => ({
 })
 
 export const collectionBanners = [
-  tile('karaca-koleksiyonu', 'Karaca Koleksiyonu', 'piece-4.webp'),
-  tile('hediye-karti', 'Hediye Kartı', 'piece-5.webp')
+  tile('karaca-koleksiyonu', 'Ev ve Yaşam', 'hero-tribun.webp'),
+  tile('hediye-karti', 'Hediye Kartı', 'gift-card.webp')
 ]
 
 export const categoryTiles = [
   tile('erkek', 'Erkek', 'piece-7.webp'),
-  tile('kadin', 'Kadın', 'piece-8.webp'),
-  tile('cocuk', 'Çocuk', 'piece-10.webp'),
+  tile('kadin', 'Kadın', 'piece-4.webp'),
+  tile('cocuk', 'Çocuk', 'piece-14.webp'),
   tile('imzali-forma', 'İmzalı Forma', 'piece-0.webp'),
-  tile('aksesuar', 'Aksesuar', 'piece-4.webp'),
-  tile('bebek', 'Bebek', 'piece-6.webp'),
-  tile('umbro', 'Umbro', 'piece-9.webp')
+  tile('aksesuar', 'Aksesuar', 'piece-15.webp'),
+  tile('bebek', 'Bebek', 'piece-9.webp'),
+  tile('umbro', 'Tribün Koleksiyonu', 'piece-1.webp')
 ]

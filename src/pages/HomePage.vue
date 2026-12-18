@@ -23,7 +23,7 @@ const { data: slides } = await useCatalogApi<Banner[]>('/banners')
   <MainTemplate>
 
     <HeroSlider :slides="slides?.data" />
-    <p v-if="catalogError" role="status" class="market-content">Katalog bağlantısı kesildi. Örnek ürünler gösteriliyor.</p>
+    <p v-if="catalogError" role="status" class="catalog-status">Katalog şu anda yüklenemiyor.</p>
 
     <ProductCarousel
       title="En Yeniler"
@@ -44,3 +44,5 @@ const { data: slides } = await useCatalogApi<Banner[]>('/banners')
 
   </MainTemplate>
 </template>
+
+<style scoped>.catalog-status { margin: 16px var(--storefront-gutter); }</style>

@@ -1,17 +1,35 @@
 [
   {
-    "title": "Saha Koleksiyonu",
+    "title": "Siyah Beyaz Kış",
+    "image": "/images/studio/hero-season.webp",
+    "mobileImage": "/images/studio/hero-season-mobile.webp",
+    "to": "/sonbahar-kis",
+    "align": "right"
+  },
+  {
+    "title": "Antrenman Koleksiyonu",
+    "image": "/images/studio/hero-matchday.webp",
+    "to": "/erkek-antrenman-sweatshirt",
+    "align": "right"
+  },
+  {
+    "title": "Retro Formalar",
+    "image": "/images/studio/hero-retro.webp",
+    "to": "/retro-koleksiyon"
+  },
+  {
+    "title": "Maç Günü Formaları",
     "image": "/images/studio/stadium.webp",
     "to": "/futbol"
   },
   {
-    "title": "Antrenman Giyimi",
-    "image": "/images/studio/piece-5.webp",
-    "to": "/erkek"
+    "title": "Tribün Koleksiyonu",
+    "image": "/images/studio/hero-tribun.webp",
+    "to": "/aksesuar"
   },
   {
     "title": "Haftanın Seçkisi",
-    "image": "/images/studio/piece-7.webp",
+    "image": "/images/studio/hero-training.webp",
     "to": "/indirim"
   }
 ]

@@ -110,9 +110,7 @@ function requestAddToCart() {
       printName.value,
       printNumber.value
     ]),
-    name: gender.value === 'Erkek'
-      ? 'NIKE KARTAL ATÖLYE FORMA 26-27'
-      : 'NIKE KARTAL ATÖLYE JR FORMA 26-27',
+    name: product?.name ?? gender.value + ' ' + selectedJersey.value.name + ' Forma',
     image: frontImage.value,
     price: price.value,
     basePrice: jerseyBasePrices[gender.value],
@@ -150,7 +148,7 @@ function applyProduct() {
   <section id="forma-tasarla" class="jersey-section">
 
     <div v-if="mobile" class="jersey-mobile-entry">
-      <h2>#ForzaBeşiktaş</h2>
+      <h2>Formanı Tasarla</h2>
       <button type="button" class="add-button" @click="openDesigner">Forma Tasarla</button>
     </div>
 
@@ -181,7 +179,7 @@ function applyProduct() {
             v-if="showBack && jerseyImage"
             :print-name="printName"
             :print-number="printNumber"
-            :white="selectedJersey.id === 'third'"
+            :white="selectedJersey.id === 'away'"
           />
         </div>
       </div>
@@ -192,7 +190,7 @@ function applyProduct() {
         @submit.prevent="requestAddToCart"
       >
 
-        <h2 v-if="!mobile">#ForzaBeşiktaş</h2>
+        <h2 v-if="!mobile">Formanı Tasarla</h2>
 
         <div v-show="!mobile || mobileStep === 1" class="gender-options">
           <label>
@@ -387,6 +385,7 @@ h2 {
 }
 
 @media (max-width: 800px) {
+  div.jersey-panel { display: none; }
   .jersey-mobile-entry { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; max-width: 480px; padding: 20px; margin: auto; }
   .jersey-mobile-entry .add-button { flex: 0 0 auto; }
   dialog.jersey-panel { position: fixed; inset: 0; width: min(100%, 640px); max-width: none; height: 100%; max-height: 100dvh; margin: 0 auto; padding: 0; border: 0; background: #eee; }
