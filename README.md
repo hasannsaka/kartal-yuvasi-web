@@ -11,7 +11,9 @@ npm ci
 npm run api
 ```
 
-İkinci terminalde `npm run dev` çalıştırın. Mağaza [127.0.0.1:3000](http://127.0.0.1:3000), Express API [127.0.0.1:3001/api/health](http://127.0.0.1:3001/api/health) üzerinden açılır. Farklı bir API adresi için `.env.example` dosyasını `.env` olarak kopyalayıp `NUXT_PUBLIC_CATALOG_API` değerini yazın.
+Geliştirmede \`npm run dev\` tek komutla yerel Express API’yi ve Nuxt’u başlatır. \`npm run api\` ile önceden açılan proje API’si de kullanılabilir. Mağaza [127.0.0.1:3000](http://127.0.0.1:3000) adresindedir. Nuxt, tarayıcı katalog isteklerini kendi \`/catalog-api\` yolu üzerinden Express’e iletir.
+
+Nuxt üretim sunucusunda farklı bir Express adresi için \`NUXT_CATALOG_UPSTREAM\` değerini verin. Sadece statik barındırma kullanılırsa \`npm run generate\` öncesinde \`NUXT_PUBLIC_CATALOG_API\` değerine dışarıdan erişilebilir Express adresini verin; Express ayrı bir süreçte çalışır.
 
 ### Yerel hesap ve örnek sipariş
 

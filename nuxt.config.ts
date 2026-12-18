@@ -24,8 +24,9 @@ export default defineNuxtConfig({
   },
   nitro: { prerender: { crawlLinks: false, routes: staticPages } },
   runtimeConfig: {
+    catalogUpstream: 'http://127.0.0.1:3001/api',
     public: {
-      catalogApi: 'http://127.0.0.1:3001/api',
+      catalogApi: '',
       firebaseEmulators: false,
       firebaseApiKey: '',
       firebaseAuthDomain: '',

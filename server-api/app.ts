@@ -70,7 +70,7 @@ function list(req: Request, res: ProductResponse, initial: Product[], maximum = 
 export const api = express()
 api.disable('x-powered-by')
 api.use(cors({ methods: ['GET', 'HEAD'] }))
-api.get('/api/health', (_, res) => success(res, { status: 'ok' }))
+api.get('/api/health', (_, res) => success(res, { status: 'ok', service: 'kartal-catalog' }))
 api.get('/api/products', (req, res) => list(req, res, products))
 api.get('/api/products/:slug/related', (req, res) => {
   const product = bySlug.get(productAliases[req.params.slug] ?? req.params.slug)
