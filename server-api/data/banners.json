@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Saha Koleksiyonu",
+    "image": "/images/studio/stadium.webp",
+    "to": "/futbol"
+  },
+  {
+    "title": "Antrenman Giyimi",
+    "image": "/images/studio/piece-5.webp",
+    "to": "/erkek"
+  },
+  {
+    "title": "Haftanın Seçkisi",
+    "image": "/images/studio/piece-7.webp",
+    "to": "/indirim"
+  }
+]
