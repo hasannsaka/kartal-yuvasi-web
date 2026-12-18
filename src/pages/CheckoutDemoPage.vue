@@ -1,0 +1,123 @@
+<script setup lang="ts">
+import { useDemoStore } from '../stores/demo'
+import BaseSelect from '../components/atoms/BaseSelect.vue'
+import { computed, ref, watch } from 'vue'
+import DemoNotice from '../components/atoms/DemoNotice.vue'
+import CartTotals from '../components/molecules/CartTotals.vue'
+import { useCartStore } from '../stores/cart'
+import { useAuthStore } from '../stores/auth'
+import { useCheckoutStore } from '../stores/checkout'
+import { formatPrice } from '../data/money'
+import type { Address, Order } from '~/types/commerce'
+
+const route = useRoute()
+const cart = useCartStore()
+const demo = useDemoStore()
+const auth = useAuthStore()
+const checkout = useCheckoutStore()
+const { error, busy, submit } = useFormValidation()
+const { data: savedAddresses } = useUserData(() => auth.uid ? auth.addresses() : Promise.resolve([]), [] as Address[])
+const isSummary = computed(() => route.name === 'checkout-summary')
+const isPayment = computed(() => route.name === 'checkout-payment')
+const title = computed(() => isSummary.value ? 'Sipariş onayı' : isPayment.value ? 'Ödeme' : 'Adres ve kargo')
+const orderId = ref('')
+const selected = ref('')
+watch(selected, id => {
+  const address = savedAddresses.value.find(item => item.id === id)
+  if (address) checkout.address = { ...address }
+})
+watch(() => route.name, () => { error.value = '' })
+useSeoMeta({ title, robots: 'noindex' })
+
+function next() {
+  if (!checkout.validAddress) { error.value = 'Tüm adres alanlarını doldurun ve beş haneli posta kodu girin.'; return }
+  checkout.order = undefined
+  return navigateTo('/c/payment')
+}
+function review() {
+  if (!checkout.payment) { error.value = 'Bir örnek ödeme yöntemi seçin.'; return }
+  return navigateTo('/c/order-summary')
+}
+async function complete() {
+  if (!checkout.validAddress || !checkout.payment || !cart.items.length || checkout.order) return
+  orderId.value ||= crypto.randomUUID()
+  const order: Order = {
+    id: orderId.value, createdAt: Date.now(), total: cart.finalPrice + checkout.shippingPrice,
+    status: 'confirmed', address: { ...checkout.address }, shipping: checkout.shipping,
+    items: JSON.parse(JSON.stringify(cart.items)),
+  }
+  if (await submit(async () => { if (auth.uid) await auth.saveOrder(order) }, 'Sipariş kaydedilemedi. Yeniden deneyin.')) {
+    checkout.order = order
+    demo.hasCheckoutPreview = true
+    checkout.payment = ''
+    cart.clearCart()
+  }
+}
+</script>
+
+<template>
+    <div class="checkout-demo">
+      <h1>{{ title }}</h1>
+      <DemoNotice>Ödeme, kargo ve stok eğitim amaçlı simüle edilir. Kart bilgisi gerekmez.</DemoNotice>
+      <section v-if="isSummary && checkout.order" class="market-panel">
+        <h2>Siparişiniz onaylandı</h2>
+        <p role="status">{{ checkout.order.id }}</p>
+        <p>{{ formatPrice(checkout.order.total) }}</p>
+        <NuxtLink v-if="auth.uid" class="market-link" :to="'/hesabim/siparisler/' + checkout.order.id">Sipariş detayına git</NuxtLink>
+        <NuxtLink v-else class="market-link" to="/">Alışverişe devam et</NuxtLink>
+      </section>
+      <section v-else-if="!cart.items.length" class="market-panel">
+        <p>Sepetiniz boş.</p><NuxtLink class="market-link" to="/c/cart-summary">Sepete dön</NuxtLink>
+      </section>
+      <div v-else class="checkout-grid">
+        <section class="market-panel">
+          <template v-if="(isPayment || isSummary) && !checkout.validAddress">
+            <p>Teslimat adresi ve kargo yöntemini seçin.</p>
+            <NuxtLink class="market-link" to="/c/delivery">Teslimata dön</NuxtLink>
+          </template>
+          <template v-else-if="isSummary">
+            <ul class="market-list"><li v-for="item in cart.items" :key="item.id">{{ item.name }} × {{ item.quantity }}</li></ul>
+            <p>{{ checkout.address.name }} · {{ checkout.address.district }} / {{ checkout.address.city }}</p>
+            <p>{{ checkout.shipping === 'express' ? 'Hızlı kargo' : 'Standart kargo' }} · {{ checkout.payment || 'Ödeme yöntemi seçilmedi' }}</p>
+            <button v-if="checkout.payment" class="market-button" type="button" :disabled="busy" @click="complete">Siparişi onayla</button>
+            <NuxtLink v-else class="market-link" to="/c/payment">Ödeme yöntemini seç</NuxtLink>
+          </template>
+          <form v-else-if="isPayment" class="market-form" @submit.prevent="review">
+            <label>Örnek ödeme yöntemi
+              <BaseSelect v-model="checkout.payment">
+                <option value="">Seçiniz</option><option>Simüle kart</option><option>Simüle havale</option>
+              </BaseSelect>
+            </label>
+            <button class="market-button">Sipariş özetine geç</button>
+          </form>
+          <form v-else class="market-form" novalidate @submit.prevent="next">
+            <label v-if="savedAddresses.length">Kayıtlı adres
+              <select v-model="selected"><option value="">Yeni adres</option><option v-for="item in savedAddresses" :key="item.id" :value="item.id">{{ item.label }}</option></select>
+            </label>
+            <label>Alıcı<input v-model.trim="checkout.address.name" maxlength="80" required></label>
+            <label>İl<input v-model.trim="checkout.address.city" maxlength="60" required></label>
+            <label>İlçe<input v-model.trim="checkout.address.district" maxlength="60" required></label>
+            <label>Açık adres<textarea v-model.trim="checkout.address.line" maxlength="300" required /></label>
+            <label>Posta kodu<input v-model.trim="checkout.address.postalCode" inputmode="numeric" maxlength="5" required></label>
+            <label>Örnek kargo
+              <select v-model="checkout.shipping"><option value="standard">Standart · ücretsiz</option><option value="express">Hızlı · 79 TL</option></select>
+            </label>
+            <button class="market-button">Ödemeye geç</button>
+          </form>
+          <p v-if="error" class="market-error" role="alert">{{ error }}</p>
+        </section>
+        <aside class="market-panel">
+          <h2>Sepet tutarı</h2>
+          <CartTotals :total-price="cart.totalPrice" :campaign-discount="cart.campaignDiscount" :final-price="cart.finalPrice" />
+          <p>Kargo · {{ formatPrice(checkout.shippingPrice) }}</p>
+          <strong>Sipariş toplamı · {{ formatPrice(cart.finalPrice + checkout.shippingPrice) }}</strong>
+        </aside>
+      </div>
+    </div>
+</template>
+
+<style scoped>
+.checkout-demo { max-width: 1100px; margin: 0 auto; padding: 24px 16px 56px; }
+.checkout-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; }
+@media (max-width: 650px) { .checkout-grid { grid-template-columns: minmax(0, 1fr); } }
+</style>
