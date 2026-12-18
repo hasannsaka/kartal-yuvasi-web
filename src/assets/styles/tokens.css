@@ -1,0 +1,50 @@
+:root {
+  /* Renkler */
+  --color-black: #111111;
+  --color-white: #ffffff;
+  --color-red: #d4001a;
+  --color-gray-100: #eeeeee;
+  --color-gray-500: #8a8a8a;
+  --color-overlay: rgba(0, 0, 0, 0.6);
+  --color-border: #d7d7d7;
+  --color-surface: #f3f3f3;
+  --color-footer: #e6e6e6;
+  --color-membership: #c5242b;
+  --color-action: #222529;
+  --color-focus: #315b7c;
+
+  /* Yazı tipi */
+  --font-main: 'Fira Sans', Arial, Helvetica, sans-serif;
+  --text-body: 15px;
+  --line-standard: 1.3;
+  --text-nav: 14px;
+  --line-nav: 20px;
+  --text-section-title: 24px;
+  --line-section-title: 32px;
+  --text-product-title: 20px;
+  --line-product-title: 28px;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Boşluklar */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+
+  /* Boyutlar */
+  --container-padding: 56px;
+  --header-top-height: 50px;
+  --header-main-height: 81px;
+  --header-mobile-height: 52px;
+  --storefront-gutter: clamp(12px, 2.8vw, 40px);
+  --control-height: 44px;
+  --control-border: #c9c9c9;
+  --text-control: 16px;
+  --line-control: 24px;
+  --text-toolbar: 17px;
+  --line-toolbar: 22px;
+  --transition-fast: 200ms;
+  --shadow-panel: 0 8px 24px rgb(0 0 0 / 16%);
+}
