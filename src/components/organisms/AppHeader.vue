@@ -184,9 +184,9 @@ onUnmounted(() => compactHeader?.removeEventListener('change', closeNavigation))
               <NavItem
                 :text="category.text"
                 :to="categoryLocation(category.slug)"
-                :nike="category.nike"
+                :brand-mark="category.brandMark"
                 :sale="category.sale"
-                :active="activeCategory?.slug === category.slug || route.params.category === category.slug || route.name === category.routeName"
+                :active="activeCategory ? activeCategory.slug === category.slug : route.params.category === category.slug || route.name === category.routeName"
                 @focus="openDesktopMenu(category)"
                 @keydown.down="focusSubmenu($event, category)"
                 @select="closeNavigation"
@@ -404,7 +404,7 @@ onUnmounted(() => compactHeader?.removeEventListener('change', closeNavigation))
     gap: 6px;
   }
 
-  .category-links :deep(.nike-logo) {
+  .category-links :deep(.football-mark) {
     width: 26px;
   }
 

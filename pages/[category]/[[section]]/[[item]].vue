@@ -7,7 +7,7 @@ definePageMeta({
   validate: route => {
     const category = catalogCategories.find(entry => entry.slug === route.params.category)
     if (!category) return false
-    const section = categorySections(category).find(entry => entry.slug === route.params.section)
+    const section = categorySections(category, true).find(entry => entry.slug === route.params.section)
     return (!route.params.section || Boolean(section)) &&
       (!route.params.item || Boolean(section?.children?.some(entry => entry.slug === route.params.item)))
   },

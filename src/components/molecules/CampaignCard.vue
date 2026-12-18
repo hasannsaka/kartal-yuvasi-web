@@ -16,7 +16,7 @@ defineProps({
   >
     <img
       :src="campaign.image"
-      :alt="campaign.title"
+      alt=""
       loading="lazy"
       decoding="async"
     />

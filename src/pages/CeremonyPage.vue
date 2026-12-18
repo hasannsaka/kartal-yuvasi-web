@@ -65,7 +65,7 @@ function previewSession() {
 .ceremony-hero {
   display: grid; place-content: center; width: 100%; aspect-ratio: 1536 / 551; min-height: 135px; padding: 20px 24px;
   background: linear-gradient(90deg, #4a1117eb, #0b0a10bf 38%, #0a0b10ad 65%, #621920e8),
-    url('/images/studio/stadium.webp') center 60% / cover;
+    url('/images/campaigns/ceremony.webp') center 60% / cover;
   color: white; text-align: center;
 }
 .ceremony-hero h1 { margin: 0; font-family: 'Inter Tight', Arial, sans-serif; font-size: clamp(30px, 5.9vw, 86px); line-height: 1; font-weight: 600; }

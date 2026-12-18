@@ -2,13 +2,13 @@ import type { RouteLocationRaw } from 'vue-router'
 
 export interface CategoryLink { text: string; slug: string; children?: CategoryLink[]; image?: string }
 export interface Category extends CategoryLink {
-  groups?: CategoryLink[]; tiles?: CategoryLink[]; nike?: boolean; sale?: boolean
+  groups?: CategoryLink[]; tiles?: CategoryLink[]; brandMark?: boolean; sale?: boolean
   routeName?: string; parent?: string; collectionUrl?: string; emptyMessage?: string
 }
 export interface Brand { slug: string; name: string; description: string }
 export interface Banner { align?: string; title: string; image: string; mobileImage?: string; to: RouteLocationRaw; alt?: string }
 export interface CampaignTile { id: string | number; title: string; image: string; to: RouteLocationRaw; subtitle?: string }
-export interface Campaign { slug: string; title: string; description: string; image: string }
+export interface Campaign { slug: string; title: string; description: string; image: string; to: string }
 export interface ProductVariant { id: string; slug: string; color: string; image: string }
 export type JerseyAudience = 'Erkek' | 'Çocuk'
 export type JerseyVariant = 'home' | 'away' | 'third'

@@ -1,35 +1,43 @@
 [
   {
-    "title": "Siyah Beyaz Kış",
+    "title": "Tribünden Yeni Yıl Hediyeleri",
     "image": "/images/studio/hero-season.webp",
     "mobileImage": "/images/studio/hero-season-mobile.webp",
+    "to": "/yeni-yil-hediye-onerileri-55",
+    "align": "right"
+  },
+  {
+    "title": "Siyah Beyaz Kış",
+    "image": "/images/campaigns/hero-winter.webp",
+    "mobileImage": "/images/campaigns/mobile-winter.webp",
     "to": "/sonbahar-kis",
     "align": "right"
   },
   {
-    "title": "Antrenman Koleksiyonu",
-    "image": "/images/studio/hero-matchday.webp",
-    "to": "/erkek-antrenman-sweatshirt",
-    "align": "right"
-  },
-  {
-    "title": "Retro Formalar",
-    "image": "/images/studio/hero-retro.webp",
+    "title": "Tribün Klasikleri",
+    "image": "/images/campaigns/hero-season-retro.webp",
+    "mobileImage": "/images/campaigns/mobile-retro.webp",
     "to": "/retro-koleksiyon"
   },
   {
-    "title": "Maç Günü Formaları",
-    "image": "/images/studio/stadium.webp",
-    "to": "/futbol"
+    "title": "Yeni Sezon Formaları",
+    "image": "/images/campaigns/hero-match.webp",
+    "mobileImage": "/images/campaigns/mobile-match.webp",
+    "to": "/futbol/mac-urunleri/forma",
+    "align": "right"
   },
   {
-    "title": "Tribün Koleksiyonu",
-    "image": "/images/studio/hero-tribun.webp",
-    "to": "/aksesuar"
+    "title": "Minik Kartallar",
+    "image": "/images/campaigns/hero-baby.webp",
+    "mobileImage": "/images/campaigns/mobile-baby.webp",
+    "to": "/bebek",
+    "align": "center"
   },
   {
-    "title": "Haftanın Seçkisi",
-    "image": "/images/studio/hero-training.webp",
-    "to": "/indirim"
+    "title": "Antrenman Koleksiyonu",
+    "image": "/images/campaigns/hero-training.webp",
+    "mobileImage": "/images/campaigns/mobile-training.webp",
+    "to": "/futbol/kamp-antrenman",
+    "align": "right"
   }
 ]

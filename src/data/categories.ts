@@ -26,21 +26,21 @@ export const quickLinks: CategoryLink[] = [
 export const categories: Category[] = [
   {
     ...link('FUTBOL'),
-    nike: true,
+    brandMark: true,
     tiles: [
       {
         ...group('Maç Ürünleri', 'Forma'),
-        image: '/images/studio/piece-3.webp'
+        image: '/images/campaigns/football-match.webp'
       },
       {
         ...group('Kamp & Antrenman', 'Sweatshirt', 'Tek Alt'),
-        image: '/images/studio/piece-9.webp'
+        image: '/images/campaigns/football-training.webp'
       }
     ]
   },
   {
     ...link('ERKEK'),
-    image: '/images/studio/piece-7.webp',
+    image: '/images/campaigns/men.webp',
     groups: [
       group('Maç Ürünleri', 'Forma', 'Konç'),
       group('Giyim', 'T-shirt', 'Sweatshirt', 'Mont / Ceket', 'Yağmurluk', 'Atlet', 'Tek Alt', 'Şort', 'Deniz Şortu', 'Basketbol'),
@@ -49,7 +49,7 @@ export const categories: Category[] = [
   },
   {
     ...link('KADIN'),
-    image: '/images/studio/piece-8.webp',
+    image: '/images/campaigns/women.webp',
     groups: [
       group('Maç Ürünleri', 'Forma'),
       group('Giyim', 'T-shirt', 'Sweatshirt', 'Mont / Ceket', 'Tek Alt'),
@@ -58,7 +58,7 @@ export const categories: Category[] = [
   },
   {
     ...link('ÇOCUK'),
-    image: '/images/studio/piece-10.webp',
+    image: '/images/campaigns/kids.webp',
     groups: [
       group('Maç Ürünleri', 'Forma', 'Şort'),
       group('Kamp/antrenman', 'T-shirt', 'Tek Alt', 'Sweatshirt'),
@@ -69,18 +69,18 @@ export const categories: Category[] = [
   },
   {
     ...link('BEBEK'),
-    image: '/images/studio/piece-6.webp',
+    image: '/images/campaigns/baby.webp',
     groups: [
-      group('Giyim', 'T-shirt', 'Bebek Body', 'Hastane Çıkışı', 'Şort', 'Body Set', 'Elbise', 'İkili Takım', 'Tulum'),
+      group('Giyim', 'T-shirt', 'Bebek Body', 'Hastane Çıkışı', 'Şort', 'Body Set', 'Elbise'),
       group('Aksesuar')
     ]
   },
   {
     ...link('AKSESUAR'),
-    image: '/images/studio/piece-4.webp',
+    image: '/images/campaigns/accessories.webp',
     groups: [
-      group('Aksesuar', 'Atkı&bere Seti', 'Atkı', 'Bere', 'Bileklik', 'Çanta', 'Mug', 'Termos', 'Cüzdan', 'Rozet', 'Aksesuar Anahtarlık', 'Telefon Kılıfları', 'Bayrak&flama', 'Çakmak', 'Forma Arması'),
-      group('Ev Tekstili', 'Havlu', 'Uyku Seti', 'Nevresim Takımı', 'Ev & Yaşam'),
+      group('Aksesuar', 'Atkı&bere Seti', 'Bileklik', 'Çanta', 'Mug', 'Cüzdan', 'Rozet', 'Aksesuar Anahtarlık', 'Telefon Kılıfları', 'Bayrak&flama', 'Çakmak'),
+      group('Ev Tekstili', 'Havlu', 'Uyku Seti', 'Nevresim Takımı'),
       group('Hobi & Oyuncak', 'Hobi', 'Tavla', 'Puzzle', 'Top', 'Taraftar Kartı')
     ]
   },
@@ -97,7 +97,6 @@ export const categories: Category[] = [
 export const collections: Category[] = [
   {
     ...link('Yeni Yıl Hediye Önerileri', 'yeni-yil-hediye-onerileri-55'),
-    emptyMessage: 'Bu seçkide gösterilecek ürün bulunamadı.'
   },
   link('Sonbahar Kış'),
   link('Retro Koleksiyon'),
@@ -110,7 +109,6 @@ export const collections: Category[] = [
   { ...link('Hediye Kartı'), routeName: 'gift-card' },
   {
     ...link('İmzalı Forma'),
-    emptyMessage: 'İmzalı formalar ayrı bir resmî koleksiyonda yer alıyor.',
 
   },
   link('Tribün Koleksiyonu', 'umbro')
@@ -122,13 +120,13 @@ const additionalCategoryItems: Record<string, Record<string, string[]>> = {
   erkek: { 'mac-urunleri': ['Şort'], giyim: ['Kazak', 'Polo T-shirt', 'Gömlek', 'Çorap'] },
   kadin: { giyim: ['Şort'] },
   cocuk: { giyim: ['Polo T-shirt'] },
-  bebek: { giyim: ['Tek Alt', 'Bebek Takımı', 'Bebek Mama Önlüğü'] },
-  aksesuar: { aksesuar: ['Kolye', 'Aksesuar Rozet'], 'ev-tekstili': ['Bornoz'] }
+  bebek: { giyim: ['Tek Alt', 'Bebek Takımı', 'İkili Takım', 'Tulum', 'Bebek Mama Önlüğü'] },
+  aksesuar: { aksesuar: ['Atkı', 'Bere', 'Termos', 'Forma Arması', 'Kolye', 'Aksesuar Rozet'], 'ev-tekstili': ['Bornoz', 'Ev & Yaşam'] }
 }
 
-export function categorySections(category: Category) {
+export function categorySections(category: Category, includeLegacyLinks = false) {
   if (!category.groups) return category.tiles ?? []
-  const additions = additionalCategoryItems[category.slug]
+  const additions = includeLegacyLinks ? additionalCategoryItems[category.slug] : undefined
   const groups = category.groups.map(section => {
     const items = additions?.[section.slug]
     return items ? { ...section, children: [...(section.children ?? []), ...items.map(text => link(text))] } : section

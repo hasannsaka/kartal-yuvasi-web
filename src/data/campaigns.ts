@@ -1,16 +1,9 @@
-import { categoryLocation } from './categories.js'
+import type { CampaignTile } from '../../types/commerce'
+import campaignsData from '../../server-api/data/campaigns.json' with { type: 'json' }
 
-export const campaigns = [
-  {
-    id: 1,
-    title: 'Reflect Studio',
-    image: '/images/studio/stadium.webp',
-    to: categoryLocation('reflect-studio')
-  },
-  {
-    id: 2,
-    title: 'Outlet İndirimleri',
-    image: '/images/studio/stadium.webp',
-    to: categoryLocation('indirim')
-  }
-]
+export const campaigns: CampaignTile[] = [...campaignsData].reverse().map(campaign => ({
+  id: campaign.slug,
+  title: campaign.title,
+  image: campaign.image,
+  to: campaign.to,
+}))

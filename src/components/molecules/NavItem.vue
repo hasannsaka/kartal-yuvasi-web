@@ -4,7 +4,7 @@ defineProps({
   to: { type: Object, required: true },
   active: Boolean,
   sale: Boolean,
-  nike: Boolean
+  brandMark: Boolean
 })
 
 defineEmits(['select'])
@@ -14,14 +14,14 @@ defineEmits(['select'])
   <RouterLink
     :to="to"
     class="nav-item"
-    :class="{ active: active, sale: sale }"
+    :class="{ active, sale }"
     @click="$emit('select')"
   >
     <img
-      v-if="nike"
+      v-if="brandMark"
       src="/images/studio/mark.png"
-      alt="Nike"
-      class="nike-logo"
+      alt=""
+      class="football-mark"
     />
 
     <span>{{ text }}</span>
@@ -44,7 +44,7 @@ defineEmits(['select'])
   white-space: nowrap;
 }
 
-.nike-logo {
+.football-mark {
   width: 32px;
   height: 16px;
   object-fit: contain;

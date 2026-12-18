@@ -37,8 +37,8 @@ export const jerseyLeagueOptions = ['Süper Lig', 'Avrupa'].map(label => ({ labe
 export const jerseyQuantityOptions = Array.from({ length: 10 }, (_, index) => ({ label: String(index + 1), value: index + 1 }))
 
 export const jerseyPlayers = [
-  { name: 'Deniz Kaya', printName: 'DENİZ', number: 10, photo: '/images/studio/player.png' },
-  { name: 'Ekin Aksoy', printName: 'EKİN', number: 8, photo: '/images/studio/player.png' },
-  { name: 'Can Uçar', printName: 'CAN', number: 19, photo: '/images/studio/player.png' },
-  { name: 'Arda Aydın', printName: 'ARDA', number: 4, photo: '/images/studio/player.png' },
+  { name: 'Deniz Kaya', printName: 'DENİZ', number: 10, photo: '/images/campaigns/player-deniz.webp' },
+  { name: 'Ekin Aksoy', printName: 'EKİN', number: 8, photo: '/images/campaigns/player-ekin.webp' },
+  { name: 'Can Uçar', printName: 'CAN', number: 19, photo: '/images/campaigns/player-can.webp' },
+  { name: 'Arda Aydın', printName: 'ARDA', number: 4, photo: '/images/campaigns/player-arda.webp' },
 ]

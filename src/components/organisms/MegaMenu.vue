@@ -39,7 +39,8 @@ function groupLinks(group: CategoryLink) {
         class="football-tile"
         @click="$emit('select')"
       >
-        <img :src="tile.image" :alt="tile.text" />
+        <img :src="tile.image" alt="" />
+        <span>{{ tile.text }}</span>
       </RouterLink>
 
     </div>
@@ -50,7 +51,7 @@ function groupLinks(group: CategoryLink) {
       <div class="menu-image">
         <img
           :src="category.image"
-          :alt="category.text"
+          alt=""
         />
       </div>
 
@@ -113,7 +114,8 @@ function groupLinks(group: CategoryLink) {
 }
 
 .football-menu {
-  min-height: 305px;
+  min-height: 262px;
+  padding-block: 21px;
   justify-content: center;
   align-items: center;
 }
@@ -136,14 +138,19 @@ function groupLinks(group: CategoryLink) {
 .football-tile img {
   width: 100%;
   height: 220px;
-  object-fit: contain;
+  display: block;
+  object-fit: cover;
 }
 
 .football-tile span {
-  display: block;
-  font-size: 12px;
+  position: absolute;
+  inset: auto 0 0;
+  padding: 16px 12px 9px;
+  color: white;
+  text-align: left;
+  background: linear-gradient(transparent, rgb(0 0 0 / 85%));
+  font-size: 13px;
   font-weight: 700;
-  margin-top: 8px;
 }
 
 .football-tile:hover {
@@ -192,6 +199,7 @@ function groupLinks(group: CategoryLink) {
 
   .football-tile img {
     height: auto;
+    aspect-ratio: 1;
   }
 }
 </style>

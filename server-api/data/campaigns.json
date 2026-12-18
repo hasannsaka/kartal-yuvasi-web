@@ -1,14 +1,16 @@
 [
   {
     "slug": "haftanin-seckisi",
-    "title": "Haftanın Seçkisi",
-    "description": "Seçili örnek ürünlerde sezon fiyatları.",
-    "image": "/images/studio/piece-7.webp"
+    "title": "Sezon Fırsatları",
+    "description": "İndirimdeki spor giyim ve tribün ürünleri.",
+    "image": "/images/campaigns/sale.webp",
+    "to": "/indirim"
   },
   {
-    "slug": "saha-koleksiyonu",
-    "title": "Saha Koleksiyonu",
-    "description": "Forma ve antrenman ürünlerini keşfedin.",
-    "image": "/images/studio/piece-1.webp"
+    "slug": "tribun-koleksiyonu",
+    "title": "Yansımalar",
+    "description": "Kontrast paneller, nakış ve kartal desenleri.",
+    "image": "/images/campaigns/reflections.webp",
+    "to": "/reflect-studio"
   }
 ]

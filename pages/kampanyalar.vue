@@ -12,9 +12,17 @@ useStoreSeo('Kampanyalar')
       <p v-else-if="error" role="alert">Kampanyalar yüklenemedi. <button type="button" @click="refresh()">Tekrar dene</button></p>
       <p v-else-if="!data?.data.length">Aktif kampanya bulunamadı.</p>
       <article v-for="item in data?.data" :key="item.slug" class="market-panel">
-        <h2>{{ item.title }}</h2><p>{{ item.description }}</p>
-        <NuxtLink class="market-link" to="/indirim">Ürünleri incele</NuxtLink>
+        <NuxtLink :to="item.to" class="campaign-link">
+          <img :src="item.image" alt="" loading="lazy" />
+          <h2>{{ item.title }}</h2>
+        </NuxtLink>
+        <p>{{ item.description }}</p>
       </article>
     </section>
   </NuxtLayout>
 </template>
+
+<style scoped>
+.campaign-link { display: block; }
+.campaign-link img { display: block; width: 100%; aspect-ratio: 2.4; object-fit: cover; }
+</style>

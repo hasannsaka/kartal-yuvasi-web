@@ -82,7 +82,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
     <div v-if="!checkout" class="register-bar">
 
       <span>
-        Üye ol, yeni sezonu ve koleksiyonlarımızı sen keşfet!
+        Yeni koleksiyonlardan haberdar olmak için üye ol.
       </span>
 
       <RouterLink :to="{ name: 'account', query: { sekme: 'uyelik' } }">
@@ -271,6 +271,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
           <a
             class="download-button"
+            aria-label="Referans mağazanın App Store uygulaması"
             href="https://apps.apple.com/au/app/kartal-yuvası/id6463869811" target="_blank" rel="noopener"
           >
             <small>Download on the</small>
@@ -279,6 +280,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
           <a
             class="download-button"
+            aria-label="Referans mağazanın Google Play uygulaması"
             href="https://play.google.com/store/apps/details?id=com.kartalyuvasiapp&amp;hl=tr" target="_blank" rel="noopener"
           >
             <small>GET IT ON</small>
@@ -302,7 +304,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
         </RouterLink>
 
         <strong>
-          Kartal Atölye Lisanslı Taraftar Ürünleri
+          Kartal Atölye
         </strong>
 
         <nav class="footer-help-links" aria-label="Alt bilgi yardım bağlantıları">
@@ -319,8 +321,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
       <div class="copyright">
 
         <div>
-          <p>©2022 Kartal Atölye, Tüm hakları saklıdır.</p>
-          <strong>PROJ-E -99</strong>
+          <p>© Kartal Atölye</p>
         </div>
 
 
@@ -400,7 +401,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
   --stadium-width: 100%;
   --stadium-expanded: 112%;
   background-color: var(--color-footer);
-  background-image: url('/images/studio/stadium.webp');
+  background-image: url('/images/campaigns/footer-stadium.webp');
   background-size: var(--stadium-width) auto;
   background-position: center 80px;
   background-repeat: no-repeat;
@@ -423,7 +424,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
 .checkout-background {
   border-top: 1px solid #dedede;
-  background: linear-gradient(#f5f5f5b8, #f5f5f5 92%), url('/images/studio/stadium.webp') center top / cover no-repeat #f5f5f5;
+  background: linear-gradient(#f5f5f5b8, #f5f5f5 92%), url('/images/campaigns/footer-stadium.webp') center top / cover no-repeat #f5f5f5;
 }
 
 /* Marka slider */

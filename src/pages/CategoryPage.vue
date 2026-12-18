@@ -14,7 +14,7 @@ const parent = computed(() => {
   return slug ? catalogCategories.find(entry => entry.slug === slug) : undefined
 })
 const sections = computed(() => category.value ? categorySections(category.value) : [])
-const section = computed(() => sections.value.find(entry => entry.slug === route.params.section))
+const section = computed(() => category.value && categorySections(category.value, true).find(entry => entry.slug === route.params.section))
 const item = computed(() => section.value?.children?.find(entry => entry.slug === route.params.item))
 const valid = computed(() =>
   Boolean(category.value && (!route.params.section || section.value) && (!route.params.item || item.value))
@@ -31,7 +31,10 @@ const source = computed(() => valid.value
 )
 const { fields, filters, sort, products, visibleProducts, loadMore, updateFilters, clearFilters } = useCatalogListing(source)
 
-const subcategories = computed(() => section.value?.children ?? (section.value ? [] : sections.value))
+const subcategories = computed(() => {
+  if (!section.value) return sections.value
+  return sections.value.find(entry => entry.slug === section.value?.slug)?.children ?? []
+})
 </script>
 
 <template>

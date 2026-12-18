@@ -2,10 +2,10 @@
 import { ref, onMounted, onUnmounted } from 'vue'
 import SliderControls from '../molecules/SliderControls.vue'
 import fallbackBanners from '../../../server-api/data/banners.json' with { type: 'json' }
+import { useHorizontalDrag } from '../../composables/useHorizontalDrag'
 import type { Banner } from '~/types/commerce'
 const props = defineProps<{ slides?: Banner[] }>()
 const banners = computed(() => props.slides?.length ? props.slides : fallbackBanners)
-import { useHorizontalDrag } from '../../composables/useHorizontalDrag'
 
 const currentIndex = ref(0)
 const visited = ref(new Set([0]))
@@ -98,7 +98,7 @@ onUnmounted(() => {
         :key="banner.title"
         :to="banner.to"
         class="slide"
-        :class="{ 'slide--title-right': banner.align === 'right', 'slide--mobile-crop': banner.mobileImage }"
+        :class="{ 'slide--title-right': banner.align === 'right', 'slide--title-center': banner.align === 'center', 'slide--mobile-crop': banner.mobileImage }"
         :tabindex="currentIndex === index ? 0 : -1"
         :aria-label="banner.title"
       >
@@ -192,6 +192,15 @@ onUnmounted(() => {
   background: linear-gradient(270deg, #09090952, transparent 67%);
 }
 
+.slide--title-center .campaign-headline {
+  align-content: start;
+  justify-items: center;
+  padding: clamp(18px, 4vw, 72px) 20px;
+  text-align: center;
+  color: #111;
+  background: linear-gradient(180deg, #f5f5f5bf, transparent 55%);
+}
+
 .campaign-headline small {
   margin-top: 10px;
   width: max-content;
@@ -215,11 +224,12 @@ onUnmounted(() => {
   .slide img { object-position: 65% center; }
   .slide--title-right img { object-position: 29% center; }
   .slide--mobile-crop img { object-position: center; }
-  .campaign-headline, .slide--title-right .campaign-headline {
+  .campaign-headline, .slide--title-right .campaign-headline, .slide--title-center .campaign-headline {
     align-content: end;
     justify-items: start;
     padding: 16px 85px 67px 17px;
     text-align: left;
+    color: white;
     background: linear-gradient(0deg, #090909e8 0%, #09090924 60%, transparent);
     padding-bottom: 68px;
   }

@@ -289,7 +289,7 @@ function applyProduct() {
   content: '';
   position: absolute;
   inset: 0;
-  background: black url('/images/studio/stadium.webp')
+  background: black url('/images/campaigns/designer-tunnel.webp')
     center top / cover no-repeat;
   clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
 }
