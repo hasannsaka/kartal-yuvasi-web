@@ -76,6 +76,18 @@ try {
   await text('h1', 'Sipariş onayı')
   await click('.checkout-demo button.market-button')
   await text('h2', 'Siparişiniz onaylandı')
+  if (process.env.KARTAL_FIREBASE === 'true') {
+    await go('/giris', '.auth-frame form')
+    await fill('.auth-frame input[type="email"]', 'taraftar@example.invalid')
+    await fill('.auth-frame input[type="password"]', 'KartalDemo-2026')
+    await submit('.auth-frame form')
+    await text('h1', 'Profilim')
+    await go('/hesabim/siparisler/ornek-siparis', '.account-frame')
+    await text('.account-frame', 'ornek-siparis')
+    await go('/hesabim/adresler', '.account-frame')
+    await text('.account-frame', 'Örnek ev')
+    console.log('Firebase giriş, örnek sipariş ve adres ekranları geçti.')
+  }
   await go('/hakkimizda', '.information-page')
   const missing = await fetch(base + '/olmayan/proje/sayfasi')
   assert.equal(missing.status, 404)
