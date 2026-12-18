@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
-import DemoNotice from '../components/atoms/DemoNotice.vue'
 import ServiceSelect from '../components/molecules/ServiceSelect.vue'
 import AccountRecoveryForm from '../components/molecules/AccountRecoveryForm.vue'
 import CookiePreferences from '../components/organisms/CookiePreferences.vue'
@@ -47,7 +46,6 @@ function preview() {
   </MainTemplate>
   <ServiceTemplate v-else :title="article.title" :directory="directory">
     <article class="information-page">
-      <DemoNotice v-if="!article.questions && !article.preferences">Gösterilen adımlar örnek senaryolardır.</DemoNotice>
       <section v-for="section in article.sections" :key="section.title" class="information-section">
         <h2>{{ section.title }}</h2>
         <p>{{ section.text }}</p>

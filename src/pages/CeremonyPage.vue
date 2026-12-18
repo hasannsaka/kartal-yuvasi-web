@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import DemoNotice from '../components/atoms/DemoNotice.vue'
 import BaseIcon from '../components/atoms/BaseIcon.vue'
 import ServiceSelect from '../components/molecules/ServiceSelect.vue'
 import CeremonyHeader from '../components/organisms/CeremonyHeader.vue'
@@ -38,9 +37,8 @@ function previewSession() {
         </section>
         <section class="ceremony-sessions">
           <h2>Bu Ayın Seremonileri</h2>
-          <p>Bu yerel projede satışa açık seremoni bulunmuyor.</p>
+          <p>Şu anda satışa açık seremoni bulunmuyor.</p>
           <form class="ceremony-form" @submit.prevent="previewSession">
-            <DemoNotice>Karşılaşmalar ve saatler örnektir. Hazır seanslardan birini seçerek paketi önizleyebilirsin.</DemoNotice>
             <ServiceSelect v-model="session" label="Karşılaşma ve saat" :options="demoCeremonySessions" required @update:model-value="preview = undefined" />
             <button type="submit" class="service-action" :disabled="!session">Katılımı önizle</button>
             <p v-if="preview" role="status"><strong>{{ preview.name }}</strong> seçildi. Paket içeriği ile örnek katılım önizlemesi hazır.</p>
@@ -53,9 +51,9 @@ function previewSession() {
         <nav class="ceremony-links" aria-label="Seremoni ile ilgili sayfalar">
           <RouterLink :to="informationLink('hakkimizda')">Hakkımızda</RouterLink>
           <RouterLink :to="informationLink('iletisim')">İletişim</RouterLink>
-          <RouterLink :to="informationLink('guvenlik')">Demo veri kullanımı</RouterLink>
+          <RouterLink :to="informationLink('guvenlik')">Veri kullanımı</RouterLink>
           <RouterLink :to="informationLink('mesafeli-satis-sozlesmesi')">Mesafeli Satış Sözleşmesi</RouterLink>
-          <RouterLink :to="{ name: 'cart' }">Demo sepeti</RouterLink>
+          <RouterLink :to="{ name: 'cart' }">Sepet</RouterLink>
         </nav>
       </footer>
     </template>

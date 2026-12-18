@@ -38,13 +38,12 @@ function preview() {
       <AuthForm v-else :mode="registration ? 'register' : 'login'" embedded />
     </template>
     <template v-else>
-    <p class="account-panel-note">Eğitim demosu · Hazır örnek hesap</p>
     <dl class="account-panel-fields">
       <div v-if="registration"><dt>Ad</dt><dd>Örnek</dd></div>
       <div v-if="registration"><dt>Soyad</dt><dd>Taraftar</dd></div>
       <div><dt>E-posta</dt><dd>taraftar@example.invalid</dd></div>
-      <div><dt>Şifre</dt><dd aria-label="Sabit demo değeri">••••••••</dd></div>
-      <div v-if="registration"><dt>Şifre tekrar</dt><dd aria-label="Sabit demo değeri">••••••••</dd></div>
+      <div><dt>Şifre</dt><dd aria-label="Önizleme şifresi">••••••••</dd></div>
+      <div v-if="registration"><dt>Şifre tekrar</dt><dd aria-label="Önizleme şifresi">••••••••</dd></div>
       <div v-if="registration"><dt>Cinsiyet</dt><dd>Belirtilmedi</dd></div>
       <div v-if="registration"><dt>Cep telefonu</dt><dd>Örnek profil</dd></div>
     </dl>
@@ -60,7 +59,7 @@ function preview() {
       <button type="button" disabled>Facebook ile bağlan</button>
       <button type="button" disabled>Google ile devam edin</button>
     </div>
-    <nav class="account-panel-links" aria-label="Demo hesap bölümleri">
+    <nav class="account-panel-links" aria-label="Hesap bölümleri">
       <RouterLink :to="accountLink('favoriler')" @click="emit('close')">Favorilerim</RouterLink>
       <RouterLink :to="accountLink('siparisler')" @click="emit('close')">Siparişlerim</RouterLink>
       <RouterLink :to="accountLink('kuponlar')" @click="emit('close')">Kuponlarım</RouterLink>
@@ -77,7 +76,7 @@ function preview() {
 .account-panel-note { margin: 0 0 10px; color: #555; font-size: 13px; }
 .account-panel-fields { display: grid; gap: 16px; margin: 0; }
 .account-panel-fields dt { margin-bottom: 5px; font-size: 16px; }
-.account-panel-fields dd { display: flex; align-items: center; min-height: 44px; margin: 0; padding: 6px 14px; border: 1px solid var(--control-border); border-radius: 2px; color: #515861; }
+.account-panel-fields dd { display: flex; align-items: center; min-height: 44px; margin: 0; padding: 6px 14px; border: 1px solid var(--control-border); border-radius: 2px; color: #4b4b4b; }
 .account-panel-help { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin: 14px 0; }
 .account-panel-help label { display: inline-flex; align-items: center; gap: 6px; }
 .account-panel-help input { margin: 0; accent-color: var(--color-action); }

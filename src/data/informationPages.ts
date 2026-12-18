@@ -61,7 +61,7 @@ export const informationPages: Record<string, InformationArticle> = {
   hakkimizda: {
     title: 'Hakkımızda',
     sections: [
-      { title: 'Kartal Atölye', text: 'Beşiktaş lisanslı taraftar ürünlerinin mağazacılık yolculuğu 2001 yılında BJKSTORE adıyla başladı. Marka 2007 yılında Kartal Atölye adını aldı ve 2011 yılında çevrimiçi mağazasını açtı.' },
+      { title: 'Kartal Atölye', text: 'Kartal Atölye; forma, antrenman giyimi ve taraftar aksesuarları sunan kurgusal bir spor giyim mağazasıdır.' },
       { title: 'Eğitim projesi', text: 'Bu Vue projesi yerel katalog, erişilebilir arayüz ve alışveriş simülasyonunu bir araya getirir. Mağaza bulma, sepete ekleme ve takip adımları eğitim amacıyla denenebilir.' }
     ],
     links: [branches, { label: 'Örnek iş başvurusu', to: informationLink('is-basvuru-formu') }]

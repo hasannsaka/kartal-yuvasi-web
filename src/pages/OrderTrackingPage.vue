@@ -29,8 +29,8 @@ function showStatus() {
     <section class="tracking-demo">
       <div class="tracking-intro">
         <p>Örnek siparişinizin hangi aşamada olduğunu bu sayfadan sorgulayabilirsiniz.</p>
-        <p><strong>Eğitim demosu.</strong> Sorgulama, hazır sipariş ve iletişim profilleriyle çalışır. Gerçek sipariş numarası veya telefon bilgisi istenmez.</p>
-        <p><RouterLink :to="informationLink('siparis-takip-aydinlatma-metni')">Demo takip verileri</RouterLink></p>
+        <p>Takip etmek istediğiniz örnek siparişi seçin.</p>
+        <p><RouterLink :to="informationLink('siparis-takip-aydinlatma-metni')">Takip verileri</RouterLink></p>
       </div>
       <form class="tracking-form" @submit.prevent="showStatus">
         <ServiceSelect v-model="selection" label="Örnek sipariş" :options="choices" required @update:model-value="result = null" />

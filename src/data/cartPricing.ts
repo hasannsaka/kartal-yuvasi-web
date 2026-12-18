@@ -2,7 +2,7 @@ import type { CartItem } from '../../types/commerce'
 import { jerseyBasePrices, jerseyPrintFee } from './jerseyPricing.js'
 
 export const giftPackage = {
-  name: 'Beşiktaş Plastik Hediye Poşeti 32 × 45',
+  name: 'Atölye Hediye Paketi',
   price: 1
 }
 

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import DemoNotice from '../components/atoms/DemoNotice.vue'
 import ServiceTemplate from '../components/templates/ServiceTemplate.vue'
 import { informationLink } from '../data/serviceNavigation'
 
@@ -9,7 +8,6 @@ const route = useRoute()
 <template>
   <ServiceTemplate title="Destek">
     <section class="help-page">
-      <DemoNotice>Bu sayfa eğitim projesinin yerel yardım alanıdır.</DemoNotice>
         <details>
           <summary>Sepet ve ödeme simülasyonu</summary>
           <p>Sepet özetinde ürünleri görebilir, hediye paketi seçebilir ve teslimat adımlarını deneyebilirsin.</p>

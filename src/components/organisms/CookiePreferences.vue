@@ -30,7 +30,7 @@ function save(choices = selected.value) {
       <span aria-current="page">Çerez Ayarları</span>
       <RouterLink :to="informationLink('cerez-aydinlatma-metni')" @click="inPanel && emit('navigate')">Çerez Aydınlatma Metni</RouterLink>
     </nav>
-    <p>Bu eğitim demosundaki seçimler yalnızca açık sekmede saklanır.</p>
+    <p>Tercihler bu sekmede saklanır.</p>
     <ul>
       <li v-for="category in categories" :key="category.id" class="cookie-category">
         <details>

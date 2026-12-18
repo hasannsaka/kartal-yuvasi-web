@@ -34,7 +34,7 @@ const couponMessage = ref('')
 
         <button
           :disabled="!coupon.trim()"
-          @click="couponMessage = 'Eğitim kataloğunda tanımlı bir kupon bulunamadı.'"
+          @click="couponMessage = 'Bu indirim kodu bulunamadı.'"
         >
           Uygula
         </button>

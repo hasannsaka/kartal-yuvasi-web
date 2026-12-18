@@ -34,7 +34,7 @@ function resetConfirmation() {
 
 function addDemoCard() {
   if (!label.value || added.value) return
-  cart.addItem({ id: 'demo-gift-' + amount.value, name: 'Demo Hediye Kartı · ' + label.value, price: Number(amount.value), giftCard: true })
+  cart.addItem({ id: 'demo-gift-' + amount.value, name: 'Hediye Kartı · ' + label.value, price: Number(amount.value), giftCard: true })
   added.value = true
 }
 </script>
@@ -56,7 +56,7 @@ function addDemoCard() {
                 :aria-pressed="amount === option.id" @click="amount = option.id; resetConfirmation()">{{ formatPrice(Number(option.id)) }}</button>
             </div>
           </fieldset>
-          <p id="gift-demo-description" class="gift-demo-description">Eğitim demosu. Hazır örneklerle bir hediye kartı oluşturup yerel sepette inceleyebilirsin.</p>
+          <p id="gift-demo-description" class="gift-demo-description">Kart tutarını seçip tasarımı önizleyin.</p>
           <div class="gift-fields">
             <ServiceSelect v-model="sender" label="Hediye eden" placeholder="" :options="senderOptions" required @update:model-value="resetConfirmation" />
             <ServiceSelect v-model="recipient" class="gift-recipient" label="Hediye edilecek kişi" placeholder="" :options="recipientOptions" required @update:model-value="resetConfirmation" />

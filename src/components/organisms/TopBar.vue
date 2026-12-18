@@ -12,7 +12,7 @@ defineEmits(['open-cart', 'open-account'])
   <div class="top-bar">
 
     <span class="description">
-      Beşiktaş taraftar mağazası · Eğitim demosu
+      Kartal Atölye
     </span>
 
     <div class="right-section">
@@ -31,7 +31,7 @@ defineEmits(['open-cart', 'open-account'])
         />
 
         <TopBarLink
-          text="GIFT CARD"
+          text="HEDİYE KARTI"
           icon="gift"
           @click="router.push(categoryLocation('hediye-karti'))"
         />

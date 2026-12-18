@@ -120,7 +120,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
           </svg>
 
           <strong>Güvenli Alışveriş</strong>
-          <p>256 bit SSL ile koruma</p>
+          <p>Oturuma özel hesap bilgileri</p>
 
         </div>
 
@@ -289,7 +289,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
       </div>
 
-      <!-- Beşiktaş amblemi -->
+      <!-- Kartal Atölye amblemi -->
       <div v-if="!checkout" class="footer-brand">
 
         <RouterLink to="/" class="crest">
@@ -323,29 +323,15 @@ const localLinks: Record<string, RouteLocationRaw> = {
           <strong>PROJ-E -99</strong>
         </div>
 
-        <small>Eğitim amaçlı arayüz projesi</small>
+
 
       </div>
 
       <!-- Hakkımızda -->
       <div v-if="!checkout" class="about">
 
-        <h2>
-          HAYATIN İÇİNDE <strong>KARTAL ATÖLYE!</strong>
-        </h2>
-
-        <p>
-          2001 yılında büyük Beşiktaş taraftarımızı lisanslı
-          ürünlerimizle buluşturmak ve kulübümüze katma
-          değer kazandırmak için BJKSTORE adıyla kurulmuştur.
-          2007 yılında Yönetim Kurulu kararıyla ismi
-          KARTAL ATÖLYE olarak değiştirilmiştir.
-          Türk Dil Kurumu, ad değişikliğinin ardından kulübe TDK Onur Ödülü vermiştir.
-        </p>
-        <p>
-          Kartal Atölye, lisanslı Beşiktaş ürünlerini yurt içindeki ve yurt dışındaki
-          taraftarlara ulaştırmak için 2011 yılında çevrimiçi mağazasını açmıştır.
-        </p>
+        <h2>Kartal Atölye</h2>
+        <p>Forma, spor giyim ve taraftar aksesuarları.</p>
 
       </div>
 
@@ -639,7 +625,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
   font-size: 13px;
 }
 
-/* Beşiktaş amblemi */
+/* Kartal Atölye amblemi */
 
 .footer-brand {
   display: flex;

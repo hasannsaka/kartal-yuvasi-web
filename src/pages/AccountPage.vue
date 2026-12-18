@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import DemoNotice from '../components/atoms/DemoNotice.vue'
 import FavoriteProducts from '../components/organisms/FavoriteProducts.vue'
 import MainTemplate from '../components/templates/MainTemplate.vue'
 import { accountLink, informationLink } from '../data/serviceNavigation'
@@ -24,7 +23,6 @@ const accessTab = computed(() => ['giris', 'uyelik'].includes(tab.value.id))
   <MainTemplate compact>
     <section class="account-demo" :class="{ 'account-access': accessTab }">
       <h1>Hesabım</h1>
-      <DemoNotice>Giriş ve üyelik örnek düğmelerle canlandırılır. Parola veya kişisel bilgi istenmez.</DemoNotice>
       <nav aria-label="Hesap bölümleri">
         <RouterLink
           v-for="item in tabs"
@@ -42,17 +40,17 @@ const accessTab = computed(() => ['giris', 'uyelik'].includes(tab.value.id))
           <RouterLink :to="informationLink('cayma-formu')">İade örneği</RouterLink>
         </template>
         <template v-else-if="tab.id === 'kuponlar'">
-          <p>Demo katalogda kayıtlı kupon yok. Ürüne uygulanan kampanyaları sepet özetinde görebilirsin.</p>
+          <p>Kayıtlı kupon bulunmuyor.</p>
           <RouterLink :to="{ name: 'cart' }">Sepet özeti</RouterLink>
         </template>
         <template v-else-if="tab.id === 'profil'">
           <p>Bu oturumdaki örnek hesap görünümü {{ demo.accountPreview ? 'açık' : 'kapalı' }}.</p>
-          <RouterLink :to="accountLink('giris')">Giriş demosu</RouterLink>
+          <RouterLink :to="accountLink('giris')">Giriş seçenekleri</RouterLink>
           <RouterLink :to="informationLink('guvenlik')">Güvenlik ve veri kullanımı</RouterLink>
         </template>
         <template v-else>
           <dl class="demo-profile">
-            <div><dt>Örnek hesap</dt><dd>Demo taraftar profili</dd></div>
+            <div><dt>Örnek hesap</dt><dd>Misafir profili</dd></div>
             <div><dt>İşlem</dt><dd>{{ tab.id === 'uyelik' ? 'Üyelik önizlemesi' : 'Giriş önizlemesi' }}</dd></div>
           </dl>
           <p v-if="demo.accountPreview" role="status">Örnek hesap görünümü açık.</p>
