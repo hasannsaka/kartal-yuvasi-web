@@ -1,0 +1,10 @@
+import type { ApiSuccess } from '~/types/commerce'
+import type { MaybeRefOrGetter } from 'vue'
+
+export function useCatalogApi<T>(path: MaybeRefOrGetter<string>, query?: MaybeRefOrGetter<Record<string, string | number>>) {
+  const { public: { catalogApi } } = useRuntimeConfig()
+  return useFetch<ApiSuccess<T>>(computed(() => toValue(path)), {
+    baseURL: catalogApi,
+    query: query === undefined ? undefined : computed(() => toValue(query)),
+  })
+}
