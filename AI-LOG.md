@@ -1,0 +1,19 @@
+# Yapay zekâ kullanım günlüğü
+
+Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi, mevcut çalışma kopyasını yeni depoya aktaran ve tamamlayan bu oturumda oluşturuldu.
+
+| İş | İstem veya karar | Çıktı değerlendirmesi ve düzeltme |
+|---|---|---|
+| 1 | Mevcut projeyi `web yeni` içinde yeniden kur | Nuxt geçişi temel alındı. Oluşturulmuş paketler ve yerel Git bağlantısı kopyaya alınmadı. |
+| 2 | PDF'deki sayısal ölçütleri çıkar | Yedi sayfa metin ve sayfa görüntüsüyle kontrol edildi. Katman, veri ve teslim ölçütleri kaydedildi. |
+| 3 | İşi planla ve Git geçmişini anlamlı böl | Aktarım, veri sözleşmeleri, bileşenler, sayfalar, doğrulama ve belgeler ayrı değişiklikler olarak düzenlendi. |
+| 4 | Strict TypeScript hatalarını gider | Eksik prop, olay, DOM ref ve ürün modelleri tiplendi. Daraltma gereken yerlerde koşullu erişim eklendi. |
+| 5 | Eski katalog ve referansları örnek veriye bağla | Kullanımda olan Express uçları ve tarayıcıdaki yerel JSON verileri kontrol edildi. Kırık banner ve marka görsel yolları düzeltildi. |
+| 6 | Katalog filtresi ve aramasını uçtan uca test et | İki liste ucunda fiyat, sıralama ve sayfalama doğrulandı. API hataları sayısal durum kodu ve sabit gövde biçiminde test edildi. |
+| 7 | Eski alışveriş davranışını koru | Tarayıcıda beden, fiyat, sepet, adres, ödeme ve sipariş onayı denendi. Sepet hesapları ayrıca birim testine alındı. |
+| 8 | SSR hatasını teşhis et | Banner şablonunda otomatik açılan bir ref'e `.value` ile ikinci kez erişiliyordu. Şablon ve aktif slayt odağı düzeltildi. |
+| 9 | Nuxt rotalarını ve hata durumunu doğrula | Bilinmeyen kategori adresi 200 döndürüyordu. Rota doğrulaması eklendi ve tarayıcı testinde 404 bekleniyor. |
+| 10 | Hızlı önizleme ve bildirimi bağla | Ürün listesi, önizleme durumunu değiştirebiliyor. Uygulama kökü önizleme penceresini ve toast'ı gösteriyor. |
+| 11 | En küçük bileşenleri ayır | On atom mevcut formlarda, yorumlarda ve hata durumlarında kullanıldı. Molecule'ler için store ve API bağımlılıkları kontrol edildi. |
+| 12 | Firebase için örnek hesap hazırla | Emülatöre özel seed komutu kullanıcı, adres ve sipariş üretir. Test bilgileri .invalid adresli örnek hesaba aittir. |
+| 13 | Üç farklı ekran boyutunda ana akışı dene | 390, 768 ve 1440 pikselde ana görünüm, mobil menü, arama, ürün, sepet, ödeme ve sipariş onayı tarayıcı testiyle kontrol edildi. |

@@ -1,0 +1,18 @@
+# Proje ilerlemesi
+
+## Taban ve plan
+
+Mevcut Nuxt çalışma kopyası yeni klasöre alındı. Kaynak çalışma kopyasında Vue sürümünden kalma tek Git commit'i ve commit edilmemiş Nuxt geçişi vardı. Bu depodaki commit'ler, yeni klasöre işlevsel parçalar halinde yapılan aktarımı ve düzeltmeleri kaydeder.
+
+1. Nuxt kabuğu, rotalar, layout'lar ve tip sözleşmeleri.
+2. Express API, yerel örnek katalog ve varlıklar.
+3. Arama, listeleme, ürün galerisi, forma baskısı ve sepet.
+4. Firebase oturumu, hesap, adres, yorum ve simüle ödeme.
+5. Tip denetimi, API testleri, tarayıcı yolculuğu ve teslim belgeleri.
+
+## Doğrulama
+
+- `npm ci` kurulumuyla yerel bağımlılıklar yeniden kuruldu.
+- Test paketi Express uçlarını, tutarlı hata kodlarını, fiyat filtresini, sayfalamayı, indirim ve hediye paketi hesabını, favorileri ve forma numarasını kapsar.
+- Chrome testi 390, 768 ve 1440 pikselde çalıştırıldı. Mobil menü, hızlı önizleme, arama, ürün, sepet, ödeme ve sipariş onayı denendi. Hidrasyon hataları, işlenmemiş istisnalar ve eksik görseller kontrol edildi.
+- Öğretim üyesi onayı, dış depo erişimi ve sözlü savunma kullanıcıya aittir.
