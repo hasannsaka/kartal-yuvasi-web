@@ -1,18 +1,20 @@
 import { initializeApp } from 'firebase/app'
 import { connectAuthEmulator, createUserWithEmailAndPassword, getAuth, signInWithEmailAndPassword, updateProfile } from 'firebase/auth'
-import { connectFirestoreEmulator, doc, initializeFirestore, setDoc, terminate } from 'firebase/firestore'
+import { connectFirestoreEmulator, doc, getDoc, initializeFirestore, setDoc, terminate } from 'firebase/firestore'
 import type { Address, Order } from '../types/commerce'
 import products from '../server-api/data/products.json' with { type: 'json' }
 
-const projectId = 'demo-kartal-yuvasi'
+import { demoAuthUrl, demoFirestore, demoProject } from '../src/data/firebaseDemo'
+
+const projectId = demoProject
 const email = 'taraftar@example.invalid'
 const password = 'KartalDemo-2026'
 const name = 'Örnek Taraftar'
 const app = initializeApp({ projectId, apiKey: 'emulator-only' })
 const auth = getAuth(app)
 const db = initializeFirestore(app, { experimentalForceLongPolling: true })
-connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true })
-connectFirestoreEmulator(db, '127.0.0.1', 8080)
+connectAuthEmulator(auth, demoAuthUrl, { disableWarnings: true })
+connectFirestoreEmulator(db, demoFirestore.host, demoFirestore.port)
 
 try {
   const credential = await createUserWithEmailAndPassword(auth, email, password).catch(async (error: unknown) => {
@@ -30,12 +32,8 @@ try {
   }
   await setDoc(doc(db, 'users', user.uid), { name, email })
   await setDoc(doc(db, 'users', user.uid, 'addresses', address.id), address)
-  try {
-    await setDoc(doc(db, 'users', user.uid, 'orders', order.id), order)
-  } catch (error) {
-    const { getDoc } = await import('firebase/firestore')
-    if (!(await getDoc(doc(db, 'users', user.uid, 'orders', order.id))).exists()) throw error
-  }
+  const orderRef = doc(db, 'users', user.uid, 'orders', order.id)
+  if (!(await getDoc(orderRef)).exists()) await setDoc(orderRef, order)
   console.log('Örnek kullanıcı, adres ve sipariş hazır.')
 } finally {
   await terminate(db)

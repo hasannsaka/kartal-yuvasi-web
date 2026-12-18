@@ -5,6 +5,7 @@ import { useAuthStore } from '~/src/stores/auth'
 import { useCartStore } from '~/src/stores/cart'
 import { useFavoritesStore } from '~/src/stores/favorites'
 import { useUiStore } from '~/src/stores/ui'
+import { demoAuthUrl, demoFirestore, demoProject } from '~/src/data/firebaseDemo'
 
 export default defineNuxtPlugin(() => {
   const config = useRuntimeConfig().public
@@ -17,7 +18,7 @@ export default defineNuxtPlugin(() => {
   }
   const existing = getApps().find(app => app.name === 'kartal-store')
   const app = existing ?? initializeApp(emulated ? {
-    apiKey: 'emulator-only', projectId: 'demo-kartal-yuvasi', appId: 'demo-kartal-yuvasi',
+    apiKey: 'emulator-only', projectId: demoProject, appId: demoProject,
   } : {
     apiKey: config.firebaseApiKey, authDomain: config.firebaseAuthDomain,
     projectId: config.firebaseProjectId, appId: config.firebaseAppId,
@@ -25,8 +26,8 @@ export default defineNuxtPlugin(() => {
   const auth = getAuth(app)
   const db = emulated && !existing ? initializeFirestore(app, { experimentalForceLongPolling: true }) : getFirestore(app)
   if (emulated && !existing) {
-    connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true })
-    connectFirestoreEmulator(db, '127.0.0.1', 8080)
+    connectAuthEmulator(auth, demoAuthUrl, { disableWarnings: true })
+    connectFirestoreEmulator(db, demoFirestore.host, demoFirestore.port)
   }
   const cart = useCartStore()
   const favorites = useFavoritesStore()

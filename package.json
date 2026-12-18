@@ -13,8 +13,9 @@
     "test": "tsx --test scripts/*.test.ts",
     "test:api": "tsx --test scripts/api.test.ts",
     "test:browser": "node scripts/nuxt-browser.mjs",
+    "test:firebase": "tsx scripts/firebase-check.ts",
     "seed:firebase": "tsx scripts/seed-firebase.ts",
-    "emulators": "firebase emulators:start --project demo-kartal-yuvasi --only auth,firestore"
+    "emulators": "firebase emulators:start --project demo-kartal-atolye-web-yeni --only auth,firestore"
   },
   "dependencies": {
     "@pinia/nuxt": "1.0.4",
