@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "futbol",
+    "name": "Futbol"
+  },
+  {
+    "slug": "erkek",
+    "name": "Erkek"
+  },
+  {
+    "slug": "kadin",
+    "name": "Kadın"
+  },
+  {
+    "slug": "cocuk",
+    "name": "Çocuk"
+  },
+  {
+    "slug": "bebek",
+    "name": "Bebek"
+  },
+  {
+    "slug": "aksesuar",
+    "name": "Aksesuar"
+  },
+  {
+    "slug": "indirim",
+    "name": "İndirim"
+  },
+  {
+    "slug": "yeni-yil-hediye-onerileri-55",
+    "name": "Yeni yıl"
+  },
+  {
+    "slug": "sonbahar-kis",
+    "name": "Sonbahar kış"
+  },
+  {
+    "slug": "retro-koleksiyon",
+    "name": "Retro"
+  },
+  {
+    "slug": "reflect-studio",
+    "name": "Yansımalar"
+  },
+  {
+    "slug": "karaca-koleksiyonu",
+    "name": "Ev koleksiyonu"
+  },
+  {
+    "slug": "unisex",
+    "name": "Unisex"
+  },
+  {
+    "slug": "bez-poset",
+    "name": "Bez çanta"
+  },
+  {
+    "slug": "erkek-antrenman-tek-alt",
+    "name": "Antrenman altı"
+  },
+  {
+    "slug": "erkek-antrenman-sweatshirt",
+    "name": "Antrenman üstü"
+  },
+  {
+    "slug": "imzali-forma",
+    "name": "Koleksiyon forması"
+  },
+  {
+    "slug": "umbro",
+    "name": "Tribün koleksiyonu"
+  }
+]

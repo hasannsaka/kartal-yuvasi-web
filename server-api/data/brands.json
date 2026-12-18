@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "kiyi-spor",
+    "name": "Kıyı Spor",
+    "description": "Kıyı Spor kurgusal spor giyim markasıdır."
+  },
+  {
+    "slug": "camlik",
+    "name": "Çamlık",
+    "description": "Çamlık kurgusal spor giyim markasıdır."
+  },
+  {
+    "slug": "saha-12",
+    "name": "Saha 12",
+    "description": "Saha 12 kurgusal spor giyim markasıdır."
+  },
+  {
+    "slug": "duru-dokuma",
+    "name": "Duru Dokuma",
+    "description": "Duru Dokuma kurgusal spor giyim markasıdır."
+  },
+  {
+    "slug": "kuzey-parkur",
+    "name": "Kuzey Parkur",
+    "description": "Kuzey Parkur kurgusal spor giyim markasıdır."
+  },
+  {
+    "slug": "esik",
+    "name": "Eşik",
+    "description": "Eşik kurgusal spor giyim markasıdır."
+  },
+  {
+    "slug": "ada-atletik",
+    "name": "Ada Atletik",
+    "description": "Ada Atletik kurgusal spor giyim markasıdır."
+  },
+  {
+    "slug": "gun-isigi",
+    "name": "Gün Işığı",
+    "description": "Gün Işığı kurgusal spor giyim markasıdır."
+  }
+]

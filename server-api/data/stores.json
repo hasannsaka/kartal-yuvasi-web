@@ -1,0 +1,52 @@
+[
+  {
+    "id": "atelier-istanbul",
+    "name": "Istanbul Kartal Atölye",
+    "city": "istanbul",
+    "district": "bagcilar",
+    "districtName": "Bağcılar",
+    "address": "Örnek Spor Merkezi",
+    "phone": "",
+    "hours": "10:00 – 18:00"
+  },
+  {
+    "id": "atelier-ankara",
+    "name": "Ankara Kartal Atölye",
+    "city": "ankara",
+    "district": "yenimahalle",
+    "districtName": "Yenimahalle",
+    "address": "Örnek Spor Merkezi",
+    "phone": "",
+    "hours": "10:00 – 18:00"
+  },
+  {
+    "id": "atelier-izmir",
+    "name": "Izmir Kartal Atölye",
+    "city": "izmir",
+    "district": "konak",
+    "districtName": "Konak",
+    "address": "Örnek Spor Merkezi",
+    "phone": "",
+    "hours": "10:00 – 18:00"
+  },
+  {
+    "id": "atelier-bursa",
+    "name": "Bursa Kartal Atölye",
+    "city": "bursa",
+    "district": "osmangazi",
+    "districtName": "Osmangazi",
+    "address": "Örnek Spor Merkezi",
+    "phone": "",
+    "hours": "10:00 – 18:00"
+  },
+  {
+    "id": "atelier-antalya",
+    "name": "Antalya Kartal Atölye",
+    "city": "antalya",
+    "district": "alanya",
+    "districtName": "Alanya",
+    "address": "Örnek Spor Merkezi",
+    "phone": "",
+    "hours": "10:00 – 18:00"
+  }
+]
