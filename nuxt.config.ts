@@ -17,6 +17,11 @@ export default defineNuxtConfig({
     ...Object.fromEntries(staticPages.map(path => [path, { prerender: true }])),
     ...Object.fromEntries(clientPages.map(path => [path, { ssr: false }])),
   },
+  hooks: {
+    'nitro:init'(nitro) {
+      if (nitro.options.static) nitro.hooks.hook('prerender:routes', routes => { routes.add('/') })
+    },
+  },
   nitro: { prerender: { crawlLinks: false, routes: staticPages } },
   runtimeConfig: {
     public: {
