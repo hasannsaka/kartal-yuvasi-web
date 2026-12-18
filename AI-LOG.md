@@ -19,3 +19,10 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 | 13 | Üç farklı ekran boyutunda ana akışı dene | 390, 768 ve 1440 pikselde ana görünüm, mobil menü, arama, ürün, sepet, ödeme ve sipariş onayı tarayıcı testiyle kontrol edildi. |
 | 14 | Firebase kurallarını yerel ortamda doğrula | Kaynak projeyle çakışan portlar ayrıldı. Örnek veri komutu tekrar çalıştırıldı. İkinci hesabın başka kullanıcıya ait siparişi okuması ve sepeti değiştirmesi Firestore kurallarıyla engellendi. |
 | 15 | Kısa rapor ve demo hazırla | Bir sayfalık PDF görsel olarak kontrol edildi. Ekran kaydı kaynak yerel proje ile yeni Nuxt sürümünü karşılaştırıyor ve simüle sipariş akışını gösteriyor. |
+
+
+## Siyah-beyaz vitrin düzenlemesi
+
+- Codex ve Chrome DevTools ile eski ve yeni projede dört genişlikte gerçek DOM ölçümleri alındı. Başlık ve galerinin ölçüleri eşlendi, kare ödeme logosu ve liste kartlarına eklenen düğme yüksekliği düzeltildi.
+- ImageGen ile bağımsız kampanya ve ürün fotoğrafları oluşturuldu. Farklı ürün türlerinin aynı fotoğrafı kullanması katalog eşleme testiyle önlendi.
+- Codex ve npm testleriyle Express çalışırken SSR ana sayfa ve tarayıcı katalog erişimi doğrulandı. Filmdeki önceki görünüm ile güncel arayüzün farkı gereksinim dosyasına yazıldı.

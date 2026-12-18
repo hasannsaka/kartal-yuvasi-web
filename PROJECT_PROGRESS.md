@@ -18,3 +18,11 @@ Mevcut Nuxt çalışma kopyası yeni klasöre alındı. Kaynak çalışma kopyas
 - `nuxt build` ve `nuxt generate` tamamlandı. Statik çıktı ana sayfayı ve bilgi sayfalarını içeriyor.
 - Firebase örnek veri komutu iki kez çalıştırıldı. Chrome'da örnek hesabın girişi, sipariş detayı ve adres ekranı açıldı. Örnek siparişin kullanıcı tarafından okunması ve diğer kullanıcının sipariş okuma ile sepet yazma girişimlerinin reddedilmesi emülatörde doğrulandı.
 - Öğretim üyesi onayı, dış depo erişimi ve sözlü savunma kullanıcıya aittir.
+
+
+## Siyah-beyaz vitrin düzenlemesi
+
+- GitHub ve yerel 62 commit’lik başlangıç ucu eşleştirildi. Değişiklikler Desktop/web yeni içine yapıldı.
+- Önceki Vite çıktısı ve Nuxt ayrı portlarda açıldı. Chrome 1920, 1440, 768 ve 390 px ölçümleri alındı.
+- Asıl katalog kesintisi çalışmayan Express sürecinden kaynaklanıyordu. Yerel başlatıcı ve aynı kökenli Nuxt katalog yolu eklendi.
+- Siyah-beyaz-kırmızı renkler, özgün kartal işareti, 16 ürün çekim grubu ve altı kampanya görseli teslim edildi. Hızlı önizleme kart yerleşimini değiştirmeyecek şekilde konumlandırıldı.

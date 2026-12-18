@@ -41,7 +41,7 @@ async function text(selector, expected) {
 }
 
 try {
-  for (const width of [390, 768, 1440]) {
+  for (const width of [390, 768, 1440, 1920]) {
     await browser.call('Emulation.setDeviceMetricsOverride', { width, height: 920, deviceScaleFactor: 1, mobile: width === 390 })
     await go('/', '.hero-slider')
     assert.ok(await evaluate(browser, 'document.documentElement.scrollWidth <= innerWidth + 2'), 'Yatay taşma: ' + width)
@@ -63,7 +63,7 @@ try {
   await go('/c/cart-summary', '.confirm')
   await click('.confirm')
   await text('h1', 'Adres ve kargo')
-  await submit('.checkout-demo form')
+  await submit('.checkout-demo .address-fields')
   await text('.market-error', 'posta kodu')
   const entries = ['Örnek Taraftar', 'İstanbul', 'Beşiktaş', 'Örnek Sokak 10', '34353']
   for (const [index, value] of entries.entries()) {
@@ -77,6 +77,8 @@ try {
   await click('.checkout-demo button.market-button')
   await text('h2', 'Siparişiniz onaylandı')
   if (process.env.KARTAL_FIREBASE === 'true') {
+    await go('/kayit', '.auth-frame form')
+    await go('/sifremi-unuttum', '.auth-frame form')
     await go('/giris', '.auth-frame form')
     await fill('.auth-frame input[type="email"]', 'taraftar@example.invalid')
     await fill('.auth-frame input[type="password"]', 'KartalDemo-2026')
@@ -86,7 +88,17 @@ try {
     await text('.account-frame', 'ornek-siparis')
     await go('/hesabim/adresler', '.account-frame')
     await text('.account-frame', 'Örnek ev')
-    console.log('Firebase giriş, örnek sipariş ve adres ekranları geçti.')
+    await click('.account-frame section > button.market-button')
+    await text('dialog[open] h2', 'Adres ekle')
+    await click('dialog[open] button[type="button"]')
+    await click('.account-frame article button[type="button"]')
+    await text('dialog[open] h2', 'Adresi düzenle')
+    await click('dialog[open] button[type="button"]')
+    await click('.account-navigation a[href="/hesabim/favoriler"]')
+    await text('h1', 'Favorilerim')
+    await click('.account-navigation a[href="/hesabim/yorumlar"]')
+    await text('h1', 'Yorumlarım')
+    console.log('Firebase giriş, kayıt ve sıfırlama formları, örnek sipariş, adres pencereleri, favoriler ve yorumlar görüntülendi.')
   }
   await go('/hakkimizda', '.information-page')
   const missing = await fetch(base + '/olmayan/proje/sayfasi')

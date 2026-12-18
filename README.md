@@ -1,19 +1,19 @@
 # Kartal Atölye
 
-Kartal Yuvası alışveriş akışını örnek alan spor giyim mağazası demosu. Hedef, kategoriye göre gezinme, forma kişiselleştirme, sepet, ödeme ve hesap gibi birbirinden farklı etkileşimler içerdiği için seçildi. Bu sürüm mevcut projenin sayfa düzenini ve ana etkileşimlerini taşır. Katalogda yerel örnek metin ve görseller, satın almada simüle ödeme ve kargo kullanılır.
+Web Programlama dersi için hazırlanan eğitim amaçlı bir spor giyim mağazası. Kartal Yuvası alışveriş akışı temel alınır ve Kartal Atölye kurgusal bir kimliktir. Hedef, kategoriye göre gezinme, forma kişiselleştirme, sepet, ödeme ve hesap gibi birbirinden farklı etkileşimler içerdiği için seçildi. Bu sürüm mevcut projenin sayfa düzenini ve ana etkileşimlerini taşır. Katalogda yerel örnek metin ve görseller, satın almada simüle ödeme ve kargo kullanılır.
 
 ## Çalıştırma
 
-Node.js 22.22+ veya 24 LTS ile proje klasöründe aşağıdaki komutları çalıştırın.
+Node.js 22.22+ veya 24 LTS ile proje klasöründe aşağıdaki komutları çalıştırın. Windows PowerShell’de gerekirse npm yerine npm.cmd kullanın.
 
 ```bash
 npm ci
-npm run api
+npm run dev
 ```
 
-Geliştirmede \`npm run dev\` tek komutla yerel Express API’yi ve Nuxt’u başlatır. \`npm run api\` ile önceden açılan proje API’si de kullanılabilir. Mağaza [127.0.0.1:3000](http://127.0.0.1:3000) adresindedir. Nuxt, tarayıcı katalog isteklerini kendi \`/catalog-api\` yolu üzerinden Express’e iletir.
+Geliştirmede `npm run dev` tek komutla yerel Express API’yi ve Nuxt’u başlatır. `npm run api` ile önceden açılan proje API’si de kullanılabilir. Mağaza [127.0.0.1:3000](http://127.0.0.1:3000) adresindedir. Nuxt, tarayıcı katalog isteklerini kendi `/catalog-api` yolu üzerinden Express’e iletir.
 
-Nuxt üretim sunucusunda farklı bir Express adresi için \`NUXT_CATALOG_UPSTREAM\` değerini verin. Sadece statik barındırma kullanılırsa \`npm run generate\` öncesinde \`NUXT_PUBLIC_CATALOG_API\` değerine dışarıdan erişilebilir Express adresini verin; Express ayrı bir süreçte çalışır.
+Nuxt üretim sunucusunda farklı bir Express adresi için `NUXT_CATALOG_UPSTREAM` değerini verin. Sadece statik barındırma kullanılırsa `npm run generate` öncesinde `NUXT_PUBLIC_CATALOG_API` değerine dışarıdan erişilebilir Express adresini verin; Express ayrı bir süreçte çalışır.
 
 ### Yerel hesap ve örnek sipariş
 
@@ -23,6 +23,8 @@ Nuxt üretim sunucusunda farklı bir Express adresi için \`NUXT_CATALOG_UPSTREA
 4. `/giris` sayfasında `taraftar@example.invalid` ve `KartalDemo-2026` değerleriyle yerel hesaba girin. Örnek sipariş `/hesabim/siparisler/ornek-siparis` adresindedir.
 
 Canlı bir Firebase projesini kullanmak için emülatör seçeneğini kapatın, e-posta/şifre sağlayıcısını etkinleştirin, `.env` içindeki public Firebase yapılandırmasını doldurun ve `firestore.rules` dosyasını ilgili projeye uygulayın. Hesap yapılandırması, konuk olarak gezinme ve simüle satın alma için isteğe bağlıdır.
+
+Duyarlı görsel ölçümler ve görsel kaynakları [karşılaştırma raporunda](docs/GORSEL-KARSILASTIRMA.md) yer alır.
 
 ## Sayfalar ve render modları
 
