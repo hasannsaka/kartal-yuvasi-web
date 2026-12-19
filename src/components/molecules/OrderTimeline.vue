@@ -1,11 +1,10 @@
 <script setup lang="ts">
-import { orderStages } from '../../data/serviceScenarios'
-defineProps({ stage: { type: Number, required: true } })
+defineProps<{ stage: number; stages: string[] }>()
 </script>
 
 <template>
   <ol class="order-timeline">
-    <li v-for="(label, index) in orderStages" :key="label" :aria-current="index === stage ? 'step' : undefined" :class="{ completed: index <= stage }">
+    <li v-for="(label, index) in stages" :key="label" :aria-current="index === stage ? 'step' : undefined" :class="{ completed: index <= stage }">
       <span class="timeline-dot" aria-hidden="true">{{ index < stage ? '✓' : '' }}</span>
       {{ label }}
       <small v-if="index === stage">Güncel durum</small>

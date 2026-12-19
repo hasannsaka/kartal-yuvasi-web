@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import ServiceSelect from '../components/molecules/ServiceSelect.vue'
-import AccountRecoveryForm from '../components/molecules/AccountRecoveryForm.vue'
+import AccountRecoveryForm from '../components/organisms/AccountRecoveryForm.vue'
 import CookiePreferences from '../components/organisms/CookiePreferences.vue'
 import MainTemplate from '../components/templates/MainTemplate.vue'
 import ServiceTemplate from '../components/templates/ServiceTemplate.vue'

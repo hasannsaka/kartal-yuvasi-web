@@ -3,7 +3,7 @@ import { computed, ref } from 'vue'
 import OrderTimeline from '../components/molecules/OrderTimeline.vue'
 import ServiceSelect from '../components/molecules/ServiceSelect.vue'
 import ServiceTemplate from '../components/templates/ServiceTemplate.vue'
-import { demoOrders } from '../data/serviceScenarios'
+import { demoOrders, orderStages } from '../data/serviceScenarios'
 import { informationLink } from '../data/serviceNavigation'
 import { useDemoStore } from '../stores/demo'
 
@@ -40,7 +40,7 @@ function showStatus() {
       <section v-if="result" class="service-panel tracking-result" aria-label="Takip sonucu">
         <h2 role="status">{{ result.name }}</h2>
         <p>{{ contacts.find(profile => profile.id === contact)?.name }}</p>
-        <OrderTimeline :stage="result.stage" />
+        <OrderTimeline :stage="result.stage" :stages="orderStages" />
       </section>
     </section>
   </ServiceTemplate>

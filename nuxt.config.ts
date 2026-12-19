@@ -1,5 +1,12 @@
+import { catalogCategories } from './src/data/categories'
+
 const staticPages = ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/destek']
-const serverPages = ['/', '/arama', '/urunler/**', '/erkek/**', '/kadin/**', '/cocuk/**', '/aksesuar/**', '/markalar/**', '/kampanyalar', '/satis-noktalarimiz', '/hediye-karti', '/seremoni']
+const categoryPages = catalogCategories.filter(category => !category.routeName)
+  .flatMap(({ slug }) => ['/' + slug, '/' + slug + '/**'])
+const serverPages = [
+  '/', '/arama', '/urunler/**', '/markalar', '/markalar/**', '/kampanyalar',
+  '/satis-noktalarimiz', '/hediye-karti', '/seremoni', '/siparis-takip', ...categoryPages,
+]
 const clientPages = ['/c/**', '/hesabim', '/hesabim/**', '/giris', '/kayit', '/sifremi-unuttum']
 
 export default defineNuxtConfig({
@@ -27,6 +34,7 @@ export default defineNuxtConfig({
     catalogUpstream: 'http://127.0.0.1:3001/api',
     public: {
       catalogApi: '',
+      siteUrl: '',
       firebaseEmulators: false,
       firebaseApiKey: '',
       firebaseAuthDomain: '',

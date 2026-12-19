@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import ServiceSelect from '../components/molecules/ServiceSelect.vue'
 import GiftCardArtwork from '../components/molecules/GiftCardArtwork.vue'
+import { giftCardArtwork } from '../data/giftCardArtwork'
 import MainTemplate from '../components/templates/MainTemplate.vue'
 import { demoGiftAmounts } from '../data/serviceScenarios'
 import { formatPrice } from '../data/money'
@@ -44,7 +45,7 @@ function addDemoCard() {
         <div class="gift-intro">
           <h1>Kartal Atölye Hediye Kartı</h1>
           <p>Kendin veya sevdiklerin için bir tutar seç ve Kartal Atölye hediye kartını sepetine ekle.</p>
-          <GiftCardArtwork :amount="label ? formatPrice(Number(amount)) : ''" />
+          <GiftCardArtwork :card="giftCardArtwork.card" :logo="giftCardArtwork.logo" :amount="label ? formatPrice(Number(amount)) : ''" />
         </div>
         <form class="gift-form" aria-describedby="gift-demo-description" @submit.prevent="addDemoCard">
           <fieldset class="gift-amounts">

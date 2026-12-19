@@ -1,7 +1,6 @@
 <script setup lang="ts">
-import { jerseyPlayers } from '../../data/jerseyVariants'
-import { sanitizeJerseyNumber } from '../../composables/useJerseyPrint'
-import JerseyDropdown from './JerseyDropdown.vue'
+import { jerseyPlayers, sanitizeJerseyNumber } from '../../data/jerseyVariants'
+import JerseyDropdown from '../molecules/JerseyDropdown.vue'
 
 const playerOptions = [
   { value: '', label: 'Futbolcu Seçiniz' },

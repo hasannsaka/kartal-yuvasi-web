@@ -12,6 +12,7 @@
     "typecheck": "nuxt typecheck",
     "test": "tsx --test scripts/*.test.ts",
     "test:api": "tsx --test scripts/api.test.ts",
+    "audit:catalog": "tsx scripts/catalog-audit.ts",
     "test:browser": "node scripts/nuxt-browser.mjs",
     "test:firebase": "tsx scripts/firebase-check.ts",
     "seed:firebase": "tsx scripts/seed-firebase.ts",
@@ -21,7 +22,7 @@
     "@pinia/nuxt": "1.0.4",
     "cors": "^2.8.5",
     "express": "^5.1.0",
-    "firebase": "^12.10.0",
+    "firebase": "^13.5.1",
     "nuxt": "3.21.11",
     "pinia": "^4.1.1"
   },

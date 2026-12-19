@@ -9,6 +9,7 @@ export interface Brand { slug: string; name: string; description: string }
 export interface Banner { align?: string; title: string; image: string; mobileImage?: string; to: RouteLocationRaw; alt?: string }
 export interface CampaignTile { id: string | number; title: string; image: string; to: RouteLocationRaw; subtitle?: string }
 export interface Campaign { slug: string; title: string; description: string; image: string; to: string }
+export interface StaticImage { src: string; width: number; height: number }
 export interface ProductVariant { id: string; slug: string; color: string; image: string }
 export type JerseyAudience = 'Erkek' | 'Çocuk'
 export type JerseyVariant = 'home' | 'away' | 'third'

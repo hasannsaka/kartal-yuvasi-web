@@ -42,3 +42,7 @@ export const jerseyPlayers = [
   { name: 'Can Uçar', printName: 'CAN', number: 19, photo: '/images/campaigns/player-can.webp' },
   { name: 'Arda Aydın', printName: 'ARDA', number: 4, photo: '/images/campaigns/player-arda.webp' },
 ]
+
+export function sanitizeJerseyNumber(value: string) {
+  return value.replace(/[^0-9]/g, '').slice(0, 2)
+}

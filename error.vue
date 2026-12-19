@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { NuxtError } from '#app'
-defineProps<{ error: NuxtError }>()
+const props = defineProps<{ error: NuxtError }>()
+useStoreSeo(() => props.error.statusCode === 404 ? 'Sayfa bulunamadı' : 'Bir sorun oluştu')
 </script>
 
 <template>

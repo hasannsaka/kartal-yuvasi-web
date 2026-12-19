@@ -1,8 +1,9 @@
 <script setup lang="ts">
+withDefaults(defineProps<{ title?: string }>(), { title: 'Simüle işlem.' })
 </script>
 
 <template>
-  <p class="demo-notice"><strong>Eğitim demosu.</strong> <slot /></p>
+  <p class="demo-notice"><strong>{{ title }}</strong> <slot /></p>
 </template>
 
 <style scoped>

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import ServiceSelect from './ServiceSelect.vue'
+import ServiceSelect from '../molecules/ServiceSelect.vue'
 
 const examples = [{ id: 'demo', name: 'taraftar@example.invalid' }]
 const account = ref('demo')

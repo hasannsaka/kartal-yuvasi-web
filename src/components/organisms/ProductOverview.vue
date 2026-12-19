@@ -7,13 +7,13 @@ import { computed, ref } from 'vue'
 import ProductPrice from '../atoms/ProductPrice.vue'
 import ProductGallery from './ProductGallery.vue'
 import ProductPurchase from './ProductPurchase.vue'
-import JerseyPrintOptions from '../molecules/JerseyPrintOptions.vue'
+import JerseyPrintOptions from './JerseyPrintOptions.vue'
 import JerseyDropdown from '../molecules/JerseyDropdown.vue'
 import ProductVariantLinks from '../molecules/ProductVariantLinks.vue'
 import ProductActions from '../molecules/ProductActions.vue'
 import ProductCompanions from './ProductCompanions.vue'
 import { useJerseyPrint } from '../../composables/useJerseyPrint'
-import { getCompanionProducts } from '../../data/productDetails'
+import { getCompanionProducts, getProductVariants } from '../../data/productDetails'
 import { jerseyLeagueOptions } from '../../data/jerseyVariants'
 import { formatPrice } from '../../data/money'
 
@@ -29,6 +29,7 @@ const {
 
 const personalize = ref(false)
 const league = ref('Süper Lig')
+const variants = computed(() => getProductVariants(props.product))
 const companions = computed(() => getCompanionProducts(props.product))
 
 const print = computed(() => props.product.jerseyVariantId && personalize.value ? {
@@ -53,7 +54,7 @@ const print = computed(() => props.product.jerseyVariantId && personalize.value 
     </div>
     <ProductGallery class="overview-gallery" :product="product" :print="print" />
     <div class="overview-purchase">
-      <ProductVariantLinks :product="product" />
+      <ProductVariantLinks :variants="variants" />
       <ProductPurchase v-if="!product.catalogOnly" :product="product" :print="print" @size-guide="$emit('size-guide')">
         <template v-if="product.jerseyVariantId" #personalization="{ unitPrice, printFee }">
           <div class="product-personalization">

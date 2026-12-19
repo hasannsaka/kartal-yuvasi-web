@@ -1,10 +1,6 @@
 import { computed, ref } from 'vue'
 import { jerseyPlayers } from '../data/jerseyVariants.js'
 
-export function sanitizeJerseyNumber(value: string) {
-  return value.replace(/[^0-9]/g, '').slice(0, 2)
-}
-
 export function useJerseyPrint(initialMode = 'player') {
   const mode = ref(initialMode)
   const player = ref('')

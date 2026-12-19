@@ -2,11 +2,15 @@ import type { MaybeRefOrGetter } from 'vue'
 
 export function useStoreSeo(title: MaybeRefOrGetter<string>, description?: MaybeRefOrGetter<string>, image?: MaybeRefOrGetter<string | undefined>) {
   const text = () => description ? toValue(description) : toValue(title) + ' · Kartal Atölye spor giyim mağazası.'
+  const requestOrigin = useRequestURL().origin
+  const configured = useRuntimeConfig().public.siteUrl
+  const origin = URL.canParse(configured) ? configured : requestOrigin
   useSeoMeta({
     title: () => toValue(title),
     description: text,
     ogTitle: () => toValue(title),
     ogDescription: text,
-    ogImage: () => image ? toValue(image) : undefined,
+    ogType: 'website',
+    ogImage: () => new URL(toValue(image) || '/images/studio/hero-season.webp', origin).href,
   })
 }

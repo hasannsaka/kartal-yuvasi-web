@@ -29,8 +29,13 @@ function stop() {
 try {
   if (managed && !await healthy()) {
     api = start('server-api/index.ts', [], { ...process.env, API_HOST: '127.0.0.1', API_PORT: '3001' }, ['--import', 'tsx'])
-    for (let i = 0; i < 35 && api.exitCode === null && !await healthy(); i++) await delay(200)
-    if (!await healthy()) throw new Error('Kartal katalog API’si 3001 portunda başlatılamadı. API çıktısını kontrol edin.')
+    const deadline = Date.now() + 30_000
+    let ready = await healthy()
+    while (!ready && api.exitCode === null && Date.now() < deadline) {
+      await delay(200)
+      ready = await healthy()
+    }
+    if (!ready) throw new Error('Kartal katalog API’si 3001 portunda başlatılamadı. API çıktısını kontrol edin.')
   }
 
   nuxt = start('node_modules/@nuxt/cli/bin/nuxi.mjs', ['dev', '--host', '127.0.0.1', ...process.argv.slice(2)])

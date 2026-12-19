@@ -4,7 +4,7 @@ import { createPinia } from 'pinia'
 import { getCartPriceParts, getGiftPackageTotal } from '../src/data/cartPricing'
 import { useCartStore } from '../src/stores/cart'
 import { useFavoritesStore } from '../src/stores/favorites'
-import { sanitizeJerseyNumber } from '../src/composables/useJerseyPrint'
+import { sanitizeJerseyNumber } from '../src/data/jerseyVariants'
 
 test('sepet adet, hediye paketi ve indirim toplamını günceller', () => {
   const cart = useCartStore(createPinia())

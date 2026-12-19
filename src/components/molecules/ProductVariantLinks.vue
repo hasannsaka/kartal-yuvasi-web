@@ -1,12 +1,8 @@
 <script setup lang="ts">
-import type { PropType } from 'vue'
-import type { Product } from '~/types/commerce'
-import { computed } from 'vue'
-import { getProductVariants } from '../../data/productDetails'
+import type { ProductVariant } from '~/types/commerce'
 import { productLocation } from '../../data/productRoutes'
 
-const props = defineProps({ product: { type: Object as PropType<Product>, required: true } })
-const variants = computed(() => getProductVariants(props.product))
+defineProps<{ variants: ProductVariant[] }>()
 </script>
 
 <template>

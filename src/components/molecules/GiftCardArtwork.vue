@@ -1,8 +1,7 @@
 <script setup lang="ts">
-import { giftCardArtwork } from '../../data/giftCardArtwork'
+import type { StaticImage } from '~/types/commerce'
 
-const { card, logo } = giftCardArtwork
-defineProps({ amount: { type: String, default: '' } })
+defineProps<{ card: StaticImage; logo: StaticImage; amount?: string }>()
 </script>
 
 <template>

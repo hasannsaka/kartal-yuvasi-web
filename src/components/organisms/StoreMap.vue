@@ -9,7 +9,7 @@ interface MapArea { code?: string; city?: string; polygons: number[][][][] }
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch, watchEffect } from 'vue'
 import BaseIcon from '../atoms/BaseIcon.vue'
 import geography from '../../data/storeMapBoundaries.json'
-import regions from '../../data/storeRegions.json'
+import regions from '../../data/storeRegions.json' with { type: 'json' }
 
 const props = defineProps({
   stores: { type: Array as PropType<DirectoryStore[]>, required: true },
