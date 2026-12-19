@@ -9,7 +9,7 @@ import { useHorizontalDrag } from '../../composables/useHorizontalDrag'
 
 const brandsViewport = ref<HTMLElement | null>(null)
 const brandScroll = useBrandAutoscroll(brandsViewport)
-const brandDrag = useHorizontalDrag({ onMove: brandScroll.move })
+const brandDrag = useHorizontalDrag({ touch: true, onMove: brandScroll.move })
 const CookiePreferences = defineAsyncComponent(() => import('./CookiePreferences.vue'))
 const OverlayPanel = defineAsyncComponent(() => import('../molecules/OverlayPanel.vue'))
 const cookiesOpen = ref(false)
@@ -77,6 +77,19 @@ const localLinks: Record<string, RouteLocationRaw> = {
 <template>
   <footer class="app-footer">
 
+    <!-- Üyelik şeridi -->
+    <div v-if="!checkout" class="register-bar">
+
+      <span>
+        Yeni koleksiyonlardan haberdar olmak için üye ol.
+      </span>
+
+      <RouterLink :to="{ name: 'account', query: { sekme: 'uyelik' } }">
+        Üye Ol
+      </RouterLink>
+
+    </div>
+
     <div class="footer-background" :class="{ 'checkout-background': checkout }">
 
       <!-- Sepet sayfasına özel bölüm -->
@@ -134,8 +147,6 @@ const localLinks: Record<string, RouteLocationRaw> = {
         tabindex="0"
         v-on="brandDrag.listeners"
         @click.capture="brandDrag.stopDragClick"
-        @mouseenter="brandScroll.pauseHover"
-        @mouseleave="brandScroll.resumeHover"
         @touchstart.passive="brandScroll.pauseTouch"
         @touchend.passive="brandScroll.resumeTouch"
         @touchcancel.passive="brandScroll.resumeTouch"
@@ -284,19 +295,6 @@ const localLinks: Record<string, RouteLocationRaw> = {
         </nav>
       </div>
 
-      <!-- Üyelik şeridi -->
-      <div v-if="!checkout" class="register-bar">
-
-        <span>
-          Yeni koleksiyonlardan haberdar olmak için üye ol.
-        </span>
-
-        <RouterLink :to="{ name: 'account', query: { sekme: 'uyelik' } }">
-          Üye Ol
-        </RouterLink>
-
-      </div>
-
       <!-- Site amblemi -->
       <div v-if="!checkout" class="footer-brand">
 
@@ -372,9 +370,10 @@ const localLinks: Record<string, RouteLocationRaw> = {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: var(--space-4);
-  border-block-start: 1px solid #d4d4d4;
-  padding: 24px 20px;
+  gap: 20px;
+  padding: 20px;
+  background: #000;
+  color: #fff;
   font-size: var(--text-body);
 }
 
@@ -428,7 +427,9 @@ const localLinks: Record<string, RouteLocationRaw> = {
   --brand-height: 48px;
   width: 100%;
   min-height: 126px;
+  padding-block-start: 20px;
   overflow: auto hidden;
+  touch-action: pan-y pinch-zoom;
   scrollbar-width: none;
   display: flex;
   align-items: center;
@@ -436,8 +437,10 @@ const localLinks: Record<string, RouteLocationRaw> = {
 }
 
 .brands::-webkit-scrollbar { display: none; }
-@media (hover: hover) and (pointer: fine) { .brands { cursor: grab; } }
-.brands.is-dragging { cursor: grabbing; user-select: none; }
+@media (hover: hover) and (pointer: fine) {
+  .brands, .brand-item { cursor: grab; }
+}
+.brands.is-dragging, .brands.is-dragging .brand-item { cursor: grabbing; user-select: none; }
 .footer-help-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 16px; font-size: var(--text-nav); }
 .footer-help-links a:hover { text-decoration: underline; }
 
@@ -477,9 +480,6 @@ const localLinks: Record<string, RouteLocationRaw> = {
 .brand-item:is(:hover, :focus-visible) img { filter: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .brands-track { min-width: 100%; }
-  .brands-group { flex-grow: 1; justify-content: space-around; }
-  .brands-group[aria-hidden="true"] { display: none; }
   .brand-item img { transition: none; }
 }
 
@@ -753,23 +753,26 @@ const localLinks: Record<string, RouteLocationRaw> = {
     --brand-width: 66px;
     --brand-height: 44px;
     min-height: 104px;
+    padding-block-start: 34px;
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 1023px) {
   .register-bar {
     flex-direction: column;
-    gap: 16px;
-    padding: 20px;
     text-align: center;
   }
+
+  .register-bar span { line-height: 16px; }
 
   .register-bar a {
     min-height: 36px;
     padding-block: 6px;
     max-width: 100%;
   }
+}
 
+@media (max-width: 600px) {
   .footer-links {
     width: calc(100% - 32px);
     gap: 24px 16px;

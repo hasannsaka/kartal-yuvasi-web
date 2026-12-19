@@ -2,18 +2,16 @@ import { onBeforeUnmount, onMounted, type Ref } from 'vue'
 
 export function useBrandAutoscroll(viewport: Ref<HTMLElement | null>) {
   let frame = 0
-  let observer: IntersectionObserver | undefined
-  let hover = false
-  let visible = false
+  let intersection: IntersectionObserver | undefined
+  let resize: ResizeObserver | undefined
+  let hoverable: MediaQueryList | undefined
+  let period = 0
   let touchUntil = 0
   let lastTime: number | undefined
   let remainder = 0
-  let reducedMotion: MediaQueryList | undefined
 
   function loopPosition(position: number) {
-    const element = viewport.value
-    const period = element?.querySelector('.brands-group')?.getBoundingClientRect().width
-    if (reducedMotion?.matches || !period) return position
+    if (!period) return position
     return period + ((position % period) + period) % period
   }
 
@@ -23,12 +21,14 @@ export function useBrandAutoscroll(viewport: Ref<HTMLElement | null>) {
 
   function animate(time: number) {
     const element = viewport.value
-    if (!visible || reducedMotion?.matches || !element) return
-    if (lastTime && !hover && time >= touchUntil && !element.matches(':focus-visible, :has(:focus-visible), .is-dragging')) {
+    if (!element) return
+    const hovered = hoverable?.matches && element.matches(':hover')
+    const interacting = element.matches(':focus-visible, :has(:focus-visible), .is-dragging')
+    if (lastTime !== undefined && !hovered && !interacting && time >= touchUntil) {
       remainder += Math.min(time - lastTime, 32) * .048
       const pixels = Math.floor(remainder)
       if (pixels) {
-        element.scrollLeft = loopPosition(element.scrollLeft + pixels)
+        move(element, pixels, element.scrollLeft)
         remainder -= pixels
       }
     }
@@ -36,34 +36,39 @@ export function useBrandAutoscroll(viewport: Ref<HTMLElement | null>) {
     frame = requestAnimationFrame(animate)
   }
 
-  function sync() {
-    cancelAnimationFrame(frame)
-    lastTime = undefined
-    if (visible && !reducedMotion?.matches) frame = requestAnimationFrame(animate)
-  }
-
   onMounted(() => {
-    if (!viewport.value) return
-    reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
-    viewport.value.scrollLeft = loopPosition(0)
-    reducedMotion.addEventListener('change', sync)
-    observer = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting
-      sync()
+    const element = viewport.value
+    const group = element?.querySelector('.brands-group')
+    if (!element || !group) return
+
+    hoverable = matchMedia('(any-hover: hover)')
+    const updatePeriod = () => {
+      const width = group.getBoundingClientRect().width
+      if (!width || width === period) return
+      const position = period ? element.scrollLeft / period * width : 0
+      period = width
+      element.scrollLeft = loopPosition(position)
+    }
+    updatePeriod()
+    resize = new ResizeObserver(updatePeriod)
+    resize.observe(group)
+
+    intersection = new IntersectionObserver(([entry]) => {
+      cancelAnimationFrame(frame)
+      lastTime = undefined
+      if (entry.isIntersecting) frame = requestAnimationFrame(animate)
     })
-    observer.observe(viewport.value)
+    intersection.observe(element)
   })
 
   onBeforeUnmount(() => {
-    observer?.disconnect()
-    reducedMotion?.removeEventListener('change', sync)
+    intersection?.disconnect()
+    resize?.disconnect()
     cancelAnimationFrame(frame)
   })
 
   return {
     move,
-    pauseHover: () => { hover = true },
-    resumeHover: () => { hover = false },
     pauseTouch: () => { touchUntil = Infinity },
     resumeTouch: () => { touchUntil = performance.now() + 650 }
   }

@@ -52,6 +52,47 @@ async function capture(name) {
   await writeFile(join(captureDirectory, name + '.jpg'), Buffer.from(data, 'base64'))
 }
 
+async function verifyBrandStrip() {
+  await browser.call('Emulation.setEmulatedMedia', {
+    features: [{ name: 'prefers-reduced-motion', value: 'reduce' }]
+  })
+  await browser.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 5, y: 5 })
+  const { x, y, width, period, start } = await evaluate(browser, `(() => {
+    const strip = document.querySelector(".brands")
+    strip.scrollIntoView({ block: "center" })
+    const rect = strip.getBoundingClientRect()
+    return {
+      x: Math.round(rect.left + rect.width / 2),
+      y: Math.round(rect.top + rect.height / 2),
+      width: strip.clientWidth,
+      period: strip.querySelector(".brands-group").getBoundingClientRect().width,
+      start: strip.scrollLeft
+    }
+  })()`)
+  assert.ok(period < width, 'Dokuz marka ekrana sığmalı')
+  await until(browser, `document.querySelector(".brands").scrollLeft !== ${start}`)
+  await browser.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y })
+  const held = await evaluate(browser, 'document.querySelector(".brands").scrollLeft')
+  const hovered = await evaluate(browser, 'new Promise(resolve => setTimeout(() => resolve(document.querySelector(".brands").scrollLeft), 200))')
+  assert.equal(hovered, held, 'Fare marka şeridinin üzerindeyken kayma durmalı')
+
+  await evaluate(browser, `document.querySelector(".brands").scrollLeft = ${2 * period - 30}`)
+  await browser.call('Input.dispatchMouseEvent', {
+    type: 'mousePressed', x, y, button: 'left', buttons: 1, clickCount: 1
+  })
+  for (const distance of [20, 40, 60, 80, 100, 120]) {
+    await browser.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: x - distance, y, buttons: 1 })
+  }
+  await browser.call('Input.dispatchMouseEvent', {
+    type: 'mouseReleased', x: x - 120, y, button: 'left', clickCount: 1
+  })
+  const dragged = await evaluate(browser, 'document.querySelector(".brands").scrollLeft')
+  assert.ok(Math.abs(dragged - (period + 90)) < 3, 'Marka şeridi tüm fare hareketini döngü sınırından geçirerek izlemeli')
+  assert.equal(await evaluate(browser, 'location.pathname'), '/', 'Sürükleme marka bağlantısını açmamalı')
+  await browser.call('Emulation.setEmulatedMedia', { features: [] })
+  await go('/', '.hero-slider')
+}
+
 try {
   for (const width of [390, 768, 1440, 1920]) {
     await browser.call('Emulation.setDeviceMetricsOverride', { width, height: 920, deviceScaleFactor: 1, mobile: width === 390 })
@@ -69,6 +110,7 @@ try {
     }
   }
   await capture('01-ana-sayfa')
+  await verifyBrandStrip()
   await click('.account-trigger')
   await find('#account-panel[open]')
   await capture('04-giris-penceresi')

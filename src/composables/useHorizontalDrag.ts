@@ -1,3 +1,5 @@
+import { onBeforeUnmount } from 'vue'
+
 const dragThreshold = 6
 
 interface DragOptions {
@@ -5,7 +7,15 @@ interface DragOptions {
   onRelease?: (distance: number, cancelled: boolean, start: number) => void
   touch?: boolean
 }
-interface Gesture { id: number; start: number; scroll: number; distance: number }
+
+interface Gesture {
+  id: number
+  track: HTMLElement
+  startX: number
+  startY: number
+  scroll: number
+  distance: number
+}
 
 export function useHorizontalDrag({ onMove, onRelease, touch = false }: DragOptions = {}) {
   let dragging = false
@@ -13,48 +23,84 @@ export function useHorizontalDrag({ onMove, onRelease, touch = false }: DragOpti
   let blockClick = false
 
   function pointerdown(event: PointerEvent) {
-    if (!event.isPrimary || event.button !== 0 || (event.pointerType === 'touch' && !touch)) return
+    if (!event.isPrimary || event.button !== 0) return
+    finish(true)
     blockClick = false
-    gesture = { id: event.pointerId, start: event.clientX, scroll: (event.currentTarget as HTMLElement).scrollLeft, distance: 0 }
+    if (event.pointerType === 'touch' && !touch) return
+
+    const track = event.currentTarget as HTMLElement
+    gesture = {
+      id: event.pointerId,
+      track,
+      startX: event.clientX,
+      startY: event.clientY,
+      scroll: track.scrollLeft,
+      distance: 0
+    }
+    const doc = track.ownerDocument
+    // Kayarken işaretçinin altındaki ürün değişse de hareketi izlemeye devam et.
+    doc.addEventListener('pointermove', pointermove, { capture: true, passive: false })
+    doc.addEventListener('pointerup', pointerup, true)
+    doc.addEventListener('pointercancel', pointercancel, true)
+    doc.defaultView?.addEventListener('blur', cancel)
   }
 
   function pointermove(event: PointerEvent) {
     if (gesture?.id !== event.pointerId) return
-    const track = event.currentTarget as HTMLElement
-    const distance = gesture.start - event.clientX
+    if (event.pointerType === 'mouse' && !(event.buttons & 1)) {
+      finish(true)
+      return
+    }
+
+    const { track, startX, startY, scroll } = gesture
+    const distance = startX - event.clientX
     if (!dragging) {
-      if (Math.abs(distance) < dragThreshold) return
-      track.setPointerCapture(event.pointerId)
+      const horizontal = Math.abs(distance)
+      if (horizontal < dragThreshold || horizontal <= Math.abs(event.clientY - startY)) return
       track.classList.add('is-dragging')
       dragging = true
       blockClick = true
     }
     event.preventDefault()
     gesture.distance = distance
-    if (onMove) onMove(track, distance, gesture.scroll)
-    else track.scrollLeft = gesture.scroll + distance
+    if (onMove) onMove(track, distance, scroll)
+    else track.scrollLeft = scroll + distance
   }
 
-  function finish(event: PointerEvent, cancelled: boolean) {
-    if (gesture?.id !== event.pointerId) return
-    const track = event.currentTarget as HTMLElement
+  function finish(cancelled: boolean) {
+    if (!gesture) return
+    const { track, distance, scroll } = gesture
+    gesture = undefined
+
+    const doc = track.ownerDocument
+    doc.removeEventListener('pointermove', pointermove, true)
+    doc.removeEventListener('pointerup', pointerup, true)
+    doc.removeEventListener('pointercancel', pointercancel, true)
+    doc.defaultView?.removeEventListener('blur', cancel)
+
     if (dragging) {
       track.classList.remove('is-dragging')
-      if (onRelease) onRelease(gesture.distance, cancelled, gesture.scroll)
       dragging = false
+      onRelease?.(distance, cancelled, scroll)
     }
-    gesture = undefined
   }
+
+  function pointerup(event: PointerEvent) {
+    if (gesture?.id === event.pointerId) finish(false)
+  }
+
+  function pointercancel(event: PointerEvent) {
+    if (gesture?.id === event.pointerId) cancel()
+  }
+
+  function cancel() {
+    finish(true)
+  }
+
+  onBeforeUnmount(cancel)
 
   const listeners = {
     pointerdown,
-    pointermove,
-    pointerup: (event: PointerEvent) => finish(event, false),
-    pointercancel: (event: PointerEvent) => finish(event, true),
-    lostpointercapture: (event: PointerEvent) => {
-      if (event.target === event.currentTarget) finish(event, true)
-    },
-    pointerleave: (event: PointerEvent) => { if (!dragging) finish(event, true) },
     dragstart: (event: DragEvent) => event.preventDefault()
   }
 
