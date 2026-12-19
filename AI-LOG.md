@@ -51,3 +51,10 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 | Firebase SDK ve Chrome CDP | Kendi hesabına erişimi ve hesaplar arası yalıtımı doğrula | İkinci hesabın özel kayıt okuma/yazma denemeleri reddedildi. Örnek sipariş canlı veritabanından okundu. Tarayıcıda sepet ve favoriler yeniden girişten sonra geri geldi. Canlı ve emülatör komutları birbirinden ayrı denendi. |
 | pypdf, PyMuPDF ve TypeScript AST | PDF’nin zorunlu başlıklarını güncel kaynakla yeniden eşleştir | Yedi sayfa okundu. Kaynak sayımları 28 sayfa, 15 Express ucu ve 30 merkezi tipi doğruladı. Önceki kontrol listesindeki canlı Firebase ve commit durumu güncellendi. Hedef sitenin tüm güncel ekranları kontrol edilmiş gibi işaretlenmedi. |
 | Git, npm ve Chrome CDP | Temiz teslim kurulumunu ve Git gizliliğini doğrula | Erişilebilir geçmişte 1.075 blob tarandı ve yerel canlı değerler bulunmadı. Git arşivinden çıkarılan ayrı kopyada kurulum, test ve Nuxt kontrolleri çalıştırıldı. npm üretim denetimindeki bildirimler ve teslim için henüz doğrulanmamış maddeler kontrol listesine işlendi. |
+
+## İletişim ve güncel video
+
+| Araç | İstem | Çıktının denetimi ve düzeltme |
+|---|---|---|
+| Chrome CDP, Vue ve Codex | Mağaza ve Seremoni iletişim sayfalarını ayır | İki canlı sayfada düzen incelendi. Ayrı Seremoni rotası ve ortak yerel doğrulama bileşeni eklendi. 390 ve 1440 px’de geçersiz ve geçerli form örnekleri çalıştırıldı. |
+| Chrome CDP, FFmpeg ve Codex | Canlı vitrinle yerel Nuxt projesinin yedi dakikalık demosunu hazırla | Önceki kayıt depo dışında yedeklendi. 31 çekim gerçek tarayıcı oturumundan alındı. Firebase parolası görüntü dışında kaldı. MP4 ve zaman kodlu anlatım birlikte hazırlandı. |

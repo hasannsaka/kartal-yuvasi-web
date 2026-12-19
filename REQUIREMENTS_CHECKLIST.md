@@ -33,7 +33,7 @@
 | Kalem | Durum |
 |---|---|
 | AI şeffaflığı | AGENTS.md teknoloji ve katman, isimlendirme, strict TS ve yasakları tanımlar. AI-LOG.md en az 10 anlamlı istem, araç ve doğrulama kaydı içerir. Günlükte doğrulama ve düzeltme adımları yer alır. |
-| Teslim belgeleri | README, örnek ortam dosyası, örnek JSON ve bir sayfalık kısa rapor mevcut. Demo 3:31. Demo önceki yerel referans sürümünü kullanır ve son canlı Firebase çalışmasını göstermez. |
+| Teslim belgeleri | README, örnek ortam dosyası, örnek JSON ve bir sayfalık kısa rapor mevcut. Demo 7:00, sessiz 1920×1080 MP4. Canlı mağaza ve güncel Nuxt vitrini yan yana, Firebase oturumu ve simüle sipariş yerel projede gösterilir. [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md). |
 | Git ve erişim | Denetim başlangıcında 79 yerel commit vardı ve 50 sınırı karşılanıyor. Uzak `main` ucu `1313ab8`, son teslim değişiklikleri yerelde. Öğretim üyesinin GitHub yetkisi doğrulanmadı. |
 | Öğretim üyesi ve savunma | Site onayı ve sözlü savunma repodan doğrulanamıyor. PDF’nin rubriği uygulandı; önerilen takvim ve isteğe bağlı bonuslar zorunlu teknik koşul olarak sayılmadı. |
 
@@ -49,11 +49,15 @@
 | `npm run test:firebase -- --live` | Geçti. Canlı Firestore okuma/yazma izolasyonu, Auth ve örnek sipariş. Test sırasındaki `PERMISSION_DENIED` mesajları beklenen olumsuz senaryolardı. |
 | `npm audit --omit=dev` | 17 üretim bağımlılığı bildirimi (1 yüksek, 16 orta). Bu turda bağımlılık sürümleri değiştirilmedi. |
 
+## İletişim ve güncel video
+
+`45e830f` ile `/seremoni/iletisim` ve `/iletisim` ayrı arayüzler sunuyor. 390 ve 1440 px Chrome testlerinde gerekli alan, hatalı girdi, geçerli yerel onay ve yatay taşma kontrol edildi. 8 otomatik test ve typecheck geçti.
+
 ## Kalanlar
 
 | Konu | Durum |
 |---|---|
 | Hedef site onayı, GitHub teslim erişimi ve savunma | Öğretim üyesi ve öğrenci tarafından doğrulanacak. |
-| Hedefin tüm güncel arayüzleri ve demo kanıtı | Tam eşleşme kanıtı yok. Video önceki yerel karşılaştırma ve simüle alışveriş akışını gösteriyor. |
+| Hedefin tüm güncel arayüzleri ve demo kanıtı | Tam eşleşme kanıtı yok. Güncel video canlı ana sayfa karşılaştırmasını ve çekirdek alışveriş akışını gösteriyor. |
 | Veri durumları | Tüm veri çeken ekranların ayrı yükleme/hata/boş durumları tek tek çalıştırılmadı. |
 | Bağımlılık bildirimleri | Üretim ağacında 1 yüksek ve 16 orta bildirim açık. |
