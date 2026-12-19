@@ -53,9 +53,6 @@ async function capture(name) {
 }
 
 async function verifyBrandStrip() {
-  await browser.call('Emulation.setEmulatedMedia', {
-    features: [{ name: 'prefers-reduced-motion', value: 'reduce' }]
-  })
   await browser.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 5, y: 5 })
   const { x, y, width, period, start } = await evaluate(browser, `(() => {
     const strip = document.querySelector(".brands")
@@ -70,11 +67,9 @@ async function verifyBrandStrip() {
     }
   })()`)
   assert.ok(period < width, 'Dokuz marka ekrana sığmalı')
-  await until(browser, `document.querySelector(".brands").scrollLeft !== ${start}`)
+  const idle = await evaluate(browser, 'new Promise(resolve => setTimeout(() => resolve(document.querySelector(".brands").scrollLeft), 700))')
+  assert.equal(idle, start, 'Marka şeridi sürüklenmeden hareket etmemeli')
   await browser.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y })
-  const held = await evaluate(browser, 'document.querySelector(".brands").scrollLeft')
-  const hovered = await evaluate(browser, 'new Promise(resolve => setTimeout(() => resolve(document.querySelector(".brands").scrollLeft), 200))')
-  assert.equal(hovered, held, 'Fare marka şeridinin üzerindeyken kayma durmalı')
 
   await evaluate(browser, `document.querySelector(".brands").scrollLeft = ${2 * period - 30}`)
   await browser.call('Input.dispatchMouseEvent', {
@@ -89,7 +84,9 @@ async function verifyBrandStrip() {
   const dragged = await evaluate(browser, 'document.querySelector(".brands").scrollLeft')
   assert.ok(Math.abs(dragged - (period + 90)) < 3, 'Marka şeridi tüm fare hareketini döngü sınırından geçirerek izlemeli')
   assert.equal(await evaluate(browser, 'location.pathname'), '/', 'Sürükleme marka bağlantısını açmamalı')
-  await browser.call('Emulation.setEmulatedMedia', { features: [] })
+  await browser.call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: 5, y: 5 })
+  const released = await evaluate(browser, 'new Promise(resolve => setTimeout(() => resolve(document.querySelector(".brands").scrollLeft), 700))')
+  assert.equal(released, dragged, 'Sürükleme bitince marka şeridi sabit kalmalı')
   await go('/', '.hero-slider')
 }
 

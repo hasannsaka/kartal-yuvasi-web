@@ -4,11 +4,11 @@ import type { RouteLocationRaw } from 'vue-router'
 import { defineAsyncComponent, nextTick, ref } from 'vue'
 import { informationLink } from '../../data/serviceNavigation'
 import { siteName, studentProjectNotice } from '../../data/siteIdentity'
-import { useBrandAutoscroll } from '../../composables/useBrandAutoscroll'
+import { useBrandScroll } from '../../composables/useBrandScroll'
 import { useHorizontalDrag } from '../../composables/useHorizontalDrag'
 
 const brandsViewport = ref<HTMLElement | null>(null)
-const brandScroll = useBrandAutoscroll(brandsViewport)
+const brandScroll = useBrandScroll(brandsViewport)
 const brandDrag = useHorizontalDrag({ touch: true, onMove: brandScroll.move })
 const CookiePreferences = defineAsyncComponent(() => import('./CookiePreferences.vue'))
 const OverlayPanel = defineAsyncComponent(() => import('../molecules/OverlayPanel.vue'))
@@ -147,9 +147,6 @@ const localLinks: Record<string, RouteLocationRaw> = {
         tabindex="0"
         v-on="brandDrag.listeners"
         @click.capture="brandDrag.stopDragClick"
-        @touchstart.passive="brandScroll.pauseTouch"
-        @touchend.passive="brandScroll.resumeTouch"
-        @touchcancel.passive="brandScroll.resumeTouch"
       >
 
         <div class="brands-track">
