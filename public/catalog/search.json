@@ -8084,16 +8084,24 @@
     "type": "Ayakkabı",
     "color": "Siyah-Beyaz",
     "sizes": [
-      "128-137",
-      "137-147",
-      "147-158",
-      "158-170"
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35"
     ],
     "availableSizes": [
-      "128-137",
-      "137-147",
-      "147-158",
-      "158-170"
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35"
     ],
     "requiresSize": true,
     "inStock": true,
@@ -10235,5 +10243,1234 @@
     },
     "hoverImage": "/images/catalog/ka-0164-detail.webp",
     "secondImage": "/images/catalog/ka-0164-detail.webp"
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Sweatshirt",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": true,
+    "gift": false,
+    "collections": [
+      "erkek-antrenman-sweatshirt",
+      "sonbahar-kis",
+      "reflect-studio"
+    ],
+    "sectionsByAudience": {
+      "futbol": {
+        "kamp-antrenman": [
+          "sweatshirt"
+        ]
+      }
+    },
+    "id": "KA-0231",
+    "code": "KA-0231",
+    "slug": "tribun-fermuarli-antrenman-ustu-ka-0231",
+    "name": "Tribün Fermuarlı Antrenman Üstü",
+    "color": "Siyah-Beyaz",
+    "price": 1190,
+    "description": "Tribün Fermuarlı Antrenman Üstü, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan sweatshirt modeli.",
+    "image": "/images/catalog/ka-0231.webp",
+    "hoverImage": "/images/catalog/ka-0231-detail.webp",
+    "secondImage": "/images/catalog/ka-0231-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "erkek",
+    "audiences": [
+      "erkek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Yağmurluk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0232",
+    "code": "KA-0232",
+    "slug": "kanat-dokulu-kapusonlu-yagmurluk-ka-0232",
+    "name": "Kanat Dokulu Kapüşonlu Yağmurluk",
+    "color": "Siyah-Beyaz",
+    "price": 1250,
+    "description": "Kanat Dokulu Kapüşonlu Yağmurluk, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan yağmurluk modeli.",
+    "image": "/images/catalog/ka-0232.webp",
+    "hoverImage": "/images/catalog/ka-0232-detail.webp",
+    "secondImage": "/images/catalog/ka-0232-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "erkek",
+    "audiences": [
+      "erkek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Atlet",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0233",
+    "code": "KA-0233",
+    "slug": "kara-kanat-antrenman-atleti-ka-0233",
+    "name": "Kara Kanat Antrenman Atleti",
+    "color": "Siyah",
+    "price": 1300,
+    "description": "Kara Kanat Antrenman Atleti, siyah renk düzeninde özgün kartal detayları taşıyan atlet modeli.",
+    "image": "/images/catalog/ka-0233.webp",
+    "hoverImage": "/images/catalog/ka-0233-detail.webp",
+    "secondImage": "/images/catalog/ka-0233-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "erkek",
+    "audiences": [
+      "erkek",
+      "futbol"
+    ],
+    "sections": [
+      "giyim",
+      "mac-urunleri"
+    ],
+    "type": "Şort",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "sectionsByAudience": {
+      "futbol": {
+        "mac-urunleri": [
+          "sort"
+        ]
+      }
+    },
+    "id": "KA-0234",
+    "code": "KA-0234",
+    "slug": "kesik-cizgi-erkek-mac-sortu-ka-0234",
+    "name": "Kesik Çizgi Erkek Maç Şortu",
+    "color": "Siyah-Beyaz",
+    "price": 1200,
+    "description": "Kesik Çizgi Erkek Maç Şortu, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan şort modeli.",
+    "image": "/images/catalog/ka-0234.webp",
+    "hoverImage": "/images/catalog/ka-0234-detail.webp",
+    "secondImage": "/images/catalog/ka-0234-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "kadin",
+    "audiences": [
+      "kadin",
+      "futbol"
+    ],
+    "sections": [
+      "mac-urunleri"
+    ],
+    "type": "Forma",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": true,
+    "gift": false,
+    "id": "KA-0235",
+    "code": "KA-0235",
+    "slug": "kizil-dikis-kadin-mac-formasi-ka-0235",
+    "name": "Kızıl Dikiş Kadın Maç Forması",
+    "color": "Beyaz-Kırmızı",
+    "price": 1700,
+    "description": "Kızıl Dikiş Kadın Maç Forması, beyaz-kırmızı renk düzeninde özgün kartal detayları taşıyan forma modeli.",
+    "image": "/images/catalog/ka-0235.webp",
+    "hoverImage": "/images/catalog/ka-0235-detail.webp",
+    "secondImage": "/images/catalog/ka-0235-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "kadin",
+    "audiences": [
+      "kadin"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Mont / Ceket",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": true,
+    "gift": false,
+    "collections": [
+      "reflect-studio"
+    ],
+    "id": "KA-0236",
+    "code": "KA-0236",
+    "slug": "diyagonal-panelli-kadin-parkur-ceketi-ka-0236",
+    "name": "Diyagonal Panelli Kadın Parkur Ceketi",
+    "color": "Beyaz-Siyah",
+    "price": 1600,
+    "description": "Diyagonal Panelli Kadın Parkur Ceketi, beyaz-siyah renk düzeninde özgün kartal detayları taşıyan mont / ceket modeli.",
+    "image": "/images/catalog/ka-0236.webp",
+    "hoverImage": "/images/catalog/ka-0236-detail.webp",
+    "secondImage": "/images/catalog/ka-0236-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "kadin",
+    "audiences": [
+      "kadin"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0237",
+    "code": "KA-0237",
+    "slug": "cift-serit-kadin-antrenman-pantolonu-ka-0237",
+    "name": "Çift Şerit Kadın Antrenman Pantolonu",
+    "color": "Siyah",
+    "price": 1660,
+    "description": "Çift Şerit Kadın Antrenman Pantolonu, siyah renk düzeninde özgün kartal detayları taşıyan tek alt modeli.",
+    "image": "/images/catalog/ka-0237.webp",
+    "hoverImage": "/images/catalog/ka-0237-detail.webp",
+    "secondImage": "/images/catalog/ka-0237-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "kadin",
+    "audiences": [
+      "kadin"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "availableSizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0238",
+    "code": "KA-0238",
+    "slug": "kanat-etekli-kadin-kosu-sortu-ka-0238",
+    "name": "Kanat Etekli Kadın Koşu Şortu",
+    "color": "Siyah-Beyaz",
+    "price": 1710,
+    "description": "Kanat Etekli Kadın Koşu Şortu, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan şort modeli.",
+    "image": "/images/catalog/ka-0238.webp",
+    "hoverImage": "/images/catalog/ka-0238-detail.webp",
+    "secondImage": "/images/catalog/ka-0238-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "kamp-antrenman",
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "sizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "availableSizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "collections": [
+      "umbro"
+    ],
+    "id": "KA-0239",
+    "code": "KA-0239",
+    "slug": "kircilli-cocuk-antrenman-tisortu-ka-0239",
+    "name": "Kırçıllı Çocuk Antrenman Tişörtü",
+    "color": "Beyaz",
+    "price": 920,
+    "description": "Kırçıllı Çocuk Antrenman Tişörtü, beyaz renk düzeninde özgün kartal detayları taşıyan t-shirt modeli.",
+    "image": "/images/catalog/ka-0239.webp",
+    "hoverImage": "/images/catalog/ka-0239-detail.webp",
+    "secondImage": "/images/catalog/ka-0239-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "kamp-antrenman",
+      "giyim"
+    ],
+    "type": "Tek Alt",
+    "sizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "availableSizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "collections": [
+      "sonbahar-kis"
+    ],
+    "id": "KA-0240",
+    "code": "KA-0240",
+    "slug": "gunduz-cizgili-cocuk-antrenman-alti-ka-0240",
+    "name": "Gündüz Çizgili Çocuk Antrenman Altı",
+    "color": "Gri",
+    "price": 970,
+    "description": "Gündüz Çizgili Çocuk Antrenman Altı, gri renk düzeninde özgün kartal detayları taşıyan tek alt modeli.",
+    "image": "/images/catalog/ka-0240.webp",
+    "hoverImage": "/images/catalog/ka-0240-detail.webp",
+    "secondImage": "/images/catalog/ka-0240-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Eşofman Takımı",
+    "sizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "availableSizes": [
+      "128-137",
+      "137-147",
+      "147-158",
+      "158-170"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": true,
+    "gift": false,
+    "collections": [
+      "reflect-studio"
+    ],
+    "id": "KA-0241",
+    "code": "KA-0241",
+    "slug": "mini-kanat-kontrast-esofman-takimi-ka-0241",
+    "name": "Mini Kanat Kontrast Eşofman Takımı",
+    "color": "Siyah-Beyaz",
+    "price": 1100,
+    "description": "Mini Kanat Kontrast Eşofman Takımı, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan eşofman takımı modeli.",
+    "image": "/images/catalog/ka-0241.webp",
+    "hoverImage": "/images/catalog/ka-0241-detail.webp",
+    "secondImage": "/images/catalog/ka-0241-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Ayakkabı",
+    "sizes": [
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35"
+    ],
+    "availableSizes": [
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0242",
+    "code": "KA-0242",
+    "slug": "parkur-cocuk-spor-ayakkabisi-ka-0242",
+    "name": "Parkur Çocuk Spor Ayakkabısı",
+    "color": "Beyaz-Siyah",
+    "price": 1150,
+    "description": "Parkur Çocuk Spor Ayakkabısı, beyaz-siyah renk düzeninde özgün kartal detayları taşıyan ayakkabı modeli.",
+    "image": "/images/catalog/ka-0242.webp",
+    "hoverImage": "/images/catalog/ka-0242-detail.webp",
+    "secondImage": "/images/catalog/ka-0242-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "cocuk",
+    "audiences": [
+      "cocuk"
+    ],
+    "sections": [
+      "kirtasiye"
+    ],
+    "type": "Matara",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "id": "KA-0243",
+    "code": "KA-0243",
+    "slug": "kolay-kapak-cocuk-matara-ka-0243",
+    "name": "Kolay Kapak Çocuk Matara",
+    "color": "Beyaz",
+    "price": 350,
+    "description": "Kolay Kapak Çocuk Matara, beyaz renk düzeninde özgün kartal detayları taşıyan matara modeli.",
+    "image": "/images/catalog/ka-0243.webp",
+    "hoverImage": "/images/catalog/ka-0243-detail.webp",
+    "secondImage": "/images/catalog/ka-0243-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "T-shirt",
+    "sizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "availableSizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0244",
+    "code": "KA-0244",
+    "slug": "kucuk-tuy-bebek-tisortu-ka-0244",
+    "name": "Küçük Tüy Bebek Tişörtü",
+    "color": "Gri",
+    "price": 1330,
+    "description": "Küçük Tüy Bebek Tişörtü, gri renk düzeninde özgün kartal detayları taşıyan t-shirt modeli.",
+    "image": "/images/catalog/ka-0244.webp",
+    "hoverImage": "/images/catalog/ka-0244-detail.webp",
+    "secondImage": "/images/catalog/ka-0244-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Hastane Çıkışı",
+    "sizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "availableSizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": true,
+    "gift": true,
+    "collections": [
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0245",
+    "code": "KA-0245",
+    "slug": "ilk-gun-kanatli-hastane-cikisi-ka-0245",
+    "name": "İlk Gün Kanatlı Hastane Çıkışı",
+    "color": "Siyah-Beyaz",
+    "price": 1380,
+    "description": "İlk Gün Kanatlı Hastane Çıkışı, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan hastane çıkışı modeli.",
+    "image": "/images/catalog/ka-0245.webp",
+    "hoverImage": "/images/catalog/ka-0245-detail.webp",
+    "secondImage": "/images/catalog/ka-0245-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Şort",
+    "sizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "availableSizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0246",
+    "code": "KA-0246",
+    "slug": "yumusak-ribanali-bebek-sortu-ka-0246",
+    "name": "Yumuşak Ribanalı Bebek Şortu",
+    "color": "Beyaz",
+    "price": 1440,
+    "description": "Yumuşak Ribanalı Bebek Şortu, beyaz renk düzeninde özgün kartal detayları taşıyan şort modeli.",
+    "image": "/images/catalog/ka-0246.webp",
+    "hoverImage": "/images/catalog/ka-0246-detail.webp",
+    "secondImage": "/images/catalog/ka-0246-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Body Set",
+    "sizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "availableSizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": true,
+    "gift": true,
+    "collections": [
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0247",
+    "code": "KA-0247",
+    "slug": "gece-ve-gunduz-citcitli-body-seti-ka-0247",
+    "name": "Gece ve Gündüz Çıtçıtlı Body Seti",
+    "color": "Siyah-Beyaz",
+    "price": 1490,
+    "description": "Gece ve Gündüz Çıtçıtlı Body Seti, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan body set modeli.",
+    "image": "/images/catalog/ka-0247.webp",
+    "hoverImage": "/images/catalog/ka-0247-detail.webp",
+    "secondImage": "/images/catalog/ka-0247-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Elbise",
+    "sizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "availableSizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0248",
+    "code": "KA-0248",
+    "slug": "gri-kanat-bebek-elbisesi-ka-0248",
+    "name": "Gri Kanat Bebek Elbisesi",
+    "color": "Gri",
+    "price": 1540,
+    "description": "Gri Kanat Bebek Elbisesi, gri renk düzeninde özgün kartal detayları taşıyan elbise modeli.",
+    "image": "/images/catalog/ka-0248.webp",
+    "hoverImage": "/images/catalog/ka-0248-detail.webp",
+    "secondImage": "/images/catalog/ka-0248-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "aksesuar",
+      "giyim"
+    ],
+    "type": "Bebek Mama Önlüğü",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "id": "KA-0249",
+    "code": "KA-0249",
+    "slug": "kanat-cepli-bebek-mama-onlugu-ka-0249",
+    "name": "Kanat Cepli Bebek Mama Önlüğü",
+    "color": "Siyah",
+    "price": 610,
+    "description": "Kanat Cepli Bebek Mama Önlüğü, siyah renk düzeninde özgün kartal detayları taşıyan bebek mama önlüğü modeli.",
+    "image": "/images/catalog/ka-0249.webp",
+    "hoverImage": "/images/catalog/ka-0249-detail.webp",
+    "secondImage": "/images/catalog/ka-0249-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "İkili Takım",
+    "sizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "availableSizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "id": "KA-0250",
+    "code": "KA-0250",
+    "slug": "ilk-tribun-bebek-oyun-takimi-ka-0250",
+    "name": "İlk Tribün Bebek Oyun Takımı",
+    "color": "Siyah-Beyaz",
+    "price": 1650,
+    "description": "İlk Tribün Bebek Oyun Takımı, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan i̇kili takım modeli.",
+    "image": "/images/catalog/ka-0250.webp",
+    "hoverImage": "/images/catalog/ka-0250-detail.webp",
+    "secondImage": "/images/catalog/ka-0250-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "bebek",
+    "audiences": [
+      "bebek"
+    ],
+    "sections": [
+      "giyim"
+    ],
+    "type": "Tulum",
+    "sizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "availableSizes": [
+      "0-3 AY",
+      "3-6 AY",
+      "6-9 AY",
+      "9-12 AY",
+      "12-18 AY"
+    ],
+    "requiresSize": true,
+    "inStock": true,
+    "featured": false,
+    "gift": false,
+    "id": "KA-0251",
+    "code": "KA-0251",
+    "slug": "ay-isigi-citcitli-bebek-tulumu-ka-0251",
+    "name": "Ay Işığı Çıtçıtlı Bebek Tulumu",
+    "color": "Beyaz",
+    "price": 1710,
+    "description": "Ay Işığı Çıtçıtlı Bebek Tulumu, beyaz renk düzeninde özgün kartal detayları taşıyan tulum modeli.",
+    "image": "/images/catalog/ka-0251.webp",
+    "hoverImage": "/images/catalog/ka-0251-detail.webp",
+    "secondImage": "/images/catalog/ka-0251-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Atkı&Bere Seti",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "collections": [
+      "sonbahar-kis",
+      "umbro",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0252",
+    "code": "KA-0252",
+    "slug": "gece-cizgili-atki-ve-bere-seti-ka-0252",
+    "name": "Gece Çizgili Atkı ve Bere Seti",
+    "color": "Siyah-Beyaz",
+    "price": 620,
+    "description": "Gece Çizgili Atkı ve Bere Seti, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan atkı&bere seti modeli.",
+    "image": "/images/catalog/ka-0252.webp",
+    "hoverImage": "/images/catalog/ka-0252-detail.webp",
+    "secondImage": "/images/catalog/ka-0252-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Mug",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": true,
+    "gift": true,
+    "collections": [
+      "karaca-koleksiyonu",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0253",
+    "code": "KA-0253",
+    "slug": "kara-kanat-seramik-kupa-ka-0253",
+    "name": "Kara Kanat Seramik Kupa",
+    "color": "Siyah",
+    "price": 250,
+    "description": "Kara Kanat Seramik Kupa, siyah renk düzeninde özgün kartal detayları taşıyan mug modeli.",
+    "image": "/images/catalog/ka-0253.webp",
+    "hoverImage": "/images/catalog/ka-0253-detail.webp",
+    "secondImage": "/images/catalog/ka-0253-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Aksesuar Anahtarlık",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "id": "KA-0254",
+    "code": "KA-0254",
+    "slug": "yelpaze-kanat-metal-anahtarlik-ka-0254",
+    "name": "Yelpaze Kanat Metal Anahtarlık",
+    "color": "Siyah-Beyaz",
+    "price": 330,
+    "description": "Yelpaze Kanat Metal Anahtarlık, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan aksesuar anahtarlık modeli.",
+    "image": "/images/catalog/ka-0254.webp",
+    "hoverImage": "/images/catalog/ka-0254-detail.webp",
+    "secondImage": "/images/catalog/ka-0254-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "ev-tekstili"
+    ],
+    "type": "Havlu",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "collections": [
+      "karaca-koleksiyonu"
+    ],
+    "id": "KA-0255",
+    "code": "KA-0255",
+    "slug": "kanat-islemeli-el-havlusu-ka-0255",
+    "name": "Kanat İşlemeli El Havlusu",
+    "color": "Beyaz",
+    "price": 440,
+    "description": "Kanat İşlemeli El Havlusu, beyaz renk düzeninde özgün kartal detayları taşıyan havlu modeli.",
+    "image": "/images/catalog/ka-0255.webp",
+    "hoverImage": "/images/catalog/ka-0255-detail.webp",
+    "secondImage": "/images/catalog/ka-0255-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "ev-tekstili"
+    ],
+    "type": "Uyku Seti",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "collections": [
+      "karaca-koleksiyonu",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0256",
+    "code": "KA-0256",
+    "slug": "gece-tuyu-yastik-ve-battaniye-seti-ka-0256",
+    "name": "Gece Tüyü Yastık ve Battaniye Seti",
+    "color": "Siyah-Beyaz",
+    "price": 480,
+    "description": "Gece Tüyü Yastık ve Battaniye Seti, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan uyku seti modeli.",
+    "image": "/images/catalog/ka-0256.webp",
+    "hoverImage": "/images/catalog/ka-0256-detail.webp",
+    "secondImage": "/images/catalog/ka-0256-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "ev-tekstili"
+    ],
+    "type": "Nevresim Takımı",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "collections": [
+      "karaca-koleksiyonu"
+    ],
+    "id": "KA-0257",
+    "code": "KA-0257",
+    "slug": "kara-cizgi-nevresim-takimi-ka-0257",
+    "name": "Kara Çizgi Nevresim Takımı",
+    "color": "Siyah-Beyaz",
+    "price": 520,
+    "description": "Kara Çizgi Nevresim Takımı, siyah-beyaz renk düzeninde özgün kartal detayları taşıyan nevresim takımı modeli.",
+    "image": "/images/catalog/ka-0257.webp",
+    "hoverImage": "/images/catalog/ka-0257-detail.webp",
+    "secondImage": "/images/catalog/ka-0257-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "hobi-oyuncak"
+    ],
+    "type": "Puzzle",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "collections": [
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0258",
+    "code": "KA-0258",
+    "slug": "gece-tribunu-yapbozu-ka-0258",
+    "name": "Gece Tribünü Yapbozu",
+    "color": "Çok Renkli",
+    "price": 610,
+    "description": "Gece Tribünü Yapbozu, çok renkli renk düzeninde özgün kartal detayları taşıyan puzzle modeli.",
+    "image": "/images/catalog/ka-0258.webp",
+    "hoverImage": "/images/catalog/ka-0258-detail.webp",
+    "secondImage": "/images/catalog/ka-0258-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "hobi-oyuncak"
+    ],
+    "type": "Top",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": true,
+    "gift": true,
+    "collections": [
+      "umbro"
+    ],
+    "id": "KA-0259",
+    "code": "KA-0259",
+    "slug": "cizgili-salon-antrenman-topu-ka-0259",
+    "name": "Çizgili Salon Antrenman Topu",
+    "color": "Beyaz-Siyah",
+    "price": 650,
+    "description": "Çizgili Salon Antrenman Topu, beyaz-siyah renk düzeninde özgün kartal detayları taşıyan top modeli.",
+    "image": "/images/catalog/ka-0259.webp",
+    "hoverImage": "/images/catalog/ka-0259-detail.webp",
+    "secondImage": "/images/catalog/ka-0259-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Termos",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "collections": [
+      "karaca-koleksiyonu",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0260",
+    "code": "KA-0260",
+    "slug": "akis-kilitli-celik-termos-ka-0260",
+    "name": "Akış Kilitli Çelik Termos",
+    "color": "Gümüş-Siyah",
+    "price": 710,
+    "description": "Akış Kilitli Çelik Termos, gümüş-siyah renk düzeninde özgün kartal detayları taşıyan termos modeli.",
+    "image": "/images/catalog/ka-0260.webp",
+    "hoverImage": "/images/catalog/ka-0260-detail.webp",
+    "secondImage": "/images/catalog/ka-0260-detail.webp",
+    "isNew": true
+  },
+  {
+    "brand": "Kartal Atölye",
+    "category": "aksesuar",
+    "audiences": [
+      "aksesuar"
+    ],
+    "sections": [
+      "aksesuar"
+    ],
+    "type": "Çanta",
+    "sizes": [
+      "Standart"
+    ],
+    "availableSizes": [
+      "Standart"
+    ],
+    "requiresSize": false,
+    "inStock": true,
+    "featured": false,
+    "gift": true,
+    "collections": [
+      "bez-poset",
+      "yeni-yil-hediye-onerileri-55"
+    ],
+    "id": "KA-0261",
+    "code": "KA-0261",
+    "slug": "dikey-cizgi-katlanir-bez-canta-ka-0261",
+    "name": "Dikey Çizgi Katlanır Bez Çanta",
+    "color": "Beyaz-Siyah",
+    "price": 250,
+    "description": "Dikey Çizgi Katlanır Bez Çanta, beyaz-siyah renk düzeninde özgün kartal detayları taşıyan çanta modeli.",
+    "image": "/images/catalog/ka-0261.webp",
+    "hoverImage": "/images/catalog/ka-0261-detail.webp",
+    "secondImage": "/images/catalog/ka-0261-detail.webp",
+    "isNew": true
   }
 ]
