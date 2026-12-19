@@ -25,6 +25,7 @@ function prevSlide() {
 
 function showSlide(index: number) {
   visited.value.add(index)
+  visited.value.add((index + 1) % banners.value.length)
   currentIndex.value = index
 }
 
@@ -69,6 +70,7 @@ function manualPrev() {
 }
 
 onMounted(() => {
+  showSlide(currentIndex.value)
   startSlider()
   document.addEventListener('visibilitychange', startSlider)
   reducedMotion?.addEventListener('change', startSlider)

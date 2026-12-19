@@ -4,12 +4,10 @@ import ServiceSelect from '../components/molecules/ServiceSelect.vue'
 import GiftCardArtwork from '../components/molecules/GiftCardArtwork.vue'
 import MainTemplate from '../components/templates/MainTemplate.vue'
 import { demoGiftAmounts } from '../data/serviceScenarios'
-import { giftCardArtwork } from '../data/giftCardArtwork'
 import { formatPrice } from '../data/money'
 import { informationLink } from '../data/serviceNavigation'
 import { useCartStore } from '../stores/cart'
 
-const giftBackground = `url("${giftCardArtwork.background}")`
 const recipientOptions = [
   { id: 'self', name: 'Kendim için' },
   { id: 'sample', name: 'Örnek taraftara' }
@@ -44,7 +42,7 @@ function addDemoCard() {
     <section class="gift-demo">
       <div class="gift-content">
         <div class="gift-intro">
-          <h1>Hangi hediyeyi seçeceğine karar veremedin mi?</h1>
+          <h1>Kartal Atölye Hediye Kartı</h1>
           <p>Kendin veya sevdiklerin için bir tutar seç ve Kartal Atölye hediye kartını sepetine ekle.</p>
           <GiftCardArtwork :amount="label ? formatPrice(Number(amount)) : ''" />
         </div>
@@ -65,8 +63,8 @@ function addDemoCard() {
             <ServiceSelect v-model="note" class="gift-note" label="Mesaj" placeholder="" :options="notes" required @update:model-value="resetConfirmation" />
           </div>
           <div class="gift-notices">
-            <p class="gift-privacy">Gönderen, alıcı, adres, tarih ve mesaj seçenekleri kurgusaldır. Kendin için bir örnek hazırlayabilir veya listedeki örnek alıcıyı seçebilirsin. Mesajsız devam etmek için “Not ekleme” seçeneğini kullan. Tarih alanı yalnızca örnek bir seçim gösterir. Formdaki seçimler sayfa yenilendiğinde sıfırlanır.</p>
-            <p class="gift-terms">Sepete Ekle düğmesi yalnızca kartı ve seçtiğin tutarı bu tarayıcıdaki sepete ekler. Sepet özetinden kartı inceleyebilir ve kaldırabilirsin. Form seçimleri sepete aktarılmaz. Ödeme alınmaz, hediye kodu üretilmez ve e-posta gönderilmez. Ayrıntılar için <RouterLink :to="informationLink('gift-card-aydinlatma-metni')">Hediye kartı bilgileri</RouterLink> sayfasına bakabilirsin.</p>
+            <p class="gift-privacy">Önizleme için örnek gönderen, alıcı ve gönderim tarihi seçin.</p>
+            <p class="gift-terms">Sepete örnek kart ve tutarı eklenir. Form bilgileri kaydedilmez. <RouterLink :to="informationLink('gift-card-aydinlatma-metni')">Hediye kartı bilgileri</RouterLink>.</p>
           </div>
           <button class="gift-primary" type="submit" :disabled="!label || added">SEPETE EKLE</button>
           <p v-if="added" class="gift-confirmation" role="status">Örnek kart sepete eklendi. <RouterLink :to="{ name: 'cart' }">Sepet özetini aç</RouterLink></p>
@@ -83,7 +81,7 @@ function addDemoCard() {
 .gift-demo { position: relative; isolation: isolate; background: #000; color: white; padding: 100px 20px 100px; overflow: hidden; }
 .gift-demo::before {
   content: ''; position: absolute; z-index: -1; inset: 0;
-  background: v-bind(giftBackground) center top / 100% auto no-repeat;
+  background: radial-gradient(ellipse at 25% 5%, #292929 0%, transparent 48%);
 }
 .gift-content { width: min(100%, 718px); margin-inline: auto; }
 .gift-intro { text-align: center; margin-bottom: 58px; }

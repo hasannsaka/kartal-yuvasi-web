@@ -305,6 +305,12 @@ onUnmounted(() => compactHeader?.removeEventListener('change', closeNavigation))
   align-self: stretch;
 }
 
+@media (hover: hover) and (min-width: 1101px) {
+  .category-links:has(.category-entry:hover) .category-entry:not(:hover) :deep(.nav-item.active)::after {
+    content: none;
+  }
+}
+
 .search-section {
   display: flex;
   align-items: center;

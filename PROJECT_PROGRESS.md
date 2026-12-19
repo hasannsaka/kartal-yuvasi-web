@@ -26,3 +26,9 @@ Mevcut Nuxt çalışma kopyası yeni klasöre alındı. Kaynak çalışma kopyas
 - Önceki Vite çıktısı ve Nuxt ayrı portlarda açıldı. Chrome 1920, 1440, 768 ve 390 px ölçümleri alındı.
 - Asıl katalog kesintisi çalışmayan Express sürecinden kaynaklanıyordu. Yerel başlatıcı ve aynı kökenli Nuxt katalog yolu eklendi.
 - Siyah-beyaz-kırmızı renkler, özgün kartal işareti, 16 ürün çekim grubu ve altı kampanya görseli teslim edildi. Hızlı önizleme kart yerleşimini değiştirmeyecek şekilde konumlandırıldı.
+
+## Katalog ve menü denetimi
+
+- Eski proje ile canlı mağazadaki ana menü sıraları ve görünür mega menü bağlantıları karşılaştırıldı. Altı kategori için kampanya çekimleri kullanıldı.
+- Görünür bağlantıların ve ilgili eski alt kategorilerin ürün grupları doğrulandı. 230 modelin her birine özgün ürün çekimi atandı. Ürün detayları, arama, hızlı önizleme ve sepet aynı ürün kaydını kullanır.
+- Görsel doğrulamanın ayrıntıları [katalog denetiminde](docs/GORSEL-KATALOG-DENETIMI.md) kayıtlıdır.

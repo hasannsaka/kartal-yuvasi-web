@@ -208,9 +208,9 @@ function applyProduct() {
           <JerseyOption
             v-for="jersey in jerseyVariants"
             :key="jersey.id"
-            :option="jersey"
+            :option="gender === 'Çocuk' ? { ...jersey, image: jersey.childFront } : jersey"
             :active="selectedJersey.id === jersey.id"
-            @select="selectedJersey = $event"
+            @select="selectedJersey = jersey"
           />
         </div>
 

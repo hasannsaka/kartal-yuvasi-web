@@ -24,7 +24,7 @@ Nuxt üretim sunucusunda farklı bir Express adresi için `NUXT_CATALOG_UPSTREAM
 
 Canlı bir Firebase projesini kullanmak için emülatör seçeneğini kapatın, e-posta/şifre sağlayıcısını etkinleştirin, `.env` içindeki public Firebase yapılandırmasını doldurun ve `firestore.rules` dosyasını ilgili projeye uygulayın. Hesap yapılandırması, konuk olarak gezinme ve simüle satın alma için isteğe bağlıdır.
 
-Duyarlı görsel ölçümler ve görsel kaynakları [karşılaştırma raporunda](docs/GORSEL-KARSILASTIRMA.md) yer alır.
+Altı vitrin kategorisinde kampanya çekimleri kullanılır. 230 katalog modeli ayrı fotoğrafa sahiptir. Menü, ürün, arama ve rota denetimi [katalog raporunda](docs/GORSEL-KATALOG-DENETIMI.md), önceki duyarlı yerleşim ölçümleri [karşılaştırma raporunda](docs/GORSEL-KARSILASTIRMA.md) yer alır.
 
 ## Sayfalar ve render modları
 
@@ -60,7 +60,7 @@ Katalog senaryoları için Express açık olmalıdır. Tarayıcı testi Google C
 
 ## Teslim kapsamı
 
-Önceki projenin gezinme yapısı, sepeti ve ana sayfa yerleşimi korunarak görseller, marka adları ve katalog verileri örnek içerikle uyarlanmıştır. Canlı mağazanın tüm sayfalarının envanteri ve piksel karşılaştırması kapsam dışındadır. Öğretim üyesi onayı, uzak depo erişimi ve sözlü savunma kullanıcı tarafından tamamlanır.
+Önceki projenin gezinme yapısı, sepeti ve ana sayfa yerleşimi korunarak görseller, marka adları ve katalog verileri örnek içerikle uyarlanmıştır. Canlı mağazanın ana gezinmesi ve açılır panelleri görsel referans olarak tarayıcıdan incelendi. Öğretim üyesi onayı, uzak depo erişimi ve sözlü savunma kullanıcı tarafından tamamlanır.
 
 [Demo videosu](docs/demo-video.mp4) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
 

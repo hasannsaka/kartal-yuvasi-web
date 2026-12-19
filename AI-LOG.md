@@ -26,3 +26,9 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 - Codex ve Chrome DevTools ile eski ve yeni projede dört genişlikte gerçek DOM ölçümleri alındı. Başlık ve galerinin ölçüleri eşlendi, kare ödeme logosu ve liste kartlarına eklenen düğme yüksekliği düzeltildi.
 - ImageGen ile bağımsız kampanya ve ürün fotoğrafları oluşturuldu. Farklı ürün türlerinin aynı fotoğrafı kullanması katalog eşleme testiyle önlendi.
 - Codex ve npm testleriyle Express çalışırken SSR ana sayfa ve tarayıcı katalog erişimi doğrulandı. Filmdeki önceki görünüm ile güncel arayüzün farkı gereksinim dosyasına yazıldı.
+
+## Katalog ve menü denetimi
+
+- Eski proje görselleri ve canlı mağazanın açık menüleri yerleşim ve kategori referansı olarak incelendi. Ürün fotoğrafları ve kampanya görselleri yerleşik ImageGen ile üretildi, ürün kodlarıyla eşleştirildi ve görsel paftalarda gözden geçirildi.
+- İlk turdaki üretim kotası nedeniyle eksik kalan 16 model, ikinci turda tamamlandı. Dosya özeti denetimi, bir görselin farklı ürün modellerine atanmasını yakalar.
+- Express kataloğu, statik arama ve sepet indekslerinin görsel eşleşmesi denetlendi. Eski ürün adreslerinin tür, hedef kitle ve renk eşleşmeleri ve güvenli kategori yönlendirmeleri gözden geçirildi.

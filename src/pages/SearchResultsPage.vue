@@ -53,15 +53,15 @@ function setScope() {
         @sort="updateFilters({ sort: $event })"
       >
         <template #caption>
-          <h1 class="search-result-heading"><strong>{{ query }}</strong> aramasında {{ products.length }} adet kayıt bulundu.</h1>
-          <button type="button" class="scope-toggle" :aria-pressed="allCollections" @click="setScope">{{ allCollections ? 'Ana mağaza sonuçlarına dön' : 'Tüm yerel koleksiyonlarda ara' }}</button>
+          <h1 class="search-result-heading"><strong>{{ query }}</strong> için {{ products.length }} sonuç</h1>
+          <button type="button" class="scope-toggle" :aria-pressed="allCollections" @click="setScope">{{ allCollections ? 'Ana mağaza sonuçlarına dön' : 'Tüm koleksiyonlarda ara' }}</button>
         </template>
       </CatalogListing>
 
       <div v-else-if="state === 'ready'" class="search-empty-result">
         <BaseIcon name="folder-search" :size="76" />
         <h1>Sonuç Bulunamadı!</h1>
-        <button v-if="!allCollections" type="button" class="scope-toggle" @click="setScope">Tüm yerel koleksiyonlarda ara</button>
+        <button v-if="!allCollections" type="button" class="scope-toggle" @click="setScope">Tüm koleksiyonlarda ara</button>
       </div>
 
       <div v-else class="search-empty">

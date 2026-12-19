@@ -50,6 +50,18 @@ try {
       await find('button[aria-label="Menü"][aria-expanded="true"]')
     }
   }
+  await evaluate(browser, 'document.querySelector("#forma-tasarla").scrollIntoView({ block: "center" })')
+  await click('.jersey-form input[value="Çocuk"]')
+  await until(browser, 'document.querySelector(".jersey-stage > img")?.src.endsWith("ka-0004-print.webp")')
+  await click('.jersey-form .custom-tabs button:nth-child(2)')
+  await find('.jersey-form input[aria-label="Forma ismi"]')
+  await fill('.jersey-form input[aria-label="Forma ismi"]', 'KARTAL')
+  await fill('.jersey-form input[aria-label="Forma numarası"]', '10')
+  await until(browser, 'document.querySelector(".jersey-stage > img")?.src.endsWith("ka-0004-print-back.webp")')
+  await until(browser, 'document.querySelector(".jersey-stage > img")?.naturalWidth > 0')
+  await text('.jersey-stage .print-name', 'KARTAL')
+  await text('.jersey-stage .print-number', '10')
+
   await go('/arama?q=forma', '.catalog-products a')
   await click('.quick-preview-button')
   await find('dialog[open][aria-labelledby="preview-title"]')

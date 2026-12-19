@@ -23,11 +23,11 @@ function previewSession() {
     <section class="ceremony-demo">
       <div class="ceremony-hero">
         <h1>Futbol Seremonisi</h1>
-        <p>Minik taraftarların sahaya çıktığı gün</p>
+        <p>Genç taraftarlar için maç günü deneyimi</p>
       </div>
       <div class="ceremony-layout">
         <section class="ceremony-package">
-          <h2>Futbol Seremoni Paket İçeriği</h2>
+          <h2>Seremoni paketine dahil olanlar</h2>
           <ul class="ceremony-contents">
             <li v-for="(item, index) in ceremonyContents" :key="item">
               <BaseIcon :name="packageIcons[index]" :size="48" />

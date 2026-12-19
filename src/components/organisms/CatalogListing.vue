@@ -101,9 +101,9 @@ function openFilters() {
       <p>Filtrelerine uyan ürün bulunamadı.</p>
       <button type="button" @click="$emit('clear-filters')">Filtreleri temizle</button>
     </div>
-    <div v-if="products.length" class="catalog-more">
+    <div v-if="products.length && products.length < total" class="catalog-more">
       <p aria-live="polite">{{ products.length }} / {{ total }} sonuç</p>
-      <button v-if="products.length < total" type="button" @click="$emit('load-more')">Daha fazla göster</button>
+      <button type="button" @click="$emit('load-more')">Daha fazla göster</button>
     </div>
   </div>
   <div v-else class="catalog-empty">
@@ -301,6 +301,11 @@ function openFilters() {
 }
 .catalog-products > li { position: relative; }
 .quick-preview-button { position: absolute; z-index: 1; top: 6px; right: 6px; min-height: 36px; padding: 4px 10px; border: 1px solid var(--control-border); background: white; color: var(--color-black); font-size: 13px; }
+@media (hover: hover) and (pointer: fine) {
+  .catalog-products > li:not(:hover):not(:focus-within) .quick-preview-button {
+    opacity: 0;
+  }
+}
 .quick-preview-button:hover { border-color: var(--color-black); }
 .quick-preview-button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 </style>
