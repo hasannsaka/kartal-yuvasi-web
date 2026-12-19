@@ -2,7 +2,6 @@
 import { defineAsyncComponent, ref } from 'vue'
 import BaseIcon from '../atoms/BaseIcon.vue'
 import BaseLogo from '../atoms/BaseLogo.vue'
-import { informationLink } from '../../data/serviceNavigation'
 import { useCartStore } from '../../stores/cart'
 
 const CartPanel = defineAsyncComponent(() => import('./CartPanel.vue'))
@@ -22,8 +21,8 @@ function dismissMenu() {
   <header class="ceremony-header" :class="{ 'has-open-menu': menuOpen }" @keydown.esc="dismissMenu">
     <BaseLogo on-dark />
     <nav id="ceremony-menu" :class="{ 'is-open': menuOpen }" aria-label="Seremoni gezinmesi">
-      <RouterLink :to="{ name: 'ceremony' }" aria-current="page" @click="dismissMenu">Ana Sayfa</RouterLink>
-      <RouterLink :to="informationLink('iletisim')" @click="dismissMenu">İletişim</RouterLink>
+      <RouterLink :to="{ name: 'ceremony' }" active-class="" exact-active-class="is-active" @click="dismissMenu">Ana Sayfa</RouterLink>
+      <RouterLink :to="{ name: 'ceremony-contact' }" exact-active-class="is-active" @click="dismissMenu">İletişim</RouterLink>
     </nav>
     <button class="ceremony-cart" type="button" :aria-label="'Sepetim, ' + cart.totalQuantity + ' ürün'" :aria-expanded="showCart" @click="menuOpen = false; showCart = true">
       <BaseIcon name="bag" :size="22" />
@@ -41,7 +40,7 @@ function dismissMenu() {
 .ceremony-header :deep(.brand-logo) { width: clamp(108px, 15vw, 214px); min-width: max-content; }
 nav { display: flex; flex-wrap: wrap; gap: 4px clamp(12px, 2vw, 26px); font-size: 14px; font-weight: 600; line-height: 16.8px; text-transform: uppercase; }
 nav a { color: inherit; }
-nav a[aria-current], nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+nav a.is-active, nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
 button { position: relative; flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: inherit; }
 .ceremony-cart { margin-inline-start: auto; }
 .ceremony-menu-toggle { display: none; }

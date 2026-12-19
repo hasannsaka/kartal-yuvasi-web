@@ -6,7 +6,7 @@ const categoryPages = catalogCategories.filter(category => !category.routeName)
   .flatMap(({ slug }) => ['/' + slug, '/' + slug + '/**'])
 const serverPages = [
   '/', '/arama', '/urunler/**', '/markalar', '/markalar/**', '/kampanyalar',
-  '/satis-noktalarimiz', '/hediye-karti', '/seremoni', '/siparis-takip', ...categoryPages,
+  '/satis-noktalarimiz', '/hediye-karti', '/seremoni', '/seremoni/iletisim', '/siparis-takip', ...categoryPages,
 ]
 const clientPages = ['/c/**', '/hesabim', '/hesabim/**', '/giris', '/kayit', '/sifremi-unuttum']
 

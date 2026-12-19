@@ -70,10 +70,6 @@ export const informationPages: Record<string, InformationArticle> = {
   'sikca-sorulan-sorular': { title: 'Sıkça Sorulan Sorular', questions, links: [contact] },
   iletisim: {
     title: 'İletişim',
-    sections: [
-      { title: 'Müşteri hizmetleri', text: 'Genel destek numarasına alt bilgi bölümünden ulaşabilirsin.' },
-      { title: 'Demo destek konuları', text: 'Bir konu seçerek projedeki ilgili ekrana geçebilirsin.' }
-    ],
     contact: true,
     links: [branches, tracking]
   },

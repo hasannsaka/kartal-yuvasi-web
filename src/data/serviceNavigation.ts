@@ -60,7 +60,6 @@ export const serviceRouteRedirects: Record<string, RouteLocationRaw | typeof log
   '/seremoni/magaza': { name: 'ceremony' },
   '/seremoni/sepetim': { name: 'cart' },
   '/seremoni/hakkimizda': { name: 'ceremony' },
-  '/seremoni/iletisim': informationLink('iletisim'),
   '/seremoni/kisisel-verilerin-korunmasi-kanunu': informationLink('guvenlik'),
   '/seremoni/mesafeli-satis-sozlesmesi': informationLink('mesafeli-satis-sozlesmesi'),
   '/seremoni/iletisim-formu-aydinlatma-metni': informationLink('iletisim-formu-aydinlatma-metni')

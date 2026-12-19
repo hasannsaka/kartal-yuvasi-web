@@ -2,6 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import ServiceSelect from '../components/molecules/ServiceSelect.vue'
 import AccountRecoveryForm from '../components/organisms/AccountRecoveryForm.vue'
+import ContactForm from '../components/organisms/ContactForm.vue'
 import CookiePreferences from '../components/organisms/CookiePreferences.vue'
 import MainTemplate from '../components/templates/MainTemplate.vue'
 import ServiceTemplate from '../components/templates/ServiceTemplate.vue'
@@ -15,12 +16,6 @@ const directory = computed(() => ['hakkimizda', 'iletisim'].includes(String(rout
 const topic = ref('')
 const choice = ref('')
 const outcome = ref('')
-const contactTopics = [
-  { id: 'order', name: 'Örnek sipariş', message: 'Demo siparişimin hangi aşamada olduğunu görmek istiyorum.', to: { name: 'order-tracking' } },
-  { id: 'store', name: 'Satış noktaları', message: 'Seçtiğim il ve ilçedeki mağazaları incelemek istiyorum.', to: { name: 'stores' } },
-  { id: 'other', name: 'Diğer yardım konuları', message: 'Eğitim projesinin alışveriş özellikleri hakkında bilgi almak istiyorum.', to: informationLink('sikca-sorulan-sorular') }
-]
-const selectedContact = computed(() => contactTopics.find(entry => entry.id === choice.value))
 const scenarioOptions = computed(() => article.value.scenario?.options.map(name => ({ id: name, name })) ?? [])
 const questions = computed(() => (article.value.questions ?? []).filter(question => !topic.value || question.topic === topic.value))
 
@@ -60,13 +55,7 @@ function preview() {
         </details>
       </div>
 
-      <form v-if="article.contact" class="service-panel contact-topics" @submit.prevent="outcome = selectedContact?.message ?? ''">
-        <ServiceSelect v-model="choice" label="Konu" :options="contactTopics" @update:model-value="outcome = ''" />
-        <button type="submit" class="service-action" :disabled="!selectedContact">Örnek mesajı önizle</button>
-        <p v-if="outcome" role="status">{{ outcome }}</p>
-        <RouterLink v-if="selectedContact" :to="selectedContact.to">İlgili sayfayı aç</RouterLink>
-        <p>Resmî destek hattı · <a href="tel:+908503991903">0850 399 1903</a></p>
-      </form>
+      <ContactForm v-if="article.contact" />
 
       <form v-if="article.scenario" class="service-panel request-preview" @submit.prevent="preview">
         <ServiceSelect v-model="choice" :label="article.scenario.label" :options="scenarioOptions" required @update:model-value="outcome = ''" />
@@ -94,10 +83,10 @@ function preview() {
 details { padding: 14px 4px; border-top: 1px solid var(--color-border); }
 details:last-child { border-bottom: 1px solid var(--color-border); }
 summary { cursor: pointer; font-size: var(--text-control); line-height: var(--line-control); font-weight: var(--font-weight-semibold); }
-details a, .information-links a, .contact-topics p a { text-decoration: underline; }
+details a, .information-links a { text-decoration: underline; }
 .information-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 18px; }
-.request-preview, .contact-topics { display: grid; gap: 12px; justify-items: start; }
+.request-preview { display: grid; gap: 12px; justify-items: start; }
 .contact-topics { max-width: 384px; }
-.request-preview > :first-child, .contact-topics > :first-child { width: min(100%, 560px); }
-.request-preview p, .contact-topics p { margin: 0; }
+.request-preview > :first-child { width: min(100%, 560px); }
+.request-preview p { margin: 0; }
 </style>
