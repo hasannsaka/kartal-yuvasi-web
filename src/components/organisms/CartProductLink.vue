@@ -15,10 +15,11 @@ const props = defineProps({
 const emit = defineEmits(['select'])
 const slug = ref('')
 const fallbackImage = ref('')
+const hasArchivedImage = (source?: string) => Boolean(source && /^\/images\/studio\/(piece-|print-)/.test(source))
 watch(() => props.item, async (item, _, onCleanup) => {
   slug.value = item.slug ?? ''
   fallbackImage.value = ''
-  if (import.meta.server || item.giftCard || (slug.value && item.image)) return
+  if (import.meta.server || item.giftCard || (slug.value && item.image && !hasArchivedImage(item.image))) return
 
   let active = true
   onCleanup(() => { active = false })
@@ -33,7 +34,7 @@ const to = computed(() => {
   if (props.item.giftCard) return { name: 'gift-card' }
   return slug.value ? productLocation({ slug: slug.value }) : undefined
 })
-const source = computed(() => props.item.image || fallbackImage.value)
+const source = computed(() => hasArchivedImage(props.item.image) ? fallbackImage.value : props.item.image || fallbackImage.value)
 </script>
 
 <template>

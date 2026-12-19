@@ -26,7 +26,10 @@ function failure(res: Response<ApiError>, status: number, code: string, message:
 }
 
 function belongs(product: Product, category: string) {
-  return product.category === category || product.audiences?.includes(category) || product.collections?.includes(category)
+  if (category === 'indirim') return (product.oldPrice ?? 0) > product.price
+  if (product.collections?.includes(category)) return true
+  if (product.separateCollection) return false
+  return product.category === category || Boolean(product.audiences?.includes(category))
 }
 
 function list(req: Request, res: ProductResponse, initial: Product[], maximum = 100) {
@@ -75,7 +78,10 @@ api.get('/api/products', (req, res) => list(req, res, products))
 api.get('/api/products/:slug/related', (req, res) => {
   const product = bySlug.get(productAliases[req.params.slug] ?? req.params.slug)
   if (!product) return failure(res, 404, 'PRODUCT_NOT_FOUND', 'Ürün bulunamadı.')
-  return success(res, products.filter(item => item.id !== product.id && item.type === product.type).slice(0, 8))
+  const related = products.filter(item => item.id !== product.id && item.type === product.type &&
+    (item.category === product.category || Boolean(item.audiences?.includes(product.category))) &&
+    Boolean(item.separateCollection) === Boolean(product.separateCollection))
+  return success(res, related.slice(0, 8))
 })
 api.get('/api/products/:slug', (req, res) => {
   const product = bySlug.get(productAliases[req.params.slug] ?? req.params.slug)

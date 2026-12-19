@@ -2,29 +2,29 @@ export const jerseyVariants = [
   {
     id: 'home',
     name: 'İÇ SAHA',
-    image: '/images/studio/print-0.png',
-    front: '/images/studio/print-0.png',
-    back: '/images/studio/print-0-back.png',
-    childFront: '/images/studio/print-0.png',
-    childBack: '/images/studio/print-0-back.png'
+    image: '/images/catalog/ka-0001-print.webp',
+    front: '/images/catalog/ka-0001-print.webp',
+    back: '/images/catalog/ka-0001-print-back.webp',
+    childFront: '/images/catalog/ka-0004-print.webp',
+    childBack: '/images/catalog/ka-0004-print-back.webp'
   },
   {
     id: 'away',
     name: 'DEPLASMAN',
-    image: '/images/studio/print-1.png',
-    front: '/images/studio/print-1.png',
-    back: '/images/studio/print-1-back.png',
-    childFront: '/images/studio/print-1.png',
-    childBack: '/images/studio/print-1-back.png'
+    image: '/images/catalog/ka-0002-print.webp',
+    front: '/images/catalog/ka-0002-print.webp',
+    back: '/images/catalog/ka-0002-print-back.webp',
+    childFront: '/images/catalog/ka-0005-print.webp',
+    childBack: '/images/catalog/ka-0005-print-back.webp'
   },
   {
     id: 'third',
     name: '3. FORMA',
-    image: '/images/studio/print-2.png',
-    front: '/images/studio/print-2.png',
-    back: '/images/studio/print-2-back.png',
-    childFront: '/images/studio/print-2.png',
-    childBack: '/images/studio/print-2-back.png'
+    image: '/images/catalog/ka-0003-print.webp',
+    front: '/images/catalog/ka-0003-print.webp',
+    back: '/images/catalog/ka-0003-print-back.webp',
+    childFront: '/images/catalog/ka-0006-print.webp',
+    childBack: '/images/catalog/ka-0006-print-back.webp'
   }
 ]
 

@@ -12,11 +12,10 @@ const props = defineProps({
 
 const images = computed(() => {
   const { image, secondImage, additionalImages = [], jerseyVariantId } = props.product
-  // Forma kartı ve baskı önizlemesi ayrı görseller kullanır. Arşiv, detay galerisinin tam sırasını taşır.
   const sources = jerseyVariantId && additionalImages.length ? additionalImages : [image, secondImage, ...additionalImages]
   return [...new Set(sources.filter((source): source is string => Boolean(source)))].map((source, index) => ({
     source,
-    label: index === 0 ? 'Ana ürün görseli' : 'Alternatif ürün görseli'
+    label: index === 0 ? 'Önden görünüm' : jerseyVariantId ? 'Arkadan görünüm' : 'Ürün detayı'
   }))
 })
 const selectedIndex = ref(0)

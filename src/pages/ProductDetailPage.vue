@@ -27,7 +27,7 @@ const breadcrumbs = computed(() => {
   if (!entry) return [{ label: unavailable.value ? 'Ürün yüklenemedi' : 'Ürün bulunamadı' }]
 
   const category = catalogCategories.find(category => category.slug === (entry.navigationCategory ?? entry.category))
-  const section = category && categorySections(category).find(section => section.slug === entry.sections[0])
+  const section = category && categorySections(category, true).find(section => section.slug === entry.sections[0])
   const type = section?.children?.find(child => child.slug === slugify(entry.type))
   const links: Breadcrumb[] = [{ label: entry.detailName || entry.name }]
 
@@ -56,7 +56,7 @@ const breadcrumbs = computed(() => {
     </template>
     <section v-else class="product-not-found">
       <h1>{{ unavailable ? 'Ürün yüklenemedi' : 'Ürün bulunamadı' }}</h1>
-      <p>{{ unavailable ? 'Lütfen sayfayı yenileyin.' : 'Bu adrese ait bir ürün yerel katalogda bulunmuyor.' }}</p>
+      <p>{{ unavailable ? 'Lütfen sayfayı yenileyin.' : 'Bu ürünü mağazada bulamadık.' }}</p>
       <RouterLink to="/">Ana sayfaya dön</RouterLink>
     </section>
 

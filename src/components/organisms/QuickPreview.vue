@@ -16,7 +16,8 @@ watch(() => catalog.preview, item => {
 <template>
   <dialog ref="panel" class="market-dialog" aria-labelledby="preview-title" @close="catalog.closePreview()">
     <article v-if="catalog.preview" class="preview">
-      <img :src="catalog.preview.image" :alt="catalog.preview.name">
+      <img v-if="catalog.preview.image" :src="catalog.preview.image" :alt="catalog.preview.name">
+      <span v-else class="preview-placeholder">Görsel bekleniyor</span>
       <div>
         <h2 id="preview-title">{{ catalog.preview.name }}</h2>
         <p>{{ catalog.preview.description }}</p>
@@ -33,5 +34,6 @@ watch(() => catalog.preview, item => {
 <style scoped>
 .preview { display: grid; grid-template-columns: minmax(100px, 42%) 1fr; gap: 14px; }
 .preview img { width: 100%; }
+.preview-placeholder { display: grid; place-items: center; min-height: 100px; padding: 12px; background: #f4f4f4; }
 @media (max-width: 500px) { .preview { grid-template-columns: 1fr; }.preview img { max-height: 220px; object-fit: contain; } }
 </style>

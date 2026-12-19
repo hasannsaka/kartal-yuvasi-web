@@ -12,7 +12,15 @@ const bestsellerRank = new Map(bestSellerProducts.map((product, index) => [produ
 const audienceLabels = Object.fromEntries(
   catalogCategories.map(category => [category.slug, category.text])
 )
-const archiveItemAliases: Record<string, string> = { 'uyku-seti': 'aksesuar-uyku-seti' }
+const categoryHighlights: Record<string, string[]> = {
+  futbol: ['KA-0001', 'KA-0002', 'KA-0003'],
+  erkek: ['KA-0001', 'KA-0003', 'KA-0002'],
+  kadin: ['KA-0180', 'KA-0012', 'KA-0181'],
+  cocuk: ['KA-0004', 'KA-0188', 'KA-0005'],
+  bebek: ['KA-0203', 'KA-0016', 'KA-0198'],
+  aksesuar: ['KA-0017', 'KA-0022', 'KA-0018'],
+}
+const archiveItemAliases: Record<string, string> = { 'aksesuar-rozet': 'rozet', 'aksesuar-uyku-seti': 'uyku-seti' }
 
 export function getCatalogProducts(category: string, section: string | undefined, item: string | undefined, snapshot: CatalogList) {
   const { items, supplementary, orderedSections } = snapshot
@@ -23,21 +31,24 @@ export function getCatalogProducts(category: string, section: string | undefined
     return ordered.map(code => byCode.get(code)).filter((product): product is Product => Boolean(product))
   }
 
-  return source.filter(product => {
+  const results = source.filter(product => {
+    if (category === 'indirim' && (product.oldPrice ?? 0) <= product.price) return false
     if (section === 'one-cikanlar') return product.featured
     if (section === 'yeni-urunler') return product.isNew
     if (section === 'hediyelik-esya') return product.gift
     if (section === 'indirimli') return (product.oldPrice ?? 0) > product.price
     if (!section) return true
 
-    const categorySections = product.sectionsByAudience?.[category]
-    if (categorySections && Object.hasOwn(categorySections, section)) {
-      return !item || categorySections[section].includes(item) || categorySections[section].includes(archiveItemAliases[item])
-    }
-    if (categorySections || !product.sections.includes(section)) return false
-    const type = slugify(product.type)
-    return !item || type === item || type === archiveItemAliases[item]
+    const sectionItems = product.sectionsByAudience?.[category]?.[section]
+    const type = item && (archiveItemAliases[item] ?? item)
+    if (sectionItems) return !type || sectionItems.includes(type)
+    if (product.sectionsByAudience?.[category] || !product.sections.includes(section)) return false
+    return !type || slugify(product.type) === type
   })
+  const priority = section ? [] : categoryHighlights[category] ?? []
+  if (!priority.length) return results
+  const rank = new Map(priority.map((code, index) => [code, index]))
+  return results.sort((a, b) => (rank.get(a.code) ?? priority.length) - (rank.get(b.code) ?? priority.length))
 }
 
 function options(values: string[]) {

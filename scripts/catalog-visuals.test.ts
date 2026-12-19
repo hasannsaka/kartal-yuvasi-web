@@ -1,26 +1,77 @@
 import assert from 'node:assert/strict'
-import { access } from 'node:fs/promises'
+import { createHash } from 'node:crypto'
+import { readFile } from 'node:fs/promises'
 import test from 'node:test'
-import products from '../server-api/data/products.json' with { type: 'json' }
+import productsData from '../server-api/data/products.json' with { type: 'json' }
+import categoriesData from '../server-api/data/categories.json' with { type: 'json' }
 import banners from '../server-api/data/banners.json' with { type: 'json' }
+import campaignData from '../server-api/data/campaigns.json' with { type: 'json' }
+import search from '../public/catalog/search.json' with { type: 'json' }
+import cart from '../public/catalog/links.json' with { type: 'json' }
+import featured from '../src/data/featuredCatalog.json' with { type: 'json' }
+import { catalogCategories, categorySections } from '../src/data/categories'
+import { getCatalogProducts } from '../src/data/catalog'
+import { categoryTiles, collectionBanners } from '../src/data/homeCollections'
+import type { Product } from '../types/commerce'
 
-test('her ürün türü kendi katalog çekimini kullanır ve yerel görseller bulunur', async () => {
-  const typesByImage = new Map<string, string>()
-  const paths = new Set<string>()
+const products = productsData as Product[]
+const file = (path: string) => readFile(new URL('../public' + path, import.meta.url))
+
+test('her ürün modelinin birincil fotoğrafı ve ikinci görünümü kendine ait', async () => {
+  const seen = new Map<string, string>()
   for (const product of products) {
-    const previous = typesByImage.get(product.image)
-    assert.ok(!previous || previous === product.type, product.image + ' farklı ürün türlerine atanmış')
-    typesByImage.set(product.image, product.type)
-    paths.add(product.image)
-    if (product.secondImage) paths.add(product.secondImage)
+    const base = '/images/catalog/' + product.code.toLowerCase()
+    assert.equal(product.image, base + '.webp')
+    const secondary = base + (product.jerseyVariantId ? '-back.webp' : '-detail.webp')
+    assert.equal(product.secondImage, secondary)
+    assert.equal(product.hoverImage, secondary)
+    for (const path of [product.image, secondary]) {
+      const pixels = await file(path)
+      const digest = createHash('sha256').update(pixels).digest('hex')
+      assert.equal(seen.get(digest), undefined, path + ' ile ' + seen.get(digest))
+      seen.set(digest, path)
+    }
   }
-  for (const banner of banners) {
-    paths.add(banner.image)
-    if (banner.mobileImage) paths.add(banner.mobileImage)
+  assert.deepEqual(search, products)
+  const byCode = new Map(products.map(product => [product.code, product]))
+  for (const collection of [featured.newest, featured.bestSellers, featured.jerseys, featured.companions]) {
+    for (const product of collection) assert.deepEqual(product, byCode.get(product.code))
   }
-  assert.ok(typesByImage.size >= 16)
+  const cartImages: Record<string, string> = cart.images
+  for (const product of products) assert.equal(cartImages[product.slug], product.image)
+})
+
+test('menü ve kampanyalar ürün fotoğrafı kullanmaz ve görselleri yüklenir', async () => {
+  const paths = [
+    ...catalogCategories.flatMap(category => [category.image, ...(category.tiles ?? []).map(tile => tile.image)]),
+    ...banners.flatMap(banner => [banner.image, banner.mobileImage]),
+    ...[...campaignData, ...categoryTiles, ...collectionBanners].map(campaign => campaign.image)
+  ].filter((value): value is string => Boolean(value))
+  assert.equal(paths.length, new Set(paths).size)
   for (const path of paths) {
-    assert.match(path, /^\/images\/studio\//)
-    await access(new URL('../public' + path, import.meta.url))
+    assert.match(path, /^\/images\/(?:campaigns\/|studio\/hero-season(?:-mobile)?\.webp$)/)
+    assert.ok((await file(path)).length > 0)
+  }
+})
+
+test('aktif kategori bağlantıları ve arşiv alt bağlantıları doğru ürün gruplarını açar', () => {
+  for (const { slug } of categoriesData) {
+    const category = catalogCategories.find(item => item.slug === slug)
+    assert.ok(category, slug)
+    const items = products.filter(product => slug === 'indirim'
+      ? (product.oldPrice ?? 0) > product.price
+      : product.collections?.includes(slug) ||
+        (!product.separateCollection && (product.category === slug || product.audiences?.includes(slug))))
+    const snapshot = { items, supplementary: [] }
+    assert.ok(getCatalogProducts(slug, undefined, undefined, snapshot).length, slug)
+    for (const section of categorySections(category, true)) {
+      assert.ok(getCatalogProducts(slug, section.slug, undefined, snapshot).length, slug + '/' + section.slug)
+      for (const item of section.children ?? []) {
+        const route = [slug, section.slug, item.slug].join('/')
+        const rows = getCatalogProducts(slug, section.slug, item.slug, snapshot)
+        assert.ok(rows.length, route)
+        assert.ok(rows.every(row => row.image.startsWith('/images/catalog/')), route)
+      }
+    }
   }
 })
