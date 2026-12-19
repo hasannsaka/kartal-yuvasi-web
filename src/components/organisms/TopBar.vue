@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { siteName } from '../../data/siteIdentity'
 import TopBarLink from '../molecules/TopBarLink.vue'
 import { useRouter } from 'vue-router'
 import { categoryLocation } from '../../data/categories'
@@ -12,7 +13,7 @@ defineEmits(['open-cart', 'open-account'])
   <div class="top-bar">
 
     <span class="description">
-      Kartal Atölye
+      {{ siteName }}
     </span>
 
     <div class="right-section">

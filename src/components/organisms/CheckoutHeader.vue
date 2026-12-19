@@ -56,8 +56,10 @@ const activeStep = (step: typeof steps[number]) => route.name === step.name || (
   background: white;
 }
 
-.checkout-brand { width: min(170px, 100%); min-height: 36px; font-size: 21px; }
+.checkout-brand { width: min(170px, 100%); min-height: 36px; }
 .checkout-brand :deep(img) { width: 34px; height: 34px; }
+.checkout-brand :deep(.brand-name) { font-size: 17px; }
+.checkout-brand :deep(.brand-subtitle) { font-size: 10px; }
 
 .steps {
   display: flex;

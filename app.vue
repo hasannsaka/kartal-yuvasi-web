@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import QuickPreview from '~/src/components/organisms/QuickPreview.vue'
+import { siteName, siteTitle } from '~/src/data/siteIdentity'
 import { useUiStore } from '~/src/stores/ui'
 
 const route = useRoute()
 const ui = useUiStore()
 useSeoMeta({
-  titleTemplate: title => title && title !== 'Kartal Atölye' ? title + ' · Kartal Atölye' : 'Kartal Atölye',
   description: 'Özgün örnek ürünlerle tasarlanmış spor giyim mağazası.',
-  ogTitle: 'Kartal Atölye',
+  ogTitle: siteTitle,
+  ogSiteName: siteName,
   ogDescription: 'Spor giyim, forma ve aksesuar koleksiyonu.',
   ogType: 'website',
 })

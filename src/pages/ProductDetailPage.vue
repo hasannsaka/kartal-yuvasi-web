@@ -20,7 +20,7 @@ if (import.meta.server && error.value?.statusCode === 404) {
 const { data: related, error: relatedError, status: relatedStatus } = await useCatalogApi<Product[]>(() => '/products/' + encodeURIComponent(slug.value) + '/related')
 const unavailable = computed(() => Boolean(error.value && error.value.statusCode !== 404))
 const info = ref<InstanceType<typeof ProductDetailsInfo> | null>(null)
-useStoreSeo(() => product.value?.name ?? 'Ürün', () => product.value?.description ?? 'Kartal Atölye ürün kataloğu.', () => product.value?.image)
+useStoreSeo(() => product.value?.name ?? 'Ürün', () => product.value?.description ?? 'Spor giyim ve taraftar ürünleri kataloğu.', () => product.value?.image)
 
 const breadcrumbs = computed(() => {
   const entry = product.value

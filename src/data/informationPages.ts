@@ -14,6 +14,7 @@ interface InformationArticle {
 import { jerseyCampaign, jerseyPrintFee } from './jerseyPricing.js'
 import { categories, categoryLocation, collections } from './categories.js'
 import { accountLink, informationLink, privacyNotices } from './serviceNavigation.js'
+import { siteName } from './siteIdentity.js'
 
 export const faqTopics = [
   { id: 'hesap', name: 'Hesap ve favoriler' },
@@ -61,7 +62,7 @@ export const informationPages: Record<string, InformationArticle> = {
   hakkimizda: {
     title: 'Hakkımızda',
     sections: [
-      { title: 'Kartal Atölye', text: 'Kartal Atölye; forma, antrenman giyimi ve taraftar aksesuarları sunan kurgusal bir spor giyim mağazasıdır.' },
+      { title: siteName, text: 'Forma, antrenman giyimi ve taraftar aksesuarları içeren örnek bir spor giyim kataloğudur.' },
       { title: 'Eğitim projesi', text: 'Bu Vue projesi yerel katalog, erişilebilir arayüz ve alışveriş simülasyonunu bir araya getirir. Mağaza bulma, sepete ekleme ve takip adımları eğitim amacıyla denenebilir.' }
     ],
     links: [branches, { label: 'Örnek iş başvurusu', to: informationLink('is-basvuru-formu') }]
@@ -70,7 +71,7 @@ export const informationPages: Record<string, InformationArticle> = {
   iletisim: {
     title: 'İletişim',
     sections: [
-      { title: 'Müşteri hizmetleri', text: 'Kartal Atölye’nın yayımladığı genel destek numarasına footer üzerinden ulaşabilirsin.' },
+      { title: 'Müşteri hizmetleri', text: 'Genel destek numarasına alt bilgi bölümünden ulaşabilirsin.' },
       { title: 'Demo destek konuları', text: 'Bir konu seçerek projedeki ilgili ekrana geçebilirsin.' }
     ],
     contact: true,

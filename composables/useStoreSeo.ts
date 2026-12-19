@@ -1,7 +1,7 @@
 import type { MaybeRefOrGetter } from 'vue'
 
 export function useStoreSeo(title: MaybeRefOrGetter<string>, description?: MaybeRefOrGetter<string>, image?: MaybeRefOrGetter<string | undefined>) {
-  const text = () => description ? toValue(description) : toValue(title) + ' · Kartal Atölye spor giyim mağazası.'
+  const text = () => description ? toValue(description) : toValue(title) + ' · Spor giyim ve taraftar ürünleri kataloğu.'
   const requestOrigin = useRequestURL().origin
   const configured = useRuntimeConfig().public.siteUrl
   const origin = URL.canParse(configured) ? configured : requestOrigin

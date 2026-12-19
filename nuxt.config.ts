@@ -1,4 +1,5 @@
 import { catalogCategories } from './src/data/categories'
+import { siteTitle } from './src/data/siteIdentity'
 
 const staticPages = ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/destek']
 const categoryPages = catalogCategories.filter(category => !category.routeName)
@@ -17,7 +18,7 @@ export default defineNuxtConfig({
   typescript: { strict: true },
   components: false,
   app: {
-    head: { htmlAttrs: { lang: 'tr' }, title: 'Kartal Atölye' }
+    head: { htmlAttrs: { lang: 'tr' }, title: siteTitle, titleTemplate: siteTitle }
   },
   routeRules: {
     ...Object.fromEntries(serverPages.map(path => [path, { ssr: true }])),

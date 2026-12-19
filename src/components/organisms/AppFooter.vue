@@ -3,6 +3,7 @@ import sampleBrands from '../../../server-api/data/brands.json' with { type: 'js
 import type { RouteLocationRaw } from 'vue-router'
 import { defineAsyncComponent, nextTick, ref } from 'vue'
 import { informationLink } from '../../data/serviceNavigation'
+import { siteName, studentProjectNotice } from '../../data/siteIdentity'
 import { useBrandAutoscroll } from '../../composables/useBrandAutoscroll'
 import { useHorizontalDrag } from '../../composables/useHorizontalDrag'
 
@@ -291,21 +292,19 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
       </div>
 
-      <!-- Kartal Atölye amblemi -->
+      <!-- Site amblemi -->
       <div v-if="!checkout" class="footer-brand">
 
         <RouterLink to="/" class="crest">
 
           <img
             src="/images/studio/mark.png"
-            alt="Kartal Atölye"
+            :alt="siteName"
           />
 
         </RouterLink>
 
-        <strong>
-          Kartal Atölye
-        </strong>
+        <strong>{{ siteName }}</strong>
 
         <nav class="footer-help-links" aria-label="Alt bilgi yardım bağlantıları">
           <RouterLink :to="informationLink('hakkimizda')">Kurumsal</RouterLink>
@@ -320,18 +319,14 @@ const localLinks: Record<string, RouteLocationRaw> = {
       <!-- Telif -->
       <div class="copyright">
 
-        <div>
-          <p>© Kartal Atölye</p>
-        </div>
-
-
-
+        <p>© {{ siteName }}</p>
+        <p class="student-project-notice">{{ studentProjectNotice }}</p>
       </div>
 
       <!-- Hakkımızda -->
       <div v-if="!checkout" class="about">
 
-        <h2>Kartal Atölye</h2>
+        <h2>{{ siteName }}</h2>
         <p>Forma, spor giyim ve taraftar aksesuarları.</p>
 
       </div>
@@ -626,7 +621,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
   font-size: 13px;
 }
 
-/* Kartal Atölye amblemi */
+/* Site amblemi */
 
 .footer-brand {
   display: flex;
@@ -660,7 +655,13 @@ const localLinks: Record<string, RouteLocationRaw> = {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
   font-size: 13px;
+}
+
+.student-project-notice {
+  max-width: 68ch;
+  line-height: 1.5;
 }
 
 .about {

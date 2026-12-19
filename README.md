@@ -1,6 +1,8 @@
-# Kartal Atölye
+# Kartal Yuvası | Ders Projesi
 
-Web Programlama dersi için hazırlanan eğitim amaçlı bir spor giyim mağazası. Kartal Yuvası alışveriş akışı temel alınır ve Kartal Atölye kurgusal bir kimliktir. Hedef, kategoriye göre gezinme, forma kişiselleştirme, sepet, ödeme ve hesap gibi birbirinden farklı etkileşimler içerdiği için seçildi. Bu sürüm mevcut projenin sayfa düzenini ve ana etkileşimlerini taşır. Katalogda yerel örnek metin ve görseller, satın almada simüle ödeme ve kargo kullanılır.
+Bu site Yalova Üniversitesi Web Programlama dersi kapsamında hazırlanmış bir öğrenci projesidir. Resmî satış sitesi değildir.
+
+Proje, Kartal Yuvası alışveriş akışını temel alır ve kategoriye göre gezinme, forma kişiselleştirme, sepet, ödeme ve hesap etkileşimlerini örnekler. Kartal Atölye, katalogdaki dokuz örnek ürün markasından biridir. Katalogda yerel örnek metin ve görseller, satın almada simüle ödeme ve kargo kullanılır.
 
 ## Çalıştırma
 

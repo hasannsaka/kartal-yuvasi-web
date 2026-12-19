@@ -38,7 +38,7 @@ function dismissMenu() {
 
 <style scoped>
 .ceremony-header { position: relative; z-index: 1; display: flex; align-items: center; gap: clamp(28px, 7.6vw, 110px); min-height: 89px; padding: 8px clamp(12px, 4.15vw, 60px); background: #090909; color: white; font-family: 'DM Sans', Arial, sans-serif; }
-.ceremony-header :deep(.brand-logo) { width: clamp(108px, 15vw, 214px); }
+.ceremony-header :deep(.brand-logo) { width: clamp(108px, 15vw, 214px); min-width: max-content; }
 nav { display: flex; flex-wrap: wrap; gap: 4px clamp(12px, 2vw, 26px); font-size: 14px; font-weight: 600; line-height: 16.8px; text-transform: uppercase; }
 nav a { color: inherit; }
 nav a[aria-current], nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
