@@ -2,11 +2,10 @@
 import { ref } from 'vue'
 import BaseIcon from '../components/atoms/BaseIcon.vue'
 import ServiceSelect from '../components/molecules/ServiceSelect.vue'
+import AppFooter from '../components/organisms/AppFooter.vue'
 import CeremonyHeader from '../components/organisms/CeremonyHeader.vue'
 import MainTemplate from '../components/templates/MainTemplate.vue'
 import { ceremonyContents, demoCeremonySessions } from '../data/serviceScenarios'
-import { informationLink } from '../data/serviceNavigation'
-import { studentProjectNotice } from '../data/siteIdentity'
 import '../assets/fonts/ceremony-fonts.css'
 
 const session = ref('')
@@ -48,22 +47,15 @@ function previewSession() {
       </div>
     </section>
     <template #footer>
-      <footer class="ceremony-footer">
-        <nav class="ceremony-links" aria-label="Seremoni ile ilgili sayfalar">
-          <RouterLink :to="informationLink('hakkimizda')">Hakkımızda</RouterLink>
-          <RouterLink :to="informationLink('iletisim')">İletişim</RouterLink>
-          <RouterLink :to="informationLink('guvenlik')">Veri kullanımı</RouterLink>
-          <RouterLink :to="informationLink('mesafeli-satis-sozlesmesi')">Mesafeli Satış Sözleşmesi</RouterLink>
-          <RouterLink :to="{ name: 'cart' }">Sepet</RouterLink>
-        </nav>
-        <p class="student-project-notice">{{ studentProjectNotice }}</p>
-      </footer>
+      <AppFooter>
+        <template #help-links><RouterLink :to="{ name: 'cart' }">Sepet</RouterLink></template>
+      </AppFooter>
     </template>
   </MainTemplate>
 </template>
 
 <style scoped>
-.ceremony-demo, .ceremony-footer { font-family: 'DM Sans', Arial, sans-serif; }
+.ceremony-demo { font-family: 'DM Sans', Arial, sans-serif; }
 .ceremony-hero {
   display: grid; place-content: center; width: 100%; aspect-ratio: 1536 / 551; min-height: 135px; padding: 20px 24px;
   background: linear-gradient(90deg, #4a1117eb, #0b0a10bf 38%, #0a0b10ad 65%, #621920e8),
@@ -91,15 +83,8 @@ function previewSession() {
 .ceremony-form { display: grid; gap: 12px; max-width: 548px; margin-inline: auto; text-align: start; }
 .ceremony-form button { justify-self: start; min-height: 44px; padding: 8px 18px; border: 1px solid #171717; background: #171717; color: white; }
 .ceremony-form button:disabled { opacity: .5; }
-.ceremony-footer { background: #090909; padding: 30px 20px; }
-.ceremony-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; }
-.ceremony-links a { color: white; font-size: 13px; font-weight: 600; line-height: 18.2px; text-transform: uppercase; }
-.ceremony-links a:is(:hover, :focus-visible) { text-decoration: underline; }
-.student-project-notice { max-width: 68ch; margin: 16px auto 0; color: #c5c5c5; font-size: 13px; line-height: 1.5; text-align: center; }
 @media (max-width: 600px) {
   .ceremony-package h2 { margin-bottom: 32px; }
   .ceremony-contents { grid-template-columns: 1fr; gap: 30px; }
-  .ceremony-links { flex-direction: column; align-items: center; gap: 0; }
-  .ceremony-links a { display: grid; place-items: center; min-height: 36px; text-align: center; }
 }
 </style>

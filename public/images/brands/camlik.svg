@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+  <path fill="#255340" d="M60 8 46 25h7L41 37h15v8h8v-8h15L67 25h7Z"/>
+  <path d="M41 43h38" fill="none" stroke="#537454" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="60" y="68" text-anchor="middle" fill="#1c3c32" font-family="Georgia,serif" font-size="25" font-weight="700">Çamlık</text>
+</svg>

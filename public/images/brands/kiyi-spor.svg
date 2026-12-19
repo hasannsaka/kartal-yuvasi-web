@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+  <g fill="none" stroke-linecap="round" stroke-width="4.5">
+    <path d="M35 31c9 0 11-11 21-11s13 11 29 11" stroke="#073b53"/>
+    <path d="M35 39c9 0 11-11 21-11s13 11 29 11" stroke="#167487"/>
+  </g>
+  <text x="60" y="62" text-anchor="middle" fill="#073b53" font-family="Trebuchet MS,sans-serif" font-size="22" font-style="italic" font-weight="700">Kıyı Spor</text>
+</svg>

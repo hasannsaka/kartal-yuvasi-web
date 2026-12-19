@@ -35,8 +35,6 @@ defineProps({
   }
 })
 
-const brands = sampleBrands
-
 const footerLinks = [
   [
     'Satış Noktalarımız',
@@ -78,19 +76,6 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
 <template>
   <footer class="app-footer">
-
-    <!-- Üyelik şeridi -->
-    <div v-if="!checkout" class="register-bar">
-
-      <span>
-        Yeni koleksiyonlardan haberdar olmak için üye ol.
-      </span>
-
-      <RouterLink :to="{ name: 'account', query: { sekme: 'uyelik' } }">
-        Üye Ol
-      </RouterLink>
-
-    </div>
 
     <div class="footer-background" :class="{ 'checkout-background': checkout }">
 
@@ -145,7 +130,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
         ref="brandsViewport"
         class="brands"
         role="region"
-        aria-label="Lisanslı markalar"
+        aria-label="Katalog markaları"
         tabindex="0"
         v-on="brandDrag.listeners"
         @click.capture="brandDrag.stopDragClick"
@@ -157,23 +142,25 @@ const localLinks: Record<string, RouteLocationRaw> = {
       >
 
         <div class="brands-track">
+          <!-- İki döngü sınırı geçilirken geniş ekranı doldurmak için dört grup gerekir. -->
 
           <div
-            v-for="copy in 3"
+            v-for="copy in 4"
             :key="copy"
             class="brands-group"
             :aria-hidden="copy !== 2 ? 'true' : undefined"
           >
 
-            <div
-              v-for="brand in brands"
-              :key="brand.name"
+            <RouterLink
+              v-for="brand in sampleBrands"
+              :key="brand.slug"
+              :to="'/markalar/' + brand.slug"
+              :tabindex="copy === 2 ? undefined : -1"
               class="brand-item"
+              draggable="false"
             >
-
-              <span class="brand-name">{{ brand.name }}</span>
-
-            </div>
+              <img :src="'/images/brands/' + brand.slug + '.svg'" :alt="brand.name" width="72" height="48" draggable="false">
+            </RouterLink>
 
           </div>
 
@@ -181,114 +168,132 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
       </div>
 
-      <!-- Müşteri hizmetleri -->
-      <div v-if="!checkout" class="customer-service">
+      <div v-if="!checkout" class="stadium-content">
+        <!-- Müşteri hizmetleri -->
+        <div class="customer-service">
 
-        <svg class="headset" viewBox="0 0 48 48">
-          <path d="M7 27V22a17 17 0 0 1 34 0v5"/>
-          <rect x="5" y="23" width="7" height="13" rx="3"/>
-          <rect x="36" y="23" width="7" height="13" rx="3"/>
-          <path d="M10 36Q12 44 25 44"/>
-        </svg>
-
-        <p>Müşteri Hizmetleri İletişim</p>
-
-        <a class="phone" href="tel:+908503991903">
-          0850 399 1903
-        </a>
-
-        <small>
-          Çalışma saatleri: Hafta içi 09:00-18:00
-        </small>
-
-      </div>
-
-      <!-- Sosyal medya -->
-      <div v-if="!checkout" class="social-media">
-
-        <a
-          aria-label="Facebook"
-          href="https://www.facebook.com/BJKKartalYuvasi" target="_blank" rel="noopener"
-        >
-          <strong class="facebook">f</strong>
-        </a>
-
-        <a
-          aria-label="Instagram"
-          href="https://www.instagram.com/KartalYuvasiBJK/" target="_blank" rel="noopener"
-        >
-          <svg viewBox="0 0 24 24">
-            <rect x="3" y="3" width="18" height="18" rx="5"/>
-            <circle cx="12" cy="12" r="4"/>
-            <circle cx="17.5" cy="6.5" r="1" fill="black"/>
+          <svg class="headset" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M7 27v-5a17 17 0 0 1 34 0v5M9 34q2 8 13 9"/>
+            <rect x="4" y="22" width="7" height="14" rx="3" fill="currentColor" stroke="none"/>
+            <rect x="37" y="22" width="7" height="14" rx="3" fill="currentColor" stroke="none"/>
+            <circle cx="23" cy="43" r="2.5" fill="currentColor" stroke="none"/>
           </svg>
-        </a>
 
-        <a
-          aria-label="X"
-          href="https://twitter.com/BJKKartalYuvasi" target="_blank" rel="noopener"
-        >
-          <strong class="x-icon">𝕏</strong>
-        </a>
-
-        <a
-          aria-label="YouTube"
-          href="https://www.youtube.com/@Besiktas" target="_blank" rel="noopener"
-        >
-          <svg viewBox="0 0 28 24">
-            <rect
-              x="1"
-              y="3"
-              width="26"
-              height="18"
-              rx="5"
-              fill="black"
-              stroke="none"
-            />
-            <path
-              d="M11 7L19 12L11 17Z"
-              fill="white"
-              stroke="none"
-            />
-          </svg>
-        </a>
-
-      </div>
-
-      <!-- Alt bağlantılar -->
-      <div v-if="!checkout" class="footer-links">
-
-        <div
-          v-for="(column, index) in footerLinks"
-          :key="index"
-          class="link-column"
-        >
-
-          <RouterLink v-for="link in column" :key="link" :to="localLinks[link]" @click.capture="link === 'Çerez Ayarları' && openCookies($event)">{{ link }}</RouterLink>
+          <h2>Müşteri Hizmetleri İletişim</h2>
+          <p class="phone">0850 000 00 00</p>
+          <small>Örnek hat · Hafta içi 09:00–18:00</small>
 
         </div>
 
-        <div class="app-downloads">
+        <!-- Sosyal medya -->
+        <nav class="social-media" aria-label="Sosyal medya">
 
           <a
-            class="download-button"
-            aria-label="Referans mağazanın App Store uygulaması"
-            href="https://apps.apple.com/au/app/kartal-yuvası/id6463869811" target="_blank" rel="noopener"
+            aria-label="Facebook"
+            href="https://www.facebook.com/BJKKartalYuvasi" target="_blank" rel="noopener"
           >
-            <small>Download on the</small>
-            <strong>App Store</strong>
+            <span class="facebook" aria-hidden="true">f</span>
           </a>
 
           <a
-            class="download-button"
-            aria-label="Referans mağazanın Google Play uygulaması"
-            href="https://play.google.com/store/apps/details?id=com.kartalyuvasiapp&amp;hl=tr" target="_blank" rel="noopener"
+            aria-label="Instagram"
+            href="https://www.instagram.com/KartalYuvasiBJK/" target="_blank" rel="noopener"
           >
-            <small>GET IT ON</small>
-            <strong>Google Play</strong>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="black"/>
+            </svg>
           </a>
 
-        </div>
+          <a
+            aria-label="X"
+            href="https://twitter.com/BJKKartalYuvasi" target="_blank" rel="noopener"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 3h4l14 18h-4L3 3Zm17 0-7 8M3 21l7-8"/>
+            </svg>
+          </a>
+
+          <a
+            aria-label="YouTube"
+            href="https://www.youtube.com/@Besiktas" target="_blank" rel="noopener"
+          >
+            <svg class="youtube" viewBox="0 0 28 24" aria-hidden="true">
+              <rect
+                x="1"
+                y="3"
+                width="26"
+                height="18"
+                rx="5"
+                fill="black"
+                stroke="none"
+              />
+              <path
+                d="M11 7L19 12L11 17Z"
+                fill="white"
+                stroke="none"
+              />
+            </svg>
+          </a>
+
+        </nav>
+
+        <!-- Alt bağlantılar -->
+        <nav class="footer-links" aria-label="Alt bilgi bağlantıları">
+
+          <div
+            v-for="(column, index) in footerLinks"
+            :key="index"
+            class="link-column"
+          >
+
+            <RouterLink v-for="link in column" :key="link" :to="localLinks[link]" @click.capture="link === 'Çerez Ayarları' && openCookies($event)">{{ link }}</RouterLink>
+
+          </div>
+
+          <div class="app-downloads">
+
+            <a
+              class="download-button"
+              aria-label="Referans mağazanın App Store uygulaması"
+              href="https://apps.apple.com/au/app/kartal-yuvası/id6463869811" target="_blank" rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 7c-2 0-3-1-5-1-3 0-5 3-5 6 0 4 3 9 5 9 2 0 3-1 5-1s3 1 4 1c2 0 4-3 5-6-5-2-5-6-1-8-3-2-5-1-8 0Zm0-1c0-3 2-5 5-5 0 3-2 5-5 5Z"/>
+              </svg>
+              <span><small>Download on the</small><strong>App Store</strong></span>
+            </a>
+
+            <a
+              class="download-button"
+              aria-label="Referans mağazanın Google Play uygulaması"
+              href="https://play.google.com/store/apps/details?id=com.kartalyuvasiapp&amp;hl=tr" target="_blank" rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#62cced" d="M3 2v20l10-10Z"/>
+                <path fill="#5ed083" d="m3 2 14 7-4 3Z"/>
+                <path fill="#ffd173" d="m17 9 5 3-5 3-4-3Z"/>
+                <path fill="#ff657b" d="m3 22 14-7-4-3Z"/>
+              </svg>
+              <span><small>GET IT ON</small><strong>Google Play</strong></span>
+            </a>
+
+          </div>
+
+        </nav>
+      </div>
+
+      <!-- Üyelik şeridi -->
+      <div v-if="!checkout" class="register-bar">
+
+        <span>
+          Yeni koleksiyonlardan haberdar olmak için üye ol.
+        </span>
+
+        <RouterLink :to="{ name: 'account', query: { sekme: 'uyelik' } }">
+          Üye Ol
+        </RouterLink>
 
       </div>
 
@@ -312,6 +317,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
           <RouterLink :to="informationLink('guvenlik')">Güvenlik</RouterLink>
           <RouterLink :to="informationLink('iptal-ve-iade-kosullari')">İade Koşulları</RouterLink>
           <RouterLink :to="informationLink('cerez-tercihleri')" @click.capture="openCookies">Çerez Tercihleri</RouterLink>
+          <slot name="help-links" />
         </nav>
 
       </div>
@@ -367,9 +373,8 @@ const localLinks: Record<string, RouteLocationRaw> = {
   justify-content: center;
   align-items: center;
   gap: var(--space-4);
-  background: black;
-  color: white;
-  padding: 20px;
+  border-block-start: 1px solid #d4d4d4;
+  padding: 24px 20px;
   font-size: var(--text-body);
 }
 
@@ -393,45 +398,36 @@ const localLinks: Record<string, RouteLocationRaw> = {
 /* Stadyum arka planı */
 
 .footer-background {
-  --stadium-width: 100%;
-  --stadium-expanded: 112%;
-  background-color: var(--color-footer);
-  background-image: url('/images/campaigns/footer-stadium.webp');
-  background-size: var(--stadium-width) auto;
-  background-position: center 80px;
-  background-repeat: no-repeat;
+  background: var(--color-footer);
 }
 
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .footer-background:not(.checkout-background) {
-      animation: stadium-size linear both;
-      animation-timeline: view();
-      animation-range: entry 0% cover 60%;
-    }
-  }
-}
-
-@keyframes stadium-size {
-  from { background-size: var(--stadium-width) auto; }
-  to { background-size: var(--stadium-expanded) auto; }
+.stadium-content,
+.checkout-background {
+  background:
+    linear-gradient(
+      180deg,
+      var(--color-footer) 0%,
+      rgb(255 255 255 / 82%) 18%,
+      rgb(255 255 255 / 76%) 55%,
+      rgb(255 255 255 / 85%) 87%,
+      var(--color-footer) 100%
+    ),
+    url('/images/campaigns/footer-stadium.webp') center / cover no-repeat var(--color-footer);
 }
 
 .checkout-background {
   border-top: 1px solid #dedede;
-  background: linear-gradient(#f5f5f5b8, #f5f5f5 92%), url('/images/campaigns/footer-stadium.webp') center top / cover no-repeat #f5f5f5;
 }
 
 /* Marka slider */
 
 .brands {
-  --brand-item-width: 130px;
   --brand-gap: 16px;
-  --brand-width: 66px;
-  --brand-height: 54px;
+  --brand-item-width: max(130px, calc(100vw / 18 - var(--brand-gap)));
+  --brand-width: 72px;
+  --brand-height: 48px;
   width: 100%;
-  min-height: 140px;
-  padding-block-start: 34px;
+  min-height: 126px;
   overflow: auto hidden;
   scrollbar-width: none;
   display: flex;
@@ -462,29 +458,29 @@ const localLinks: Record<string, RouteLocationRaw> = {
 .brand-item {
   flex: 0 0 var(--brand-item-width);
   width: var(--brand-item-width);
-  height: var(--brand-height);
+  min-height: calc(var(--brand-height) + 16px);
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
+.brand-item:focus-visible { outline-offset: -3px; }
+
 .brand-item img {
   width: var(--brand-width);
   height: var(--brand-height);
   object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: grayscale(100%);
-  transition: filter 0.3s ease;
+  filter: grayscale(1);
+  transition: filter var(--transition-fast);
 }
 
-.brand-item img:hover {
-  filter: grayscale(0);
-}
+.brand-item:is(:hover, :focus-visible) img { filter: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .brands-group[aria-hidden="true"] {
-    display: none;
-  }
+  .brands-track { min-width: 100%; }
+  .brands-group { flex-grow: 1; justify-content: space-around; }
+  .brands-group[aria-hidden="true"] { display: none; }
+  .brand-item img { transition: none; }
 }
 
 /* Müşteri hizmetleri */
@@ -494,32 +490,34 @@ const localLinks: Record<string, RouteLocationRaw> = {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 40px 20px 24px;
+  padding: 25px 20px 0;
 }
 
 .headset {
-  width: 32px;
-  height: 32px;
-  stroke: black;
-  stroke-width: 2;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 8px;
   fill: none;
-  margin-bottom: var(--space-2);
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
 }
 
-.customer-service p {
-  margin: 0 0 4px;
+.customer-service h2 {
+  margin: 0;
   font-size: 16px;
+  font-weight: 400;
 }
 
 .phone {
+  margin: 3px 0;
   font-size: 32px;
   font-weight: var(--font-weight-bold);
-  line-height: var(--line-standard);
+  line-height: 1.1;
 }
 
 .customer-service small {
-  margin-top: 2px;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 /* Sosyal medya */
@@ -528,8 +526,8 @@ const localLinks: Record<string, RouteLocationRaw> = {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: var(--space-4);
-  margin: 10px 0 68px;
+  gap: 25px;
+  margin: 32px 0 clamp(56px, 6.6vw, 104px);
 }
 
 .social-media a {
@@ -544,34 +542,46 @@ const localLinks: Record<string, RouteLocationRaw> = {
 .social-media a:hover { background: rgb(255 255 255 / 48%); }
 
 .social-media svg {
-  width: 26px;
-  height: 26px;
+  width: 30px;
+  height: 30px;
   fill: none;
-  stroke: black;
+  stroke: currentColor;
   stroke-width: 2;
 }
 
-.facebook,
-.x-icon {
-  font-size: 30px;
+.social-media .youtube { width: 32px; height: 28px; }
+
+.facebook {
+  font-family: Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
 }
 
 /* Alt bağlantılar */
 
 .footer-links {
-  max-width: 1200px;
+  width: min(100% - 48px, 1240px);
   margin: auto;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr)) 110px;
-  gap: 16px;
-  padding: 0 24px 40px;
+  gap: 24px;
+  padding: 0 12px 54px clamp(12px, 6vw, 92px);
+}
+
+@media (min-width: 1200px) {
+  .footer-links {
+    width: auto;
+    margin-inline: 19% 12%;
+    padding-inline: 0;
+  }
 }
 
 .link-column {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-2);
+  gap: 8px;
 }
 
 .link-column a {
@@ -579,12 +589,11 @@ const localLinks: Record<string, RouteLocationRaw> = {
   background: none;
   text-align: left;
   padding: 0;
-  font-size: var(--text-body);
-  line-height: var(--line-nav);
-  color: black;
+  font-size: 15px;
+  line-height: 1.35;
 }
 
-.link-column a:hover {
+.link-column a:is(:hover, :focus-visible) {
   text-decoration: underline;
 }
 
@@ -598,27 +607,35 @@ const localLinks: Record<string, RouteLocationRaw> = {
 }
 
 .download-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   width: 110px;
-  border-radius: 4px;
+  min-height: 34px;
+  padding: 3px 6px;
   border: 1px solid #555;
-  background: black;
-  color: white;
-  padding: 5px;
-  line-height: 1.1;
+  border-radius: 4px;
+  background: #111;
+  color: #fff;
+  line-height: 1.05;
+}
+
+.download-button:hover { background: #303030; }
+
+.download-button svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
 }
 
 .download-button small {
   display: block;
-  font-size: 9px;
+  font-size: 8px;
 }
 
 .download-button strong {
-  font-size: 14px;
-}
-
-.footer-message {
-  text-align: center;
   font-size: 13px;
+  white-space: nowrap;
 }
 
 /* Site amblemi */
@@ -635,15 +652,13 @@ const localLinks: Record<string, RouteLocationRaw> = {
 .crest {
   display: block;
   width: 66px;
-  height: 80px;
-  overflow: hidden;
+  height: 66px;
 }
 
 .crest img {
-  width: 414px;
-  height: 80px;
-  max-width: none;
-  transform: translateX(-26px);
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 /* Telif bölümü */
@@ -668,7 +683,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
   max-width: 1400px;
   margin: auto;
   padding: 32px 30px 40px;
-  color: #777;
+  color: #444;
 }
 
 .about h2 {
@@ -722,19 +737,22 @@ const localLinks: Record<string, RouteLocationRaw> = {
 @media (max-width: 900px) {
   .footer-links {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-inline: 0;
   }
 
   .app-downloads {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
     align-items: flex-start;
   }
 
   .brands {
     --brand-item-width: 102px;
     --brand-gap: 12px;
-    --brand-width: 60px;
-    --brand-height: 50px;
-    min-height: 109px;
-    padding-block-start: 36px;
+    --brand-width: 66px;
+    --brand-height: 44px;
+    min-height: 104px;
   }
 }
 
@@ -753,18 +771,13 @@ const localLinks: Record<string, RouteLocationRaw> = {
   }
 
   .footer-links {
-    gap: 20px 16px;
-    padding: 0 16px 32px;
+    width: calc(100% - 32px);
+    gap: 24px 16px;
+    padding-bottom: 36px;
   }
 
   .link-column a {
     overflow-wrap: anywhere;
-  }
-
-  .app-downloads {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    flex-wrap: wrap;
   }
 
   .footer-brand {
@@ -784,17 +797,7 @@ const localLinks: Record<string, RouteLocationRaw> = {
 
   .social-media {
     gap: clamp(12px, 5vw, 24px);
-    margin: 10px 0 36px;
-  }
-
-  .footer-background:not(.checkout-background) {
-    --stadium-width: 140%;
-    --stadium-expanded: 155%;
-    background-position: center 54%;
-  }
-
-  .customer-service {
-    padding-top: 62px;
+    margin: 24px 0 36px;
   }
 
   .link-column a {
@@ -805,5 +808,4 @@ const localLinks: Record<string, RouteLocationRaw> = {
     padding: 28px 16px;
   }
 }
-.brand-name { display: block; padding: 10px; font-weight: 700; text-align: center; white-space: nowrap; }
 </style>

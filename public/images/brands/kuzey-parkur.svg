@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+  <path d="m29 37 18-23 11 14L71 9l20 28H77l-6-9-7 9H53l-6-7-6 7Z" fill="#22467d"/>
+  <path d="m71 9 10 14-10-3-8 3Z" fill="#57769e"/>
+  <text x="60" y="57" text-anchor="middle" fill="#172d4a" font-family="Arial Black,Arial,sans-serif" font-size="20" font-weight="900" letter-spacing="1">KUZEY</text>
+  <text x="60" y="71" text-anchor="middle" fill="#22467d" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">PARKUR</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+  <g fill="none" stroke="#a42b44" stroke-width="2.5">
+    <rect x="42" y="10" width="36" height="26" rx="5"/>
+    <path d="M60 10v26M42 19h6v8h-6m36-8h-6v8h6"/>
+    <circle cx="60" cy="23" r="4"/>
+  </g>
+  <text x="60" y="66" text-anchor="middle" fill="#242131" font-family="Impact,Arial Narrow,sans-serif" font-size="27" font-weight="700" letter-spacing="1">SAHA <tspan fill="#a42b44">12</tspan></text>
+</svg>

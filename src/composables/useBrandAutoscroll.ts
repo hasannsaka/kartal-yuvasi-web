@@ -24,7 +24,7 @@ export function useBrandAutoscroll(viewport: Ref<HTMLElement | null>) {
   function animate(time: number) {
     const element = viewport.value
     if (!visible || reducedMotion?.matches || !element) return
-    if (lastTime && !hover && time >= touchUntil && !element.matches(':focus-visible, .is-dragging')) {
+    if (lastTime && !hover && time >= touchUntil && !element.matches(':focus-visible, :has(:focus-visible), .is-dragging')) {
       remainder += Math.min(time - lastTime, 32) * .048
       const pixels = Math.floor(remainder)
       if (pixels) {
