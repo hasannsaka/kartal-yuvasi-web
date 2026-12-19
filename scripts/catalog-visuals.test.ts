@@ -42,14 +42,24 @@ test('her ürün modelinin birincil fotoğrafı ve ikinci görünümü kendine a
 })
 
 test('menü ve kampanyalar ürün fotoğrafı kullanmaz ve görselleri yüklenir', async () => {
+  const cutouts = catalogCategories
+    .flatMap(category => [category.image, ...(category.tiles ?? []).map(tile => tile.image)])
+    .filter((path): path is string => Boolean(path))
+  assert.equal(cutouts.length, 7)
+  for (const path of cutouts) {
+    assert.match(path, /^\/images\/menu\//)
+    const bytes = await file(path)
+    assert.equal(bytes.toString('ascii', 12, 16), 'VP8X', path)
+    assert.ok(bytes[20] & 0x10, path + ' alpha kanalı gerekli')
+  }
   const paths = [
-    ...catalogCategories.flatMap(category => [category.image, ...(category.tiles ?? []).map(tile => tile.image)]),
+    ...cutouts,
     ...banners.flatMap(banner => [banner.image, banner.mobileImage]),
     ...[...campaignData, ...categoryTiles, ...collectionBanners].map(campaign => campaign.image)
   ].filter((value): value is string => Boolean(value))
   assert.equal(paths.length, new Set(paths).size)
   for (const path of paths) {
-    assert.match(path, /^\/images\/(?:campaigns\/|studio\/hero-season(?:-mobile)?\.webp$)/)
+    assert.match(path, /^\/images\/(?:campaigns\/|menu\/|studio\/hero-season(?:-mobile)?\.webp$)/)
     assert.ok((await file(path)).length > 0)
   }
 })

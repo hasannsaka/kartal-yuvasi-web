@@ -96,7 +96,8 @@ function groupLinks(group: CategoryLink) {
 }
 
 .menu-image img {
-  width: 280px;
+  display: block;
+  width: min(100%, 280px);
   height: 350px;
   object-fit: contain;
 }
@@ -128,33 +129,29 @@ function groupLinks(group: CategoryLink) {
 }
 
 .football-tile {
-  position: relative;
-  border: none;
-  background: transparent;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
   width: 220px;
-  padding: 0;
+  text-align: center;
 }
 
 .football-tile img {
   width: 100%;
-  height: 220px;
+  height: 196px;
   display: block;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .football-tile span {
-  position: absolute;
-  inset: auto 0 0;
-  padding: 16px 12px 9px;
-  color: white;
-  text-align: left;
-  background: linear-gradient(transparent, rgb(0 0 0 / 85%));
+  color: var(--color-black);
   font-size: 13px;
   font-weight: 700;
 }
 
-.football-tile:hover {
-  opacity: 0.8;
+.football-tile:hover span,
+.football-tile:focus-visible span {
+  text-decoration: underline;
 }
 @media (max-width: 1250px) {
   .menu-image {

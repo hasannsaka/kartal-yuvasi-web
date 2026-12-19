@@ -30,17 +30,17 @@ export const categories: Category[] = [
     tiles: [
       {
         ...group('Maç Ürünleri', 'Forma'),
-        image: '/images/campaigns/football-match.webp'
+        image: '/images/menu/football-match.webp'
       },
       {
         ...group('Kamp & Antrenman', 'Sweatshirt', 'Tek Alt'),
-        image: '/images/campaigns/football-training.webp'
+        image: '/images/menu/football-training.webp'
       }
     ]
   },
   {
     ...link('ERKEK'),
-    image: '/images/campaigns/men.webp',
+    image: '/images/menu/men.webp',
     groups: [
       group('Maç Ürünleri', 'Forma', 'Konç'),
       group('Giyim', 'T-shirt', 'Sweatshirt', 'Mont / Ceket', 'Yağmurluk', 'Atlet', 'Tek Alt', 'Şort', 'Deniz Şortu', 'Basketbol'),
@@ -49,7 +49,7 @@ export const categories: Category[] = [
   },
   {
     ...link('KADIN'),
-    image: '/images/campaigns/women.webp',
+    image: '/images/menu/women.webp',
     groups: [
       group('Maç Ürünleri', 'Forma'),
       group('Giyim', 'T-shirt', 'Sweatshirt', 'Mont / Ceket', 'Tek Alt'),
@@ -58,7 +58,7 @@ export const categories: Category[] = [
   },
   {
     ...link('ÇOCUK'),
-    image: '/images/campaigns/kids.webp',
+    image: '/images/menu/kids.webp',
     groups: [
       group('Maç Ürünleri', 'Forma', 'Şort'),
       group('Kamp/antrenman', 'T-shirt', 'Tek Alt', 'Sweatshirt'),
@@ -69,7 +69,7 @@ export const categories: Category[] = [
   },
   {
     ...link('BEBEK'),
-    image: '/images/campaigns/baby.webp',
+    image: '/images/menu/baby.webp',
     groups: [
       group('Giyim', 'T-shirt', 'Bebek Body', 'Hastane Çıkışı', 'Şort', 'Body Set', 'Elbise'),
       group('Aksesuar')
@@ -77,7 +77,7 @@ export const categories: Category[] = [
   },
   {
     ...link('AKSESUAR'),
-    image: '/images/campaigns/accessories.webp',
+    image: '/images/menu/accessories.webp',
     groups: [
       group('Aksesuar', 'Atkı&bere Seti', 'Bileklik', 'Çanta', 'Mug', 'Cüzdan', 'Rozet', 'Aksesuar Anahtarlık', 'Telefon Kılıfları', 'Bayrak&flama', 'Çakmak'),
       group('Ev Tekstili', 'Havlu', 'Uyku Seti', 'Nevresim Takımı'),
