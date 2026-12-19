@@ -17,7 +17,9 @@ function validate(event: SubmitEvent) {
     let message = ''
     if (field.required && !value) message = 'Bu alanı doldurun.'
     else if (field.type === 'email' && !field.validity.valid) message = 'Geçerli bir e-posta adresi yazın.'
-    else if (field.type === 'tel' && value && !/^\+?[0-9 ()-]{10,20}$/.test(value)) message = 'Geçerli bir telefon numarası yazın.'
+    else if (field.type === 'tel' && value && (!/^\+?[0-9 ()-]+$/.test(value) || !/^\d{10,15}$/.test(value.replace(/\D/g, '')))) {
+      message = 'Geçerli bir telefon numarası yazın.'
+    }
     else if ('minLength' in field && field.minLength > 0 && value.length < field.minLength) message = `En az ${field.minLength} karakter yazın.`
     if (message) {
       issues[field.name] = message
