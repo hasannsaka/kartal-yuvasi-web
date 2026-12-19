@@ -1,20 +1,13 @@
-import { initializeApp } from 'firebase/app'
-import { connectAuthEmulator, createUserWithEmailAndPassword, getAuth, signInWithEmailAndPassword, updateProfile } from 'firebase/auth'
-import { connectFirestoreEmulator, doc, getDoc, initializeFirestore, setDoc, terminate } from 'firebase/firestore'
+import { deleteApp } from 'firebase/app'
+import { createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile } from 'firebase/auth'
+import { doc, getDocFromServer, setDoc, terminate } from 'firebase/firestore'
 import type { Address, Order } from '../types/commerce'
 import products from '../server-api/data/products.json' with { type: 'json' }
+import { firebaseCredentials, live, openSession } from './firebase-session'
 
-import { demoAuthUrl, demoFirestore, demoProject } from '../src/data/firebaseDemo'
-
-const projectId = demoProject
-const email = 'taraftar@example.invalid'
-const password = 'KartalDemo-2026'
+const { email, password } = firebaseCredentials()
 const name = 'Örnek Taraftar'
-const app = initializeApp({ projectId, apiKey: 'emulator-only' })
-const auth = getAuth(app)
-const db = initializeFirestore(app, { experimentalForceLongPolling: true })
-connectAuthEmulator(auth, demoAuthUrl, { disableWarnings: true })
-connectFirestoreEmulator(db, demoFirestore.host, demoFirestore.port)
+const { app, auth, db } = openSession('seed')
 
 try {
   const credential = await createUserWithEmailAndPassword(auth, email, password).catch(async (error: unknown) => {
@@ -33,8 +26,12 @@ try {
   await setDoc(doc(db, 'users', user.uid), { name, email })
   await setDoc(doc(db, 'users', user.uid, 'addresses', address.id), address)
   const orderRef = doc(db, 'users', user.uid, 'orders', order.id)
-  if (!(await getDoc(orderRef)).exists()) await setDoc(orderRef, order)
-  console.log('Örnek kullanıcı, adres ve sipariş hazır.')
+  if (!(await getDocFromServer(orderRef)).exists()) await setDoc(orderRef, order)
+  const savedOrder = await getDocFromServer(orderRef)
+  if (savedOrder.data()?.status !== 'confirmed') throw new Error('Örnek sipariş doğrulanamadı.')
+  await signOut(auth)
+  console.log((live ? 'Canlı Firebase' : 'Emülatör') + ' örnek kullanıcı, adres ve sipariş doğrulandı.')
 } finally {
   await terminate(db)
+  await deleteApp(app)
 }

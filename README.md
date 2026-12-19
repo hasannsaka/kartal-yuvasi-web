@@ -24,9 +24,13 @@ Nuxt üretim sunucusunda farklı bir Express adresi için `NUXT_CATALOG_UPSTREAM
 3. `npm run seed:firebase` ile örnek kullanıcı, adres ve sipariş oluşturun.
 4. `/giris` sayfasında `taraftar@example.invalid` ve `KartalDemo-2026` değerleriyle yerel hesaba girin. Örnek sipariş `/hesabim/siparisler/ornek-siparis` adresindedir.
 
-Canlı bir Firebase projesini kullanmak için emülatör seçeneğini kapatın, e-posta/şifre sağlayıcısını etkinleştirin, `.env` içindeki public Firebase yapılandırmasını doldurun ve `firestore.rules` dosyasını ilgili projeye uygulayın. Hesap yapılandırması, konuk olarak gezinme ve simüle satın alma için isteğe bağlıdır.
-
 Altı vitrin kategorisinde şeffaf zeminli özgün menü çekimleri kullanılır. Dokuz markada 261 katalog modeli ayrı fotoğrafa sahiptir. Menü, ürün, arama ve rota denetimi [katalog raporunda](docs/GORSEL-KATALOG-DENETIMI.md), önceki duyarlı yerleşim ölçümleri [karşılaştırma raporunda](docs/GORSEL-KARSILASTIRMA.md) yer alır.
+
+### Canlı Firebase
+
+Firebase Console’da web uygulaması kaydındaki dört istemci değerini yerel `.env` dosyasına girin ve `NUXT_PUBLIC_FIREBASE_EMULATORS=false` kullanın. Nuxt bu değerleri `runtimeConfig.public` üzerinden okur. Uygulamayı yeniden başlatın. Firestore için depodaki `firestore.rules` kurallarını yayımlayın. Canlı teslim projesi `kartal-yuvasi-ders`, Firestore bölgesi `europe-west3` ve plan Spark’tır.
+
+Yerel `.env` dosyasına örnek hesap için `KARTAL_FIREBASE_TEST_EMAIL` ve `KARTAL_FIREBASE_TEST_PASSWORD` ekleyin. `npm run seed:firebase -- --live` örnek hesabı ve siparişi hazırlar. `npm run test:firebase -- --live` canlı hesap izolasyonunu geçici bir ikinci hesapla sınar. `--live` kullanılmadığında iki komut da emülatöre bağlanır.
 
 ## Sayfalar ve render modları
 
