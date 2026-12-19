@@ -4,33 +4,33 @@ Bu site Yalova Üniversitesi Web Programlama dersi kapsamında hazırlanmış bi
 
 Proje, Kartal Yuvası alışveriş akışını temel alır ve kategoriye göre gezinme, forma kişiselleştirme, sepet, ödeme ve hesap etkileşimlerini örnekler. Kartal Atölye, katalogdaki dokuz örnek ürün markasından biridir. Katalogda yerel örnek metin ve görseller, satın almada simüle ödeme ve kargo kullanılır.
 
-## Çalıştırma
+## Öğretim üyesinin bilgisayarında çalıştırma
 
-Node.js 22.22+ veya 24 LTS ile proje klasöründe aşağıdaki komutları çalıştırın. Windows PowerShell’de gerekirse npm yerine npm.cmd kullanın.
+Teslim edilen Git sürümünü klonlayın veya teslim arşivini açın. Proje kökünde Node.js **24 LTS** kullanın. Node.js 22 kullanılıyorsa en az 22.22 gerekir. Windows PowerShell’de gerekirse komutlarda `npm` yerine `npm.cmd` yazın.
 
-```bash
+```sh
 npm ci
 npm run dev
 ```
 
-Geliştirmede `npm run dev` tek komutla yerel Express API’yi ve Nuxt’u başlatır. `npm run api` ile önceden açılan proje API’si de kullanılabilir. Mağaza [127.0.0.1:3000](http://127.0.0.1:3000) adresindedir. Nuxt, tarayıcı katalog isteklerini kendi `/catalog-api` yolu üzerinden Express’e iletir.
+Mağaza [localhost:3000](http://localhost:3000), Express katalog API’si [127.0.0.1:3001/api/health](http://127.0.0.1:3001/api/health) adresinden açılır. Başlatıcı ikisini aynı komutla açar. 3000 portu doluysa `npm run dev -- --port 4311` kullanılabilir. Katalog, arama ve konuk alışveriş akışı ilk kurulumdan sonra Firebase ayarı eklenmeden açılır.
 
-Nuxt üretim sunucusunda farklı bir Express adresi için `NUXT_CATALOG_UPSTREAM` değerini verin. Sadece statik barındırma kullanılırsa `npm run generate` öncesinde `NUXT_PUBLIC_CATALOG_API` değerine dışarıdan erişilebilir Express adresini verin; Express ayrı bir süreçte çalışır.
+### Hesap ve sipariş akışını emülatörle deneme
 
-### Yerel hesap ve örnek sipariş
+1. `.env.example` dosyasını `.env` adıyla kopyalayın ve `NUXT_PUBLIC_FIREBASE_EMULATORS=true` ayarlayın. Windows’ta `Copy-Item .env.example .env`, macOS veya Linux’ta `cp .env.example .env` kullanılabilir.
+2. Java 21 veya daha yeni bir Java sürümüyle bir terminalde `npm run emulators` çalıştırın. Auth 9199, Firestore 8180 portunu kullanır. Emülatör terminali açık kalsın.
+3. İkinci terminalde `npm run seed:firebase`, ardından `npm run dev` çalıştırın. Nuxt açıksa ortam değişikliğinden sonra yeniden başlatın.
+4. `/giris` adresinde emülatör hesabı `taraftar@example.invalid` ve yerel demo parolası `KartalDemo-2026` ile giriş yapın. `/hesabim/siparisler/ornek-siparis` örnek siparişi açar. Emülatörler çalışırken `npm run test:firebase` veri yalıtımını sınar.
 
-1. Java 21 veya daha yenisiyle `npm run emulators` çalıştırın. Auth ve Firestore sırasıyla 9199 ve 8180 numaralı yerel portları kullanır.
-2. `.env` içinde `NUXT_PUBLIC_FIREBASE_EMULATORS=true` ayarlayıp Nuxt'u yeniden başlatın.
-3. `npm run seed:firebase` ile örnek kullanıcı, adres ve sipariş oluşturun.
-4. `/giris` sayfasında `taraftar@example.invalid` ve `KartalDemo-2026` değerleriyle yerel hesaba girin. Örnek sipariş `/hesabim/siparisler/ornek-siparis` adresindedir.
+### Canlı Firebase ile deneme
 
-Altı vitrin kategorisinde şeffaf zeminli özgün menü çekimleri kullanılır. Dokuz markada 261 katalog modeli ayrı fotoğrafa sahiptir. Menü, ürün, arama ve rota denetimi [katalog raporunda](docs/GORSEL-KATALOG-DENETIMI.md), önceki duyarlı yerleşim ölçümleri [karşılaştırma raporunda](docs/GORSEL-KARSILASTIRMA.md) yer alır.
+Teslim projesi `kartal-yuvasi-ders`, planı **Spark**, Firestore bölgesi **europe-west3** (Frankfurt). Google Analytics bağlantısı kapalıdır. E-posta/şifre sağlayıcısı ve [Firestore kuralları](firestore.rules) canlı projede etkindir. Gerçek Auth oturumu, örnek sipariş, kullanıcı izolasyonu ve tarayıcıdan sepet, favori, adres işlemleri denetlendi. [Firebase Console](https://console.firebase.google.com/project/kartal-yuvasi-ders/overview)
 
-### Canlı Firebase
+1. `.env.example` dosyasını `.env` adıyla kopyalayın. Proje sahibinden dört **web istemcisi** değerini alın veya yetkiniz varsa Firebase Console’da **Project settings → General → Your apps → Kartal Yuvası Ders Web** bölümünden okuyun.
+2. `NUXT_PUBLIC_FIREBASE_API_KEY`, `NUXT_PUBLIC_FIREBASE_AUTH_DOMAIN`, `NUXT_PUBLIC_FIREBASE_PROJECT_ID` ve `NUXT_PUBLIC_FIREBASE_APP_ID` alanlarını doldurun. `NUXT_PUBLIC_FIREBASE_EMULATORS=false` bırakın. Geliştirme başlatıcısı `.env` dosyasını yükler. Nuxt istemci ayarlarını `runtimeConfig.public` üzerinden verir. Uygulamayı `npm run dev` ile başlatın veya yeniden başlatın.
+3. `/giris` adresinden proje sahibinin ayrı kanalla paylaştığı canlı örnek hesapla giriş yapın. Örnek sipariş adresi `/hesabim/siparisler/ornek-siparis`. Canlı denetimi yeniden çalıştırmak için sadece yerel `.env` dosyasında `KARTAL_FIREBASE_TEST_EMAIL` ve `KARTAL_FIREBASE_TEST_PASSWORD` alanlarını tanımlayıp `npm run test:firebase -- --live` çalıştırın. Örnek kayıtları hazırlamak için `npm run seed:firebase -- --live` kullanılır.
 
-Firebase Console’da web uygulaması kaydındaki dört istemci değerini yerel `.env` dosyasına girin ve `NUXT_PUBLIC_FIREBASE_EMULATORS=false` kullanın. Nuxt bu değerleri `runtimeConfig.public` üzerinden okur. Uygulamayı yeniden başlatın. Firestore için depodaki `firestore.rules` kurallarını yayımlayın. Canlı teslim projesi `kartal-yuvasi-ders`, Firestore bölgesi `europe-west3` ve plan Spark’tır.
-
-Yerel `.env` dosyasına örnek hesap için `KARTAL_FIREBASE_TEST_EMAIL` ve `KARTAL_FIREBASE_TEST_PASSWORD` ekleyin. `npm run seed:firebase -- --live` örnek hesabı ve siparişi hazırlar. `npm run test:firebase -- --live` canlı hesap izolasyonunu geçici bir ikinci hesapla sınar. `--live` kullanılmadığında iki komut da emülatöre bağlanır.
+`.env` Git dışında tutulur. Öğretim üyesi emülatör yolu ile bulut hesabı veya yerel Firebase yapılandırması olmadan hesap ve sipariş akışını inceleyebilir.
 
 ## Sayfalar ve render modları
 
@@ -63,7 +63,7 @@ npm run test:browser
 npm run audit:catalog
 ```
 
-Katalog senaryoları için Express açık olmalıdır. `npm run audit:catalog`, çalışan yerel Express ile Nuxt’u karşılaştırıp 148 adres ve tüm markalar için toplamları `docs/KATALOG-TESLIM-SAYIMI.md` dosyasına yazar. Program varsayılan olarak Nuxt 4311 portunu kullanır. Tarayıcı testi Google Chrome ve çalışan Nuxt adresi kullanır. Emülatörler ve örnek hesap hazırken `npm run test:firebase` ile kullanıcı izolasyonunu, `KARTAL_FIREBASE=true` ile tarayıcı testinde giriş, sipariş ve adres ekranlarını da doğrulayabilirsiniz. Gerektiğinde `CHROME_PATH` ve `KARTAL_URL` ortam değişkenlerini ayarlayın. Üretim SSR çıktısı `node .output/server/index.mjs` ile açılır. `generate` statik dosyaları `.output/public` içine yazar. Değişken katalog sonuçları için SSR çıktısı ve Express servisi birlikte çalıştırılır.
+Katalog senaryoları ve statik ana sayfanın katalog verisiyle üretilmesi için Express’i ayrı terminalde `npm run api` ile açık tutun. `npm run audit:catalog`, çalışan yerel Express ile Nuxt’u karşılaştırıp 148 adres ve tüm markalar için toplamları `docs/KATALOG-TESLIM-SAYIMI.md` dosyasına yazar. Program varsayılan olarak Nuxt 4311 portunu kullanır. Tarayıcı testi Google Chrome ve çalışan Nuxt adresi kullanır. Emülatörler ve örnek hesap hazırken `npm run test:firebase` ile kullanıcı izolasyonunu, `KARTAL_FIREBASE=true` ile tarayıcı testinde giriş, sipariş ve adres ekranlarını da doğrulayabilirsiniz. Gerektiğinde `CHROME_PATH` ve `KARTAL_URL` ortam değişkenlerini ayarlayın. Üretim SSR çıktısı `node --env-file-if-exists=.env .output/server/index.mjs` ile açılır. Varsayılan katalog üst akışı `http://127.0.0.1:3001/api`; farklı adres için `NUXT_CATALOG_UPSTREAM` kullanılır. `generate` statik dosyaları `.output/public` içine yazar. Değişken katalog sonuçları için SSR çıktısı ve Express servisi birlikte çalıştırılır. Statik barındırmada `npm run generate` öncesinde `NUXT_PUBLIC_CATALOG_API` alanına tarayıcıdan erişilebilen Express adresini girin.
 
 ## Teslim kapsamı
 
@@ -71,4 +71,4 @@ Katalog senaryoları için Express açık olmalıdır. `npm run audit:catalog`, 
 
 [Demo videosu](docs/demo-video.mp4) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
 
-[Teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) · [148 adres ve marka sayımı](docs/KATALOG-TESLIM-SAYIMI.md) · [İlerleme](PROJECT_PROGRESS.md) · [Yapay zekâ günlüğü](AI-LOG.md)
+[Son teknik kontrol](REQUIREMENTS_CHECKLIST.md) · [Önceki teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) · [148 adres ve marka sayımı](docs/KATALOG-TESLIM-SAYIMI.md) · [İlerleme](PROJECT_PROGRESS.md) · [Yapay zekâ günlüğü](AI-LOG.md)

@@ -42,3 +42,12 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 | Express, Chrome ve ImageGen | 148 katalog adresindeki gerçek ürünleri ölç. Ana gruplara farklı modeller ekle | Önceki sürümdeki tek ürünlü gruplar saptandı. 31 ayrı çekim ürün türüyle eşleştirildi. Çocuk spor ayakkabısındaki boy etiketleri ayakkabı numarasına çevrildi. |
 | TypeScript AST, Vue SFC ayrıştırıcısı ve Codex | Katmanları ve açık `any` kullanımını kaynak üzerinden denetle | Bilgi sayfası menüsünün veri seçimi organism'e, bileşen seçenekleri prop'lara taşındı. Atom, molecule ve organism bağımlılık yönleri yeniden tarandı. |
 | npm, Node 24 ve Firebase emülatörleri | Temiz kurulum, bağımlılık ve kullanıcı izolasyonu kontrollerini tekrarla | İlk kurulum Windows'ta çalışan emülatörün tuttuğu dosyaya takıldı. Projeye ait süreçler kapatıldı. Firebase SDK güncellendi ve Node 24 ile yeniden temiz kurulum yapıldı. |
+
+## Canlı Firebase ve son teknik teslim kontrolü
+
+| Araç | İstem | Çıktının denetimi ve düzeltme |
+|---|---|---|
+| Firebase Console, Firebase SDK ve Codex | Spark projesini canlı Firebase’e bağla ve Analytics’i kapalı tut | Mevcut Analytics bağlantısı kaldırıldı ve Console’da etkinleştirme seçeneği görüldü. E-posta/şifre sağlayıcısı açık. Firestore kilitli modda oluşturuldu, yerel sahiplik kuralları yayımlandı. Ayarlar yalnızca yerel ortam dosyasına yazıldı. |
+| Firebase SDK ve Chrome CDP | Kendi hesabına erişimi ve hesaplar arası yalıtımı doğrula | İkinci hesabın özel kayıt okuma/yazma denemeleri reddedildi. Örnek sipariş canlı veritabanından okundu. Tarayıcıda sepet ve favoriler yeniden girişten sonra geri geldi. Canlı ve emülatör komutları birbirinden ayrı denendi. |
+| pypdf, PyMuPDF ve TypeScript AST | PDF’nin zorunlu başlıklarını güncel kaynakla yeniden eşleştir | Yedi sayfa okundu. Kaynak sayımları 28 sayfa, 15 Express ucu ve 30 merkezi tipi doğruladı. Önceki kontrol listesindeki canlı Firebase ve commit durumu güncellendi. Hedef sitenin tüm güncel ekranları kontrol edilmiş gibi işaretlenmedi. |
+| Git, npm ve Chrome CDP | Temiz teslim kurulumunu ve Git gizliliğini doğrula | Erişilebilir geçmişte 1.075 blob tarandı ve yerel canlı değerler bulunmadı. Git arşivinden çıkarılan ayrı kopyada kurulum, test ve Nuxt kontrolleri çalıştırıldı. npm üretim denetimindeki bildirimler ve teslim için henüz doğrulanmamış maddeler kontrol listesine işlendi. |
