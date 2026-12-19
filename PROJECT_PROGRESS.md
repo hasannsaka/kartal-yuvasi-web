@@ -32,3 +32,9 @@ Mevcut Nuxt çalışma kopyası yeni klasöre alındı. Kaynak çalışma kopyas
 - Eski proje ile canlı mağazadaki ana menü sıraları ve görünür mega menü bağlantıları karşılaştırıldı. Altı kategori için kampanya çekimleri kullanıldı.
 - Görünür bağlantıların ve ilgili eski alt kategorilerin ürün grupları doğrulandı. 230 modelin her birine özgün ürün çekimi atandı. Ürün detayları, arama, hızlı önizleme ve sepet aynı ürün kaydını kullanır.
 - Görsel doğrulamanın ayrıntıları [katalog denetiminde](docs/GORSEL-KATALOG-DENETIMI.md) kayıtlıdır.
+
+## Teslim denetimi
+
+- Yedi şeffaf mega menü görseli, 31 farklı ürün modeli ve 148 bağlantının sayımı hazırlandı.
+- Sayfa, layout, Atomic Design, SSR, SSG, CSR, form ve Firebase gereksinimleri kaynakla ve çalışma zamanı testleriyle denetlendi.
+- Ayrıntılı kanıtlar [teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) ve [katalog tablosunda](docs/KATALOG-TESLIM-SAYIMI.md) yer alır.

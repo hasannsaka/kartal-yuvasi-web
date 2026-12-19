@@ -32,3 +32,13 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 - Eski proje görselleri ve canlı mağazanın açık menüleri yerleşim ve kategori referansı olarak incelendi. Ürün fotoğrafları ve kampanya görselleri yerleşik ImageGen ile üretildi, ürün kodlarıyla eşleştirildi ve görsel paftalarda gözden geçirildi.
 - İlk turdaki üretim kotası nedeniyle eksik kalan 16 model, ikinci turda tamamlandı. Dosya özeti denetimi, bir görselin farklı ürün modellerine atanmasını yakalar.
 - Express kataloğu, statik arama ve sepet indekslerinin görsel eşleşmesi denetlendi. Eski ürün adreslerinin tür, hedef kitle ve renk eşleşmeleri ve güvenli kategori yönlendirmeleri gözden geçirildi.
+
+## Son teslim denetimi
+
+| Araç | İstem | Çıktının denetimi ve düzeltme |
+|---|---|---|
+| pypdf, PyMuPDF ve Codex | Ödev belgesinin tamamını oku ve her maddeyi kaynak kodla karşılaştır | Yedi sayfanın metni ve renderı incelendi. Rubriğe, sayısal asgarilere ve zorunlu pencere listesine ayrı kanıt satırları açıldı. |
+| Chrome DevTools ve ImageGen | Mega menüdeki dikdörtgenleri şeffaf ürün görselleriyle değiştir | Önceki ve yeni menüler Chrome’da açıldı. Yedi kesimin alpha kanalı, kategori içeriği ve yerleşimi kontrol edildi. Eski opak dosyaların kullanım yolları kaldırıldı. |
+| Express, Chrome ve ImageGen | 148 katalog adresindeki gerçek ürünleri ölç. Ana gruplara farklı modeller ekle | Önceki sürümdeki tek ürünlü gruplar saptandı. 31 ayrı çekim ürün türüyle eşleştirildi. Çocuk spor ayakkabısındaki boy etiketleri ayakkabı numarasına çevrildi. |
+| TypeScript AST, Vue SFC ayrıştırıcısı ve Codex | Katmanları ve açık `any` kullanımını kaynak üzerinden denetle | Bilgi sayfası menüsünün veri seçimi organism'e, bileşen seçenekleri prop'lara taşındı. Atom, molecule ve organism bağımlılık yönleri yeniden tarandı. |
+| npm, Node 24 ve Firebase emülatörleri | Temiz kurulum, bağımlılık ve kullanıcı izolasyonu kontrollerini tekrarla | İlk kurulum Windows'ta çalışan emülatörün tuttuğu dosyaya takıldı. Projeye ait süreçler kapatıldı. Firebase SDK güncellendi ve Node 24 ile yeniden temiz kurulum yapıldı. |

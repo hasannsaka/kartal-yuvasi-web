@@ -24,7 +24,7 @@ Nuxt üretim sunucusunda farklı bir Express adresi için `NUXT_CATALOG_UPSTREAM
 
 Canlı bir Firebase projesini kullanmak için emülatör seçeneğini kapatın, e-posta/şifre sağlayıcısını etkinleştirin, `.env` içindeki public Firebase yapılandırmasını doldurun ve `firestore.rules` dosyasını ilgili projeye uygulayın. Hesap yapılandırması, konuk olarak gezinme ve simüle satın alma için isteğe bağlıdır.
 
-Altı vitrin kategorisinde kampanya çekimleri kullanılır. 230 katalog modeli ayrı fotoğrafa sahiptir. Menü, ürün, arama ve rota denetimi [katalog raporunda](docs/GORSEL-KATALOG-DENETIMI.md), önceki duyarlı yerleşim ölçümleri [karşılaştırma raporunda](docs/GORSEL-KARSILASTIRMA.md) yer alır.
+Altı vitrin kategorisinde şeffaf zeminli özgün menü çekimleri kullanılır. Dokuz markada 261 katalog modeli ayrı fotoğrafa sahiptir. Menü, ürün, arama ve rota denetimi [katalog raporunda](docs/GORSEL-KATALOG-DENETIMI.md), önceki duyarlı yerleşim ölçümleri [karşılaştırma raporunda](docs/GORSEL-KARSILASTIRMA.md) yer alır.
 
 ## Sayfalar ve render modları
 
@@ -54,9 +54,10 @@ npm test
 npm run build
 npm run generate
 npm run test:browser
+npm run audit:catalog
 ```
 
-Katalog senaryoları için Express açık olmalıdır. Tarayıcı testi Google Chrome ve çalışan Nuxt adresi kullanır. Emülatörler ve örnek hesap hazırken `npm run test:firebase` ile kullanıcı izolasyonunu, `KARTAL_FIREBASE=true` ile tarayıcı testinde giriş, sipariş ve adres ekranlarını da doğrulayabilirsiniz. Gerektiğinde `CHROME_PATH` ve `KARTAL_URL` ortam değişkenlerini ayarlayın. Üretim SSR çıktısı `node .output/server/index.mjs` ile açılır. `generate` statik dosyaları `.output/public` içine yazar. Değişken katalog sonuçları için SSR çıktısı ve Express servisi birlikte çalıştırılır.
+Katalog senaryoları için Express açık olmalıdır. `npm run audit:catalog`, çalışan yerel Express ile Nuxt’u karşılaştırıp 148 adres ve tüm markalar için toplamları `docs/KATALOG-TESLIM-SAYIMI.md` dosyasına yazar. Program varsayılan olarak Nuxt 4311 portunu kullanır. Tarayıcı testi Google Chrome ve çalışan Nuxt adresi kullanır. Emülatörler ve örnek hesap hazırken `npm run test:firebase` ile kullanıcı izolasyonunu, `KARTAL_FIREBASE=true` ile tarayıcı testinde giriş, sipariş ve adres ekranlarını da doğrulayabilirsiniz. Gerektiğinde `CHROME_PATH` ve `KARTAL_URL` ortam değişkenlerini ayarlayın. Üretim SSR çıktısı `node .output/server/index.mjs` ile açılır. `generate` statik dosyaları `.output/public` içine yazar. Değişken katalog sonuçları için SSR çıktısı ve Express servisi birlikte çalıştırılır.
 
 ## Teslim kapsamı
 
@@ -64,4 +65,4 @@ Katalog senaryoları için Express açık olmalıdır. Tarayıcı testi Google C
 
 [Demo videosu](docs/demo-video.mp4) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
 
-[İlerleme ve doğrulama](PROJECT_PROGRESS.md) · [Yönerge kontrolü](REQUIREMENTS_CHECKLIST.md) · [Yapay zekâ günlüğü](AI-LOG.md)
+[Teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) · [148 adres ve marka sayımı](docs/KATALOG-TESLIM-SAYIMI.md) · [İlerleme](PROJECT_PROGRESS.md) · [Yapay zekâ günlüğü](AI-LOG.md)
