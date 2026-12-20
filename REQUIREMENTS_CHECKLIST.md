@@ -59,7 +59,7 @@
 |---|---|
 | Hedef site onayı, GitHub teslim erişimi ve savunma | Öğretim üyesi ve öğrenci tarafından doğrulanacak. |
 | Hedefin tüm güncel arayüzleri ve demo kanıtı | Kamuya açık işlevler ve yerel karşılıklar [envanterde](docs/KAPSAM-DENETIMI.md). Kimlik gerektiren canlı hesap içerikleri ve Seremoni alt alanının iç sayfaları doğrulanamadı. Video ana ekranları ve çekirdek alışveriş akışını gösteriyor. |
-| Veri durumları | Ana sayfanın ürün ve banner isteklerinde yükleme, boş, hata ve yeniden deneme durumları var. Diğer veri ekranlarında bütün durumların ayrı ayrı tarayıcıdan çalıştırılması tamamlanmadı. |
+| Veri durumları | Ana sayfa, kategori, arama, ürün ve benzer ürünler, marka ve kampanya verileri ile hesap listelerinde yükleme, hata ve boş sonuç ayrı gösterilir. Teslimattaki kayıtlı adres hatası, adresi elle girme akışını engellemez. |
 | Bağımlılık bildirimleri | Üretim ağacında 1 yüksek ve 10 orta bildirim açık. Yüksek `tar` bulgusunun yaması mevcut tüketicinin akış API’sini değiştiren ana sürümde. |
 
 ## Kapsam düzeltmelerinin doğrulanması
@@ -71,3 +71,10 @@
 | Üretim sunucusunda yerel HTTP | Ana sayfa ilk HTML, gizlilik politikası, 11 yönlendirme ve bilinmeyen ürün için HTTP 404 geçti. |
 | Chrome | 390, 768, 1440 ve 1920 px, alışveriş akışı, hesap ekranları ve adres pencereleri geçti. Ana sayfa loading, boş yanıt, hata ve tekrar deneme senaryoları geçti. Hidrasyon ve konsol hatası kaydedilmedi. |
 | Firebase emülatörü | Örnek hesap/sipariş, kullanıcı izolasyonu ve geçici bir kullanıcıyla yeniden kimlik doğrulama ve şifre değiştirme geçti. |
+
+## Bölüm 7 son kontrolü
+
+- Chrome senaryosu ana sayfa, arama, kategori filtreleri ve sayfalama, ürün detay ve galeri, marka liste ve detay, mağaza ve kampanya, sepetten sipariş onayına misafir alışverişi, giriş/kayıt/şifre sıfırlama, hesap bölümleri, statik bilgi sayfaları ve 404/genel hatayı kapsar.
+- Mini sepet, mobil menü ve filtre, giriş penceresi, hızlı önizleme, bildirim ve adres ekleme/düzenleme pencereleri çalıştırıldı. Emülatörde geçici adres ekleme, düzenleme ve silme, ürün yorumundan giriş sonrası ürüne dönüş ve favoriye ekleme/çıkarma kontrol edildi.
+- Yerel gezinmede 158 bağlantı başarılı yanıt verdi. Ek katalog denetiminde 148 kategori adresi, 9 marka ve 261 ürün galerisi doğrulandı. Örnek veriler, görseller, Firebase yapılandırması ve demo dosyası değişmedi.
+- Sekiz katalog isteğinin boş ve hatalı yanıtları yerel üretim HTML’inde doğrulandı. Chrome ana sayfada bekleme ve yeniden denemeyi de sınadı. Node 24 ile sekiz otomatik test, TypeScript denetimi, Nuxt derlemesi ve statik üretim geçti.
