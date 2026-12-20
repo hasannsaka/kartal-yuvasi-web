@@ -90,6 +90,54 @@ async function verifyBrandStrip() {
   await go('/', '.hero-slider')
 }
 
+async function verifyHomeCatalogStates() {
+  const requests = new Map()
+  browser.on(({ method, params }) => {
+    if (method === 'Fetch.requestPaused') {
+      requests.set(new URL(params.request.url).pathname, params.requestId)
+    }
+  })
+
+  async function respond(endpoint, code, body) {
+    assert.ok(requests.has('/catalog-api/' + endpoint), endpoint + ' isteği bekleniyor')
+    await browser.call('Fetch.fulfillRequest', {
+      requestId: requests.get('/catalog-api/' + endpoint),
+      responseCode: code,
+      responseHeaders: [{ name: 'Content-Type', value: 'application/json' }],
+      body: Buffer.from(JSON.stringify(body)).toString('base64'),
+    })
+  }
+
+  for (const code of [200, 422]) {
+    await go('/kampanyalar', '.campaign-link')
+    requests.clear()
+    await browser.call('Fetch.enable', {
+      patterns: [{ urlPattern: '*/catalog-api/products?*' }, { urlPattern: '*/catalog-api/banners*' }],
+    })
+    try {
+      await click('.brand-logo')
+      await text('[aria-labelledby="newest-products-heading"] [aria-busy="true"]', 'Yeni ürünler yükleniyor')
+      await text('[aria-label="Kampanya görselleri"] [aria-busy="true"]', 'Kampanya görselleri yükleniyor')
+      await respond('banners', 200, { data: [] })
+      await text('[aria-label="Kampanya görselleri"] .empty-state', 'gösterilecek kampanya görseli yok')
+      if (code === 200) {
+        await respond('products', code, { data: [] })
+        await text('[aria-labelledby="newest-products-heading"] .empty-state', 'gösterilecek yeni ürün yok')
+      } else {
+        await respond('products', code, { message: 'Yerel test' })
+        await text('[aria-labelledby="newest-products-heading"] [role="alert"]', 'Yeni ürünler yüklenemedi')
+      }
+    } finally {
+      await browser.call('Fetch.disable')
+    }
+    if (code !== 200) {
+      await click('[aria-labelledby="newest-products-heading"] button')
+      await until(browser, '!document.querySelector("#newest-products-heading")')
+    }
+  }
+  console.log('Ana sayfa yükleme, boş sonuç, servis hatası ve yeniden deneme durumları geçti.')
+}
+
 try {
   for (const width of [390, 768, 1440, 1920]) {
     await browser.call('Emulation.setDeviceMetricsOverride', { width, height: 920, deviceScaleFactor: 1, mobile: width === 390 })
@@ -250,19 +298,41 @@ try {
     await text('h1', 'Favorilerim')
     await click('.account-navigation a[href="/hesabim/yorumlar"]')
     await text('h1', 'Yorumlarım')
-    console.log('Firebase giriş, kayıt ve sıfırlama formları, örnek sipariş, adres pencereleri, favoriler ve yorumlar görüntülendi.')
+    for (const [path, title] of [
+      ['iadeler', 'İadelerim'], ['kuponlar', 'Kuponlarım'], ['mesajlar', 'Mesajlarım'], ['sifre-degistir', 'Şifre değiştir'],
+    ]) {
+      await click('.account-navigation a[href="/hesabim/' + path + '"]')
+      await text('h1', title)
+    }
+    await fill('input[name="current-password"]', 'KartalDemo-2026')
+    await fill('input[name="new-password"]', 'Gecici-Demo-2026')
+    await fill('input[name="confirm-password"]', 'Gecici-Demo-2027')
+    await submit('.account-frame form')
+    await text('.account-frame [role="alert"]', 'aynı şekilde tekrar et')
+    console.log('Firebase hesap sayfaları, şifre formu doğrulaması, örnek sipariş ve adres pencereleri geçti.')
   }
-  for (const path of ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/destek']) {
+  for (const path of ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/gizlilik-politikasi', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/destek']) {
     await go(path, 'main h1')
   }
   const missing = await fetch(base + '/olmayan/proje/sayfasi')
   assert.equal(missing.status, 404)
+  for (const [legacyPath, newPath] of [
+    ['/u/addresses', '/hesabim/adresler'],
+    ['/u/messages', '/hesabim/mesajlar'],
+    ['/uyeliksiz-alisveris', '/c/delivery'],
+    ['/cerez-ve-gizlilik-politikasi', '/gizlilik-politikasi'],
+  ]) {
+    const response = await fetch(base + legacyPath, { redirect: 'manual' })
+    assert.equal(response.status, 302, legacyPath)
+    assert.equal(new URL(response.headers.get('location'), base).pathname, newPath, legacyPath)
+  }
   // Put a synthetic server failure into Nuxt’s error state in this isolated test tab.
   await evaluate(browser, 'document.querySelector("#__nuxt").__vue_app__.config.globalProperties.$nuxt.payload.error = { statusCode: 500, message: "Yerel test" }')
   await text('main h1', 'Bir sorun oluştu')
   await capture('19-genel-hata')
   await click('main button.market-button')
   await find('.hero-slider')
+  await verifyHomeCatalogStates()
   assert.deepEqual(issues, [], 'Tarayıcı hata ve hidrasyon kayıtları')
   console.log('Mobil, tablet, masaüstü, hızlı önizleme, arama → ürün → sepet → ödeme → sipariş, SSG sayfası ve 404 geçti.')
 } catch (error) {

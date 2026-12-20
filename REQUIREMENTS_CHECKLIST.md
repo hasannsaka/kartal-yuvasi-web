@@ -1,6 +1,6 @@
 # Teslim öncesi teknik kontrol
 
-Ödev belgesinin yedi sayfası ve son kontrol listesi Nuxt 3 teslim sürümüyle karşılaştırıldı. GitHub tabanı `a68d8a9` üzerinde 84 commit içeriyordu. Aşağıdaki kaynak envanteri güncel, önceki ayrıntılı taramalar ve son çalıştırma kanıtları ilgili satırlarda belirtilmiştir.
+Ödev belgesinin yedi sayfası ve son kontrol listesi Nuxt 3 teslim sürümüyle karşılaştırıldı. Güncel hedef sayfa ve pencere envanteri [kapsam denetiminde](docs/KAPSAM-DENETIMI.md). Aşağıdaki sürüm numaraları ve komut sonuçları önceki teslim denetiminin kaydıdır.
 
 ## PDF Bölüm 1–6
 
@@ -34,7 +34,7 @@
 |---|---|
 | AI şeffaflığı | AGENTS.md teknoloji ve katman, isimlendirme, strict TS ve yasakları tanımlar. AI-LOG.md en az 10 anlamlı istem, araç ve doğrulama kaydı içerir. Günlükte doğrulama ve düzeltme adımları yer alır. |
 | Teslim belgeleri | README, örnek ortam dosyası, örnek JSON ve bir sayfalık kısa rapor mevcut. Demo 4:45, sessiz 1920×1080 MP4. Canlı mağaza ve güncel Nuxt projesi yedi ekranda yan yana gösterilir. Simüle alışveriş akışı yerel projede tam ekran kaydedildi. [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md). |
-| Git ve erişim | Teslim dalı 84 commitlik tabanı ve devamındaki bağımlılık yamasını içerir. 50 commit alt sınırı karşılanıyor. [GitHub teslim dalı](https://github.com/hasannsaka/kartal-yuvasi-web/tree/main). Öğretim üyesinin GitHub yetkisi doğrulanmadı. |
+| Git ve erişim | Teslim dalı 50 commit alt sınırını karşılıyor. Kimlik doğrulanmış Git sorgusu [GitHub teslim dalına](https://github.com/hasannsaka/kartal-atolye-web-yeni/tree/main) erişti. Kimlik bilgisi kullanılmayan sorgu yetki istedi. Öğretim üyesinin GitHub hesabının erişimi ayrıca doğrulanmalı. |
 | Öğretim üyesi ve savunma | Site onayı ve sözlü savunma repodan doğrulanamıyor. PDF’nin rubriği uygulandı; önerilen takvim ve isteğe bağlı bonuslar zorunlu teknik koşul olarak sayılmadı. |
 
 ## Çalıştırılan komutlar
@@ -58,6 +58,16 @@
 | Konu | Durum |
 |---|---|
 | Hedef site onayı, GitHub teslim erişimi ve savunma | Öğretim üyesi ve öğrenci tarafından doğrulanacak. |
-| Hedefin tüm güncel arayüzleri ve demo kanıtı | Tam eşleşme kanıtı yok. Güncel video canlı ana sayfa karşılaştırmasını ve çekirdek alışveriş akışını gösteriyor. |
-| Veri durumları | Tüm veri çeken ekranların ayrı yükleme/hata/boş durumları tek tek çalıştırılmadı. |
+| Hedefin tüm güncel arayüzleri ve demo kanıtı | Kamuya açık işlevler ve yerel karşılıklar [envanterde](docs/KAPSAM-DENETIMI.md). Kimlik gerektiren canlı hesap içerikleri ve Seremoni alt alanının iç sayfaları doğrulanamadı. Video ana ekranları ve çekirdek alışveriş akışını gösteriyor. |
+| Veri durumları | Ana sayfanın ürün ve banner isteklerinde yükleme, boş, hata ve yeniden deneme durumları var. Diğer veri ekranlarında bütün durumların ayrı ayrı tarayıcıdan çalıştırılması tamamlanmadı. |
 | Bağımlılık bildirimleri | Üretim ağacında 1 yüksek ve 10 orta bildirim açık. Yüksek `tar` bulgusunun yaması mevcut tüketicinin akış API’sini değiştiren ana sürümde. |
+
+## Kapsam düzeltmelerinin doğrulanması
+
+| Denetim | Sonuç |
+|---|---|
+| Node 24 ile `npm test` ve `npm run typecheck` | 8 test geçti. TypeScript denetimi çıkış 0. |
+| Nuxt üretim derlemesi ve statik üretim | `build` ve `generate` geçti. Statik üretimde 20 sayfa ve veri rotası, bunların içinde sekiz bilgi sayfası. Vite paket boyutu ve Nitro önbellek çözümleme uyarıları görüldü. |
+| Üretim sunucusunda yerel HTTP | Ana sayfa ilk HTML, gizlilik politikası, 11 yönlendirme ve bilinmeyen ürün için HTTP 404 geçti. |
+| Chrome | 390, 768, 1440 ve 1920 px, alışveriş akışı, hesap ekranları ve adres pencereleri geçti. Ana sayfa loading, boş yanıt, hata ve tekrar deneme senaryoları geçti. Hidrasyon ve konsol hatası kaydedilmedi. |
+| Firebase emülatörü | Örnek hesap/sipariş, kullanıcı izolasyonu ve geçici bir kullanıcıyla yeniden kimlik doğrulama ve şifre değiştirme geçti. |

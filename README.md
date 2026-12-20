@@ -6,7 +6,7 @@ Proje, Kartal Yuvası alışveriş akışını temel alır ve kategoriye göre g
 
 ## Öğretim üyesinin bilgisayarında çalıştırma
 
-Teslim edilen Git sürümünü klonlayın veya teslim arşivini açın. Proje kökünde Node.js **24 LTS** kullanın. Node.js 22 kullanılıyorsa en az 22.22 gerekir. Windows PowerShell’de gerekirse komutlarda `npm` yerine `npm.cmd` yazın.
+[GitHub teslim deposunun `main` dalını](https://github.com/hasannsaka/kartal-atolye-web-yeni/tree/main) klonlayın veya teslim arşivini açın. Depoya erişim için yetkili bir GitHub hesabı gerekir. Proje kökünde Node.js **24 LTS** kullanın. Node.js 22 kullanılıyorsa en az 22.22 gerekir. Windows PowerShell’de gerekirse komutlarda `npm` yerine `npm.cmd` yazın.
 
 ```sh
 npm ci
@@ -38,9 +38,9 @@ Teslim projesi `kartal-yuvasi-ders`, planı **Spark**, Firestore bölgesi **euro
 |---|---|---|
 | SSR | `/`, `/arama`, `/:category/:section?/:item?`, `/urunler/:slug`, `/markalar`, `/markalar/:slug`, `/kampanyalar`, `/satis-noktalarimiz` | Katalog ve mağaza içeriği ilk HTML'de bulunur. Fiyat ve arama sonuçları istek sırasında yüklenir. |
 | SSR | `/hediye-karti`, `/seremoni`, `/seremoni/iletisim`, `/siparis-takip`, diğer tanınan bilgi makaleleri, 404 | Açıklamaları doğrudan açılabilir ve paylaşılabilir kılar. Tarayıcıya bağlı etkileşimler hidrasyondan sonra çalışır. |
-| SSG | `/hakkimizda`, `/sikca-sorulan-sorular`, `/iletisim`, `/cerez-aydinlatma-metni`, `/iptal-ve-iade-kosullari`, `/uyelik-sozlesmesi`, `/destek` | Seyrek değişen yardım içeriği statik HTML olarak hazırlanır. |
+| SSG | `/hakkimizda`, `/sikca-sorulan-sorular`, `/iletisim`, `/gizlilik-politikasi`, `/cerez-aydinlatma-metni`, `/iptal-ve-iade-kosullari`, `/uyelik-sozlesmesi`, `/destek` | Seyrek değişen yardım içeriği statik HTML olarak hazırlanır. |
 | CSR | `/c/cart-summary`, `/c/delivery`, `/c/payment`, `/c/order-summary`, `/giris`, `/kayit`, `/sifremi-unuttum` | Sepet ve kimlik akışları tarayıcı oturumuna bağlıdır. |
-| CSR | `/hesabim`, `/hesabim/profil`, `/hesabim/adresler`, `/hesabim/favoriler`, `/hesabim/siparisler`, `/hesabim/siparisler/:id`, `/hesabim/yorumlar` | Hesap verileri Firebase kimliğiyle istemcide alınır. |
+| CSR | `/hesabim`, `/hesabim/profil`, `/hesabim/adresler`, `/hesabim/favoriler`, `/hesabim/siparisler`, `/hesabim/siparisler/:id`, `/hesabim/yorumlar`, `/hesabim/iadeler`, `/hesabim/kuponlar`, `/hesabim/mesajlar`, `/hesabim/sifre-degistir` | Hesap verileri Firebase kimliğiyle istemcide alınır. |
 
 Kategori örnekleri `/erkek/mac-urunleri/forma`, `/kadin`, `/cocuk`, `/bebek`, `/aksesuar`, `/futbol`, `/indirim` ve `/retro-koleksiyon`. Ek bilgi makalelerinin adresleri `src/data/serviceNavigation.ts` içindeki `articleSlugs` listesindedir.
 
@@ -73,4 +73,4 @@ Katalog senaryoları ve statik ana sayfanın katalog verisiyle üretilmesi için
 
 [Son teknik kontrol](REQUIREMENTS_CHECKLIST.md) · [Önceki teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) · [148 adres ve marka sayımı](docs/KATALOG-TESLIM-SAYIMI.md) · [İlerleme](PROJECT_PROGRESS.md) · [Yapay zekâ günlüğü](AI-LOG.md)
 
-Bilinen teslim sınırları, hedef sitenin tüm güncel ekranlarıyla görsel eşdeğerlik ve tüm veri ekranlarında her durumun ayrı ayrı tarayıcıda doğrulanmasıdır. Teknik kanıtlar ve kalan bağımlılık bildirimleri [teslim kontrol listesinde](REQUIREMENTS_CHECKLIST.md) yer alır.
+Hedef mağazanın gözlemlenebilen sayfa ve pencereleri, yerel karşılıkları ve doğrulama sınırları [kapsam denetiminde](docs/KAPSAM-DENETIMI.md) yer alır. Ana sayfa ürün ve banner isteklerinin yükleme, boş sonuç, hata ve yeniden deneme durumları vardır. Teknik kanıtlar ve kalan bağımlılık bildirimleri [teslim kontrol listesinde](REQUIREMENTS_CHECKLIST.md) yer alır.

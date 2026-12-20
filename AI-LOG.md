@@ -62,3 +62,7 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 ## Son GitHub teslim kontrolü
 
 İstem, PDF gereksinimlerini son kez doğrulamayı ve güncel teslimi GitHub’a göndermeyi istedi. Codex yedi sayfayı kaynak envanteriyle karşılaştırdı. GitHub klonunda temiz kurulum, sekiz test, typecheck, generate, build, Chrome alışveriş senaryosu ve canlı Firebase testi geçti. Chrome’da geciktirilen arama, HTTP 503 ve boş sonuç ayrı ayrı sınandı. Kontrol listesi bu kanıtlarla güncellendi. Hedef sitenin tüm ekranları için görsel eşdeğerlik ve öğretim üyesi erişimi doğrulanamadı.
+
+## Kapsam ve ana sayfa durumları
+
+Codex, görünür mağaza bağlantılarını, giriş penceresini ve boş mini sepeti inceleyip yerel karşılıkları dokümana işledi. Ana sayfanın ürün ve banner isteklerinde bekleme, boş sonuç ve hata ayrıldı. İlk HTTP denetimi, eski bir adresin beklenen yönlendirmeyi döndürmediğini gösterdi. Hesap ve servis adresleri Nuxt rota kurallarına alındı ve hedefleri yerel üretim sunucusunda sınandı. Chrome’da boş ve hatalı API yanıtlarıyla ana sayfa davranışı, Firebase emülatöründe geçici bir hesapla şifre değişimi kontrol edildi. GitHub teslim adresi yerel `origin` ve kimlik doğrulanmış `git ls-remote` sonucu ile eşleştirildi.
