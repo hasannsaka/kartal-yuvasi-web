@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import { formatPrice as price } from '../../data/money'
-defineProps<{ totalPrice: number; campaignDiscount: number; finalPrice: number }>()
+defineProps<{ totalPrice: number; campaignDiscount: number; couponDiscount: number; finalPrice: number }>()
 </script>
 
 <template>
   <dl class="totals">
     <div class="price-row"><dt>Ara Tutar</dt><dd>{{ price(totalPrice) }}</dd></div>
     <div v-if="campaignDiscount > 0" class="price-row discount"><dt>Kampanya</dt><dd>−{{ price(campaignDiscount) }}</dd></div>
+    <div v-if="couponDiscount > 0" class="price-row discount"><dt>Kupon</dt><dd>−{{ price(couponDiscount) }}</dd></div>
     <div class="price-row total"><dt>Toplam</dt><dd>{{ price(finalPrice) }}</dd></div>
   </dl>
 </template>

@@ -31,7 +31,7 @@ export interface CartItem {
   basePrice?: number; printFee?: number; oldPrice?: number; printMode?: string
   id: string; name: string; price: number; quantity: number; productId?: string; slug?: string; image?: string
   size?: string; code?: string; jerseyType?: string; giftWrap?: boolean; giftWrapPrice?: number; giftCard?: boolean; recipientName?: string
-  recipientEmail?: string; message?: string; gender?: JerseyAudience; jerseyVariantId?: string; printName?: string
+  recipientEmail?: string; message?: string; giftDelivery?: GiftCardDelivery; gender?: JerseyAudience; jerseyVariantId?: string; printName?: string
   printNumber?: string; printType?: string; league?: string; variant?: string; personalization?: string
 }
 export interface CatalogFilters {
@@ -48,8 +48,19 @@ export interface StoreLocation {
 }
 export interface Address { id: string; label: string; name: string; city: string; district: string; line: string; postalCode: string }
 export interface UserProfile { name: string; email: string }
+export interface GiftCardDelivery {
+  sender: string; recipient: string; email: string; date: string; note: string
+}
+export interface ReturnRequest {
+  id: string; reason: string; createdAt: number; status: 'requested' | 'cancelled'
+}
+export interface SupportMessage {
+  id: string; subject: string; body: string; createdAt: number; read: boolean
+}
+export interface OrderCoupon { code: string; discount: number }
 export interface Order {
-  id: string; createdAt: number; total: number; items: CartItem[]; address: Address; shipping: string; status: 'confirmed'
+  id: string; createdAt: number; total: number; items: CartItem[]; address?: Address
+  shipping: 'standard' | 'express' | 'digital'; status: 'confirmed'; coupon?: OrderCoupon
 }
 export interface Review {
   id: string; uid: string; productSlug: string; author: string; text: string; rating: number; createdAt: number

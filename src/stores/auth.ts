@@ -5,9 +5,10 @@ import {
   sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updatePassword, updateProfile, type Auth,
 } from 'firebase/auth'
 import {
-  collection, deleteDoc, doc, getDoc, getDocs, query, setDoc, where, writeBatch, type Firestore,
+  collection, deleteDoc, doc, getDoc, getDocs, query, setDoc, updateDoc, where, writeBatch, type Firestore,
 } from 'firebase/firestore'
-import type { Address, CartItem, Order, Review, UserProfile } from '../../types/commerce'
+import type { Address, CartItem, Order, ReturnRequest, Review, SupportMessage, UserProfile } from '../../types/commerce'
+import { demoCoupon } from '../data/coupons'
 import type { useCartStore } from './cart'
 import type { useFavoritesStore } from './favorites'
 import type { useUiStore } from './ui'
@@ -44,6 +45,7 @@ export const useAuthStore = defineStore('auth', () => {
     let activeUid = ''
     let guestItems: CartItem[] = []
     let guestBag = false
+    let guestCoupon = ''
     let guestFavorites: string[] = []
     function queue(operation: () => Promise<unknown>) {
       pendingWrites = pendingWrites.then(operation).catch(() => ui.announce('Hesap değişiklikleri eşitlenemedi.'))
@@ -51,7 +53,10 @@ export const useAuthStore = defineStore('auth', () => {
     cart.$subscribe((_mutation, state) => {
       if (!activeUid || !synchronized) return
       const reference = doc(firestore, 'carts', activeUid)
-      const data = JSON.parse(JSON.stringify({ items: state.items, bagRequested: state.bagRequested })) as { items: CartItem[]; bagRequested: boolean }
+      const data = JSON.parse(JSON.stringify({
+        items: state.items, bagRequested: state.bagRequested,
+        ...(state.couponCode ? { couponCode: state.couponCode } : {}),
+      })) as { items: CartItem[]; bagRequested: boolean; couponCode?: string }
       queue(() => setDoc(reference, data))
     }, { detached: true, flush: 'sync' })
     favorites.$subscribe((_mutation, state) => {
@@ -73,7 +78,7 @@ export const useAuthStore = defineStore('auth', () => {
         try {
           if (!user) {
             if (wasSignedIn) {
-              cart.$patch({ items: guestItems, bagRequested: guestBag })
+              cart.$patch({ items: guestItems, bagRequested: guestBag, couponCode: guestCoupon })
               favorites.codes = guestFavorites
             }
             return
@@ -81,6 +86,7 @@ export const useAuthStore = defineStore('auth', () => {
           if (!wasSignedIn) {
             guestItems = cart.readGuestItems()
             guestBag = cart.readGuestBag()
+            guestCoupon = cart.readGuestCoupon()
             guestFavorites = favorites.readGuestFavorites()
           }
           const [savedProfile, savedCart, savedFavorites] = await Promise.all([
@@ -90,14 +96,19 @@ export const useAuthStore = defineStore('auth', () => {
           ])
           if (epoch !== sessionEpoch) return
           if (savedProfile.exists()) profile.value = savedProfile.data() as UserProfile
-          const saved = savedCart.data() as { items?: CartItem[]; bagRequested?: boolean } | undefined
+          const saved = savedCart.data() as { items?: CartItem[]; bagRequested?: boolean; couponCode?: string } | undefined
           const savedCodes = savedFavorites.data()?.codes as string[] | undefined
           const newItems = new Map([...(saved?.items ?? []), ...guestItems].map(line => [line.id, line]))
           synchronized = true
-          cart.$patch({ items: [...newItems.values()].slice(0, 100), bagRequested: Boolean(saved?.bagRequested || guestBag) })
+          cart.$patch({
+            items: [...newItems.values()].slice(0, 100),
+            bagRequested: Boolean(saved?.bagRequested || guestBag),
+            couponCode: guestCoupon || (saved?.couponCode === demoCoupon.code ? demoCoupon.code : ''),
+          })
           favorites.codes = [...new Set([...(savedCodes ?? []), ...guestFavorites])].slice(0, 300)
           guestItems = []
           guestBag = false
+          guestCoupon = ''
           guestFavorites = []
           cart.clearGuest()
           favorites.clearGuest()
@@ -195,6 +206,34 @@ export const useAuthStore = defineStore('auth', () => {
     batch.set(doc(db, 'carts', uid), { items: [], bagRequested: false })
     await batch.commit()
   }
+  async function returnRequests() {
+    const { db, uid } = userData()
+    return (await getDocs(collection(db, 'users', uid, 'returns'))).docs
+      .map(row => row.data() as ReturnRequest).sort((a, b) => b.createdAt - a.createdAt)
+  }
+  function requestReturn(orderId: string, reason: string) {
+    const { db, uid } = userData()
+    const request: ReturnRequest = { id: orderId, reason, createdAt: Date.now(), status: 'requested' }
+    return setDoc(doc(db, 'users', uid, 'returns', orderId), request)
+  }
+  function cancelReturn(orderId: string) {
+    const { db, uid } = userData()
+    return updateDoc(doc(db, 'users', uid, 'returns', orderId), { status: 'cancelled' })
+  }
+  async function messages() {
+    const { db, uid } = userData()
+    return (await getDocs(collection(db, 'users', uid, 'messages'))).docs
+      .map(row => row.data() as SupportMessage).sort((a, b) => b.createdAt - a.createdAt)
+  }
+  function sendMessage(id: string, subject: string, body: string) {
+    const { db, uid } = userData()
+    const message: SupportMessage = { id, subject, body, createdAt: Date.now(), read: false }
+    return setDoc(doc(db, 'users', uid, 'messages', id), message)
+  }
+  function markMessageRead(id: string) {
+    const { db, uid } = userData()
+    return updateDoc(doc(db, 'users', uid, 'messages', id), { read: true })
+  }
   async function reviews(productSlug?: string) {
     const { db } = services()
     const source = collection(db, 'reviews')
@@ -213,5 +252,6 @@ export const useAuthStore = defineStore('auth', () => {
   }
 
   return { available, ready, uid, profile, sessionLoadError, connect, whenReady, register, login, logout, resetPassword, changePassword,
-    saveProfile, addresses, saveAddress, removeAddress, orders, order, saveOrder, reviews, saveReview, removeReview }
+    saveProfile, addresses, saveAddress, removeAddress, orders, order, saveOrder, returnRequests, requestReturn, cancelReturn,
+    messages, sendMessage, markMessageRead, reviews, saveReview, removeReview }
 })

@@ -6,6 +6,7 @@ import BaseIcon from '../atoms/BaseIcon.vue'
 import CartProductLink from './CartProductLink.vue'
 import CartItemExtras from '../molecules/CartItemExtras.vue'
 import GiftPackageDialog from '../molecules/GiftPackageDialog.vue'
+import GiftDeliveryDetails from '../molecules/GiftDeliveryDetails.vue'
 import { getCartPriceParts, getGiftPackageTotal, giftPackage } from '../../data/cartPricing'
 import { formatPrice } from '../../data/money'
 import {
@@ -71,6 +72,7 @@ function confirmRemove() {
     <div class="details">
 
       <CartProductLink :item="item" />
+      <GiftDeliveryDetails v-if="item.giftDelivery" :delivery="item.giftDelivery" />
 
       <p v-if="item.size">
         Beden: {{ item.size }}

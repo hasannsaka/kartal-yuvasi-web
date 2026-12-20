@@ -1,4 +1,5 @@
 import { defineStore } from 'pinia'
+import { computed, ref } from 'vue'
 import type { Address, Order } from '../../types/commerce'
 
 export const useCheckoutStore = defineStore('checkout', () => {

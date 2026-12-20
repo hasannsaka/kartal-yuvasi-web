@@ -15,9 +15,10 @@ service cloud.firestore {
     match /carts/{uid} {
       allow read, delete: if owns(uid);
       allow create, update: if owns(uid)
-        && request.resource.data.keys().hasOnly(['items', 'bagRequested'])
+        && request.resource.data.keys().hasOnly(['items', 'bagRequested', 'couponCode'])
         && request.resource.data.items is list && request.resource.data.items.size() <= 100
-        && request.resource.data.bagRequested is bool;
+        && request.resource.data.bagRequested is bool
+        && request.resource.data.get('couponCode', '') in ['', 'ATOLYE10'];
     }
 
     match /favorites/{uid} {
@@ -38,12 +39,41 @@ service cloud.firestore {
     match /users/{uid}/orders/{id} {
       allow read: if owns(uid);
       allow create: if owns(uid) && request.resource.data.id == id
-        && request.resource.data.keys().hasOnly(['id', 'address', 'items', 'shipping', 'total', 'status', 'createdAt'])
-        && request.resource.data.address is map && request.resource.data.items is list
+        && request.resource.data.keys().hasOnly(['id', 'address', 'items', 'shipping', 'total', 'status', 'createdAt', 'coupon'])
+        && request.resource.data.items is list
         && request.resource.data.items.size() > 0 && request.resource.data.items.size() <= 100
         && request.resource.data.total is number && request.resource.data.total >= 0
         && request.resource.data.createdAt is int && request.resource.data.status == 'confirmed'
-        && request.resource.data.shipping in ['standard', 'express'];
+        && ((request.resource.data.shipping in ['standard', 'express'] && request.resource.data.address is map)
+          || (request.resource.data.shipping == 'digital' && !('address' in request.resource.data)))
+        && (!('coupon' in request.resource.data) || (
+          request.resource.data.coupon is map
+          && request.resource.data.coupon.keys().hasOnly(['code', 'discount'])
+          && request.resource.data.coupon.code == 'ATOLYE10'
+          && request.resource.data.coupon.discount is number && request.resource.data.coupon.discount > 0));
+    }
+
+    match /users/{uid}/returns/{id} {
+      allow read: if owns(uid);
+      allow create: if owns(uid)
+        && get(/databases/$(database)/documents/users/$(uid)/orders/$(id)).data.shipping in ['standard', 'express']
+        && request.resource.data.keys().hasOnly(['id', 'reason', 'createdAt', 'status'])
+        && request.resource.data.id == id && text(request.resource.data.reason, 600)
+        && request.resource.data.createdAt is int && request.resource.data.status == 'requested';
+      allow update: if owns(uid) && resource.data.status == 'requested'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status == 'cancelled';
+    }
+
+    match /users/{uid}/messages/{id} {
+      allow read: if owns(uid);
+      allow create: if owns(uid)
+        && request.resource.data.keys().hasOnly(['id', 'subject', 'body', 'createdAt', 'read'])
+        && request.resource.data.id == id && text(request.resource.data.subject, 100)
+        && text(request.resource.data.body, 1000) && request.resource.data.createdAt is int
+        && request.resource.data.read == false;
+      allow update: if owns(uid) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read'])
+        && request.resource.data.read == true;
     }
 
     match /reviews/{id} {

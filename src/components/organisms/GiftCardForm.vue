@@ -1,18 +1,13 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
-import ServiceSelect from '../components/molecules/ServiceSelect.vue'
-import GiftCardArtwork from '../components/molecules/GiftCardArtwork.vue'
-import { giftCardArtwork } from '../data/giftCardArtwork'
-import MainTemplate from '../components/templates/MainTemplate.vue'
-import { demoGiftAmounts } from '../data/serviceScenarios'
-import { formatPrice } from '../data/money'
-import { informationLink } from '../data/serviceNavigation'
-import { useCartStore } from '../stores/cart'
+import { computed, onMounted, ref } from 'vue'
+import { validEmail } from '~/composables/useFormValidation'
+import GiftCardArtwork from '../molecules/GiftCardArtwork.vue'
+import { giftCardArtwork } from '../../data/giftCardArtwork'
+import { demoGiftAmounts } from '../../data/serviceScenarios'
+import { formatPrice } from '../../data/money'
+import { informationLink } from '../../data/serviceNavigation'
+import { useCartStore } from '../../stores/cart'
 
-const recipientOptions = [
-  { id: 'self', name: 'Kendim için' },
-  { id: 'sample', name: 'Örnek taraftara' }
-]
 const cart = useCartStore()
 const amount = ref('')
 const sender = ref('')
@@ -20,34 +15,58 @@ const recipient = ref('')
 const email = ref('')
 const delivery = ref('')
 const note = ref('')
-const senderOptions = [{ id: 'fan', name: 'Örnek taraftar' }, { id: 'club', name: 'Örnek taraftar grubu' }]
-const emailOptions = [{ id: 'fan', name: 'taraftar@example.invalid' }, { id: 'guest', name: 'misafir@example.invalid' }]
-const deliveryOptions = [{ id: 'instant', name: '20.12.2026 · Örnek tarih' }, { id: 'later', name: '24.12.2026 · Örnek tarih' }]
-const notes = [{ id: 'none', name: 'Not ekleme' }, { id: 'support', name: 'İyi ki varsın, Kartal!' }]
 const added = ref(false)
-const label = computed(() => demoGiftAmounts.find(option => option.id === amount.value)?.name)
+const error = ref('')
+const minimumDate = ref('')
+const selectedAmount = computed(() => demoGiftAmounts.find(option => option.id === amount.value))
+
+function today() {
+  const date = new Date()
+  const month = String(date.getMonth() + 1).padStart(2, '0')
+  const day = String(date.getDate()).padStart(2, '0')
+  return `${date.getFullYear()}-${month}-${day}`
+}
+
+onMounted(() => { minimumDate.value = today() })
 
 function resetConfirmation() {
   added.value = false
+  error.value = ''
 }
 
 function addDemoCard() {
-  if (!label.value || added.value) return
-  cart.addItem({ id: 'demo-gift-' + amount.value, name: 'Hediye Kartı · ' + label.value, price: Number(amount.value), giftCard: true })
+  if (added.value) return
+  if (!selectedAmount.value) { error.value = 'Hediye kartı tutarını seçin.'; return }
+  if (!sender.value || !recipient.value || !validEmail(email.value)) {
+    error.value = 'Göndereni, alıcıyı ve geçerli bir e-posta adresini girin.'
+    return
+  }
+  if (!delivery.value || delivery.value < today()) {
+    error.value = 'Gönderim tarihi bugün veya daha sonrası olmalı.'
+    return
+  }
+  if (cart.items.length >= 100) { error.value = 'Sepet dolu. Yeni kart eklemek için bir ürün kaldırın.'; return }
+  cart.addItem({
+    id: 'demo-gift-' + amount.value,
+    name: 'Hediye Kartı · ' + selectedAmount.value.name,
+    image: giftCardArtwork.card.src,
+    price: Number(amount.value),
+    giftCard: true,
+    giftDelivery: { sender: sender.value, recipient: recipient.value, email: email.value, date: delivery.value, note: note.value },
+  })
   added.value = true
 }
 </script>
 
 <template>
-  <MainTemplate compact>
     <section class="gift-demo">
       <div class="gift-content">
         <div class="gift-intro">
           <h1>Kartal Atölye Hediye Kartı</h1>
           <p>Kendin veya sevdiklerin için bir tutar seç ve Kartal Atölye hediye kartını sepetine ekle.</p>
-          <GiftCardArtwork :card="giftCardArtwork.card" :logo="giftCardArtwork.logo" :amount="label ? formatPrice(Number(amount)) : ''" />
+          <GiftCardArtwork :card="giftCardArtwork.card" :logo="giftCardArtwork.logo" :amount="selectedAmount ? formatPrice(Number(amount)) : ''" />
         </div>
-        <form class="gift-form" aria-describedby="gift-demo-description" @submit.prevent="addDemoCard">
+        <form class="gift-form" aria-describedby="gift-demo-description" novalidate @input="resetConfirmation" @submit.prevent="addDemoCard">
           <fieldset class="gift-amounts">
             <legend>Hediye kartını hazırlamak için aşağıdaki tutarlardan birini seç:</legend>
             <div class="gift-amount-options">
@@ -57,22 +76,21 @@ function addDemoCard() {
           </fieldset>
           <p id="gift-demo-description" class="gift-demo-description">Kart tutarını seçip tasarımı önizleyin.</p>
           <div class="gift-fields">
-            <ServiceSelect v-model="sender" label="Hediye eden" placeholder="" :options="senderOptions" required @update:model-value="resetConfirmation" />
-            <ServiceSelect v-model="recipient" class="gift-recipient" label="Hediye edilecek kişi" placeholder="" :options="recipientOptions" required @update:model-value="resetConfirmation" />
-            <ServiceSelect v-model="email" class="gift-email" label="Hediye edilecek kişinin email adresi" placeholder="" :options="emailOptions" required @update:model-value="resetConfirmation" />
-            <ServiceSelect v-model="delivery" class="gift-delivery" label="Email gönderim tarihi" placeholder="gg.aa.yyyy" :options="deliveryOptions" required @update:model-value="resetConfirmation" />
-            <ServiceSelect v-model="note" class="gift-note" label="Mesaj" placeholder="" :options="notes" required @update:model-value="resetConfirmation" />
+            <label>Hediye eden <input v-model.trim="sender" name="gift-sender" maxlength="80" required></label>
+            <label>Hediye edilecek kişi <input v-model.trim="recipient" name="gift-recipient" maxlength="80" required></label>
+            <label>Alıcının e-posta adresi <input v-model.trim="email" name="gift-email" type="email" maxlength="254" required></label>
+            <label>E-posta gönderim tarihi <input v-model="delivery" name="gift-date" type="date" :min="minimumDate" required></label>
+            <label class="gift-note">Mesaj (isteğe bağlı) <textarea v-model.trim="note" name="gift-note" maxlength="300" rows="3" /></label>
           </div>
           <div class="gift-notices">
-            <p class="gift-privacy">Önizleme için örnek gönderen, alıcı ve gönderim tarihi seçin.</p>
-            <p class="gift-terms">Sepete örnek kart ve tutarı eklenir. Form bilgileri kaydedilmez. <RouterLink :to="informationLink('gift-card-aydinlatma-metni')">Hediye kartı bilgileri</RouterLink>.</p>
+            <p class="gift-terms">Demo teslimat bilgileri sepet ve siparişte görünür. E-posta gönderimi simüle edilir. <RouterLink :to="informationLink('gift-card-aydinlatma-metni')">Hediye kartı bilgileri</RouterLink>.</p>
           </div>
-          <button class="gift-primary" type="submit" :disabled="!label || added">SEPETE EKLE</button>
+          <button class="gift-primary" type="submit" :disabled="added">SEPETE EKLE</button>
+          <p v-if="error" class="gift-confirmation" role="alert">{{ error }}</p>
           <p v-if="added" class="gift-confirmation" role="status">Örnek kart sepete eklendi. <RouterLink :to="{ name: 'cart' }">Sepet özetini aç</RouterLink></p>
         </form>
       </div>
     </section>
-  </MainTemplate>
 </template>
 
 <style scoped>
@@ -99,19 +117,10 @@ function addDemoCard() {
 .gift-demo-description { margin: 8px 0 0; color: #c94b4b; font-size: 14px; line-height: 19px; }
 .gift-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 30px; }
 .gift-note { grid-column: 1 / -1; margin-top: -6px; }
-.gift-fields :deep(.service-select) { position: relative; gap: 4px; }
-.gift-fields :deep(.service-select > span) { color: #777; font-size: 13px; font-weight: 400; line-height: 24px; text-transform: uppercase; }
-.gift-fields :deep(.service-select > span)::before { content: '*'; color: #e46868; margin-inline-end: 4px; }
-.gift-fields :deep(select) { appearance: none; height: 44px; border-radius: 0; padding-inline: 16px; color: #000; font-size: 15px; line-height: 16px; cursor: pointer; }
-.gift-delivery :deep(select) { padding-inline-end: 40px; }
-.gift-delivery::after {
-  content: ''; position: absolute; inset: auto 14px 15px auto; width: 14px; height: 14px;
-  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23171717' stroke-width='1.4'%3E%3Crect x='2' y='3.5' width='12' height='10' rx='1'/%3E%3Cpath d='M2 6.5h12M5 2v3m6-3v3'/%3E%3C/svg%3E");
-  pointer-events: none;
-}
-.gift-fields :deep(select:focus-visible) { outline: 2px solid #e0adad; outline-offset: 2px; }
+.gift-fields label { display: grid; min-width: 0; gap: 4px; color: #bdbdbd; font-size: 13px; line-height: 24px; text-transform: uppercase; }
+.gift-fields :is(input, textarea) { width: 100%; min-width: 0; min-height: 44px; padding: 8px 12px; border: 1px solid white; border-radius: 0; background: white; color: black; font: inherit; font-size: 15px; }
+.gift-fields :is(input, textarea):focus-visible { outline: 2px solid #e0adad; outline-offset: 2px; }
 .gift-notices { display: grid; gap: 16px; margin: -6px 0 32px; }
-.gift-privacy { margin: 0; color: #858585; font-size: 13px; line-height: 19px; }
 .gift-terms { margin: 0; color: #fff; font-size: 15px; line-height: 19.5px; }
 .gift-terms::before { content: '* '; color: #e46868; }
 .gift-primary { justify-self: center; width: min(100%, 325px); min-height: 44px; padding: 6px 14px; border: 1px solid white; background: white; color: #000; font-size: 18px; line-height: 28px; font-weight: var(--font-weight-bold); }

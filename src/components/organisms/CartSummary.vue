@@ -7,12 +7,22 @@ const cart = useCartStore()
 const showCoupon = ref(false)
 const coupon = ref('')
 const couponMessage = ref('')
+
+function applyCoupon() {
+  couponMessage.value = cart.applyCoupon(coupon.value)
+  if (!couponMessage.value) coupon.value = ''
+}
+
+function removeCoupon() {
+  cart.couponCode = ''
+  couponMessage.value = ''
+}
 </script>
 
 <template>
   <aside class="summary">
 
-    <CartTotals :total-price="cart.totalPrice" :campaign-discount="cart.campaignDiscount" :final-price="cart.finalPrice" />
+    <CartTotals :total-price="cart.totalPrice" :campaign-discount="cart.campaignDiscount" :coupon-discount="cart.couponDiscount" :final-price="cart.finalPrice" />
     <RouterLink class="confirm" :to="{ name: 'checkout-delivery' }">SEPETİ ONAYLA</RouterLink>
 
     <div class="coupon">
@@ -25,25 +35,29 @@ const couponMessage = ref('')
         <span>{{ showCoupon ? '−' : '+' }}</span>
       </button>
 
-      <div v-if="showCoupon" class="coupon-input">
+      <p v-if="cart.couponDiscount" role="status">{{ cart.couponCode }} uygulandı.</p>
+      <button v-if="cart.couponCode" type="button" @click="removeCoupon">Kuponu kaldır</button>
+      <form v-if="showCoupon" class="coupon-input" @submit.prevent="applyCoupon">
 
         <input
           v-model="coupon"
+          aria-label="İndirim kodu"
           placeholder="İndirim kodunuz"
+          maxlength="20"
+          @input="couponMessage = ''"
         />
 
         <button
           :disabled="!coupon.trim()"
-          @click="couponMessage = 'Bu indirim kodu bulunamadı.'"
         >
           Uygula
         </button>
 
-        <p v-if="couponMessage">
+        <p v-if="couponMessage" role="alert">
           {{ couponMessage }}
         </p>
 
-      </div>
+      </form>
 
     </div>
 

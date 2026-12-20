@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useAuthStore } from '~/src/stores/auth'
 import { formatPrice } from '~/src/data/money'
+import GiftDeliveryDetails from '~/src/components/molecules/GiftDeliveryDetails.vue'
 import type { Order } from '~/types/commerce'
 definePageMeta({ layout: 'account', middleware: 'auth' })
 useSeoMeta({ title: 'Sipariş detayı', robots: 'noindex' })
@@ -20,11 +21,15 @@ watch(() => route.params.id, () => { void refresh() })
       <article v-else class="market-panel">
         <h2>Onaylandı</h2>
         <p>{{ order.id }}</p>
-        <p>{{ order.address.line }} · {{ order.address.district }} / {{ order.address.city }}</p>
-        <p>{{ order.shipping === 'express' ? 'Hızlı kargo' : 'Standart kargo' }}</p>
+        <p v-if="order.address">{{ order.address.line }} · {{ order.address.district }} / {{ order.address.city }}</p>
+        <p>{{ order.shipping === 'digital' ? 'Dijital teslimat' : order.shipping === 'express' ? 'Hızlı kargo' : 'Standart kargo' }}</p>
         <ul class="market-list">
-          <li v-for="item in order.items" :key="item.id">{{ item.name }} × {{ item.quantity }}</li>
+          <li v-for="item in order.items" :key="item.id">
+            {{ item.name }} × {{ item.quantity }}
+            <GiftDeliveryDetails v-if="item.giftDelivery" :delivery="item.giftDelivery" />
+          </li>
         </ul>
+        <p v-if="order.coupon">Kupon {{ order.coupon.code }} · −{{ formatPrice(order.coupon.discount) }}</p>
         <strong>{{ formatPrice(order.total) }}</strong>
       </article>
     </section>

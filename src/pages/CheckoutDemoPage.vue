@@ -4,6 +4,7 @@ import BaseSelect from '../components/atoms/BaseSelect.vue'
 import { computed, ref, watch } from 'vue'
 import DemoNotice from '../components/atoms/DemoNotice.vue'
 import CartTotals from '../components/molecules/CartTotals.vue'
+import GiftDeliveryDetails from '../components/molecules/GiftDeliveryDetails.vue'
 import { useCartStore } from '../stores/cart'
 import { useAuthStore } from '../stores/auth'
 import { useCheckoutStore } from '../stores/checkout'
@@ -21,6 +22,10 @@ const { data: savedAddresses, loading: loadingAddresses, error: addressError, re
 const isSummary = computed(() => route.name === 'checkout-summary')
 const isPayment = computed(() => route.name === 'checkout-payment')
 const title = computed(() => isSummary.value ? 'Sipariş onayı' : isPayment.value ? 'Ödeme' : 'Adres ve kargo')
+const deliveryReady = computed(() => cart.digitalOnly || checkout.validAddress)
+const shippingPrice = computed(() => cart.digitalOnly ? 0 : checkout.shippingPrice)
+const giftCards = computed(() => cart.items.filter(item => item.giftDelivery))
+const confirmedGiftCards = computed(() => checkout.order?.items.filter(item => item.giftDelivery) ?? [])
 const orderId = ref('')
 const selected = ref('')
 watch(selected, id => {
@@ -31,7 +36,7 @@ watch(() => route.name, () => { error.value = '' })
 useSeoMeta({ title, robots: 'noindex' })
 
 function next() {
-  if (!checkout.validAddress) { error.value = 'Tüm adres alanlarını doldurun ve beş haneli posta kodu girin.'; return }
+  if (!deliveryReady.value) { error.value = 'Tüm adres alanlarını doldurun ve beş haneli posta kodu girin.'; return }
   checkout.order = undefined
   return navigateTo('/c/payment')
 }
@@ -40,11 +45,13 @@ function review() {
   return navigateTo('/c/order-summary')
 }
 async function complete() {
-  if (!checkout.validAddress || !checkout.payment || !cart.items.length || checkout.order) return
+  if (!deliveryReady.value || !checkout.payment || !cart.items.length || checkout.order) return
   orderId.value ||= crypto.randomUUID()
   const order: Order = {
-    id: orderId.value, createdAt: Date.now(), total: cart.finalPrice + checkout.shippingPrice,
-    status: 'confirmed', address: { ...checkout.address }, shipping: checkout.shipping,
+    id: orderId.value, createdAt: Date.now(), total: Math.round((cart.finalPrice + shippingPrice.value) * 100) / 100,
+    status: 'confirmed', shipping: cart.digitalOnly ? 'digital' : checkout.shipping,
+    ...(cart.digitalOnly ? {} : { address: { ...checkout.address } }),
+    ...(cart.couponDiscount ? { coupon: { code: cart.couponCode, discount: cart.couponDiscount } } : {}),
     items: JSON.parse(JSON.stringify(cart.items)),
   }
   if (await submit(async () => { if (auth.uid) await auth.saveOrder(order) }, 'Sipariş kaydedilemedi. Yeniden deneyin.')) {
@@ -64,6 +71,11 @@ async function complete() {
         <h2>Siparişiniz onaylandı</h2>
         <p role="status">{{ checkout.order.id }}</p>
         <p>{{ formatPrice(checkout.order.total) }}</p>
+        <ul v-if="confirmedGiftCards.length" class="market-list">
+          <li v-for="item in confirmedGiftCards" :key="item.id">
+            {{ item.name }} <GiftDeliveryDetails v-if="item.giftDelivery" :delivery="item.giftDelivery" />
+          </li>
+        </ul>
         <NuxtLink v-if="auth.uid" class="market-link" :to="'/hesabim/siparisler/' + checkout.order.id">Sipariş detayına git</NuxtLink>
         <NuxtLink v-else class="market-link" to="/">Alışverişe devam et</NuxtLink>
       </section>
@@ -72,14 +84,19 @@ async function complete() {
       </section>
       <div v-else class="checkout-grid">
         <section class="market-panel">
-          <template v-if="(isPayment || isSummary) && !checkout.validAddress">
+          <template v-if="(isPayment || isSummary) && !deliveryReady">
             <p>Teslimat adresi ve kargo yöntemini seçin.</p>
             <NuxtLink class="market-link" to="/c/delivery">Teslimata dön</NuxtLink>
           </template>
           <template v-else-if="isSummary">
-            <ul class="market-list"><li v-for="item in cart.items" :key="item.id">{{ item.name }} × {{ item.quantity }}</li></ul>
-            <p>{{ checkout.address.name }} · {{ checkout.address.district }} / {{ checkout.address.city }}</p>
-            <p>{{ checkout.shipping === 'express' ? 'Hızlı kargo' : 'Standart kargo' }} · {{ checkout.payment || 'Ödeme yöntemi seçilmedi' }}</p>
+            <ul class="market-list">
+              <li v-for="item in cart.items" :key="item.id">
+                {{ item.name }} × {{ item.quantity }}
+                <GiftDeliveryDetails v-if="item.giftDelivery" :delivery="item.giftDelivery" />
+              </li>
+            </ul>
+            <p v-if="!cart.digitalOnly">{{ checkout.address.name }} · {{ checkout.address.district }} / {{ checkout.address.city }}</p>
+            <p>{{ cart.digitalOnly ? 'Dijital teslimat' : checkout.shipping === 'express' ? 'Hızlı kargo' : 'Standart kargo' }} · {{ checkout.payment || 'Ödeme yöntemi seçilmedi' }}</p>
             <button v-if="checkout.payment" class="market-button" type="button" :disabled="busy" @click="complete">Siparişi onayla</button>
             <NuxtLink v-else class="market-link" to="/c/payment">Ödeme yöntemini seç</NuxtLink>
           </template>
@@ -91,6 +108,16 @@ async function complete() {
             </label>
             <button class="market-button">Sipariş özetine geç</button>
           </form>
+          <form v-else-if="cart.digitalOnly" class="market-form digital-delivery" @submit.prevent="next">
+            <h2>Dijital teslimat</h2>
+            <p>Hediye kartlarınız için örnek e-posta teslimatı planlandı.</p>
+            <ul class="market-list">
+              <li v-for="item in giftCards" :key="item.id">
+                {{ item.name }} <GiftDeliveryDetails v-if="item.giftDelivery" :delivery="item.giftDelivery" />
+              </li>
+            </ul>
+            <button class="market-button">Ödemeye geç</button>
+          </form>
           <form v-else class="market-form address-fields" novalidate @submit.prevent="next">
             <template v-if="auth.uid">
               <p v-if="loadingAddresses" class="address-wide" role="status">Kayıtlı adresler yükleniyor…</p>
@@ -100,11 +127,11 @@ async function complete() {
                 <select v-model="selected"><option value="">Yeni adres</option><option v-for="item in savedAddresses" :key="item.id" :value="item.id">{{ item.label }}</option></select>
               </label>
             </template>
-            <label>Alıcı<input v-model.trim="checkout.address.name" maxlength="80" required></label>
-            <label>İl<input v-model.trim="checkout.address.city" maxlength="60" required></label>
-            <label>İlçe<input v-model.trim="checkout.address.district" maxlength="60" required></label>
-            <label class="address-wide">Açık adres<textarea v-model.trim="checkout.address.line" maxlength="300" required /></label>
-            <label>Posta kodu<input v-model.trim="checkout.address.postalCode" inputmode="numeric" maxlength="5" required></label>
+            <label>Alıcı<input v-model.trim="checkout.address.name" name="delivery-name" maxlength="80" required></label>
+            <label>İl<input v-model.trim="checkout.address.city" name="delivery-city" maxlength="60" required></label>
+            <label>İlçe<input v-model.trim="checkout.address.district" name="delivery-district" maxlength="60" required></label>
+            <label class="address-wide">Açık adres<textarea v-model.trim="checkout.address.line" name="delivery-line" maxlength="300" required /></label>
+            <label>Posta kodu<input v-model.trim="checkout.address.postalCode" name="delivery-postal-code" inputmode="numeric" maxlength="5" required></label>
             <label>Örnek kargo
               <select v-model="checkout.shipping"><option value="standard">Standart · ücretsiz</option><option value="express">Hızlı · 79 TL</option></select>
             </label>
@@ -114,9 +141,9 @@ async function complete() {
         </section>
         <aside class="market-panel">
           <h2>Sepet tutarı</h2>
-          <CartTotals :total-price="cart.totalPrice" :campaign-discount="cart.campaignDiscount" :final-price="cart.finalPrice" />
-          <p>Kargo · {{ formatPrice(checkout.shippingPrice) }}</p>
-          <strong>Sipariş toplamı · {{ formatPrice(cart.finalPrice + checkout.shippingPrice) }}</strong>
+          <CartTotals :total-price="cart.totalPrice" :campaign-discount="cart.campaignDiscount" :coupon-discount="cart.couponDiscount" :final-price="cart.finalPrice" />
+          <p v-if="!cart.digitalOnly">Kargo · {{ formatPrice(shippingPrice) }}</p>
+          <strong>Sipariş toplamı · {{ formatPrice(cart.finalPrice + shippingPrice) }}</strong>
         </aside>
       </div>
     </div>
