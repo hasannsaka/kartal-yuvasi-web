@@ -33,7 +33,7 @@
 | Kalem | Durum |
 |---|---|
 | AI şeffaflığı | AGENTS.md teknoloji ve katman, isimlendirme, strict TS ve yasakları tanımlar. AI-LOG.md en az 10 anlamlı istem, araç ve doğrulama kaydı içerir. Günlükte doğrulama ve düzeltme adımları yer alır. |
-| Teslim belgeleri | README, örnek ortam dosyası, örnek JSON ve bir sayfalık kısa rapor mevcut. Demo 7:00, sessiz 1920×1080 MP4. Canlı mağaza ve güncel Nuxt vitrini yan yana, Firebase oturumu ve simüle sipariş yerel projede gösterilir. [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md). |
+| Teslim belgeleri | README, örnek ortam dosyası, örnek JSON ve bir sayfalık kısa rapor mevcut. Demo 4:45, sessiz 1920×1080 MP4. Canlı mağaza ve güncel Nuxt projesi yedi ekranda yan yana gösterilir. Simüle alışveriş akışı yerel projede tam ekran kaydedildi. [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md). |
 | Git ve erişim | Denetim başlangıcında 79 yerel commit vardı ve 50 sınırı karşılanıyor. Uzak `main` ucu `1313ab8`, son teslim değişiklikleri yerelde. Öğretim üyesinin GitHub yetkisi doğrulanmadı. |
 | Öğretim üyesi ve savunma | Site onayı ve sözlü savunma repodan doğrulanamıyor. PDF’nin rubriği uygulandı; önerilen takvim ve isteğe bağlı bonuslar zorunlu teknik koşul olarak sayılmadı. |
 

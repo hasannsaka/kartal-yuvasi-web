@@ -69,6 +69,6 @@ Katalog senaryoları ve statik ana sayfanın katalog verisiyle üretilmesi için
 
 Önceki projenin gezinme yapısı, sepeti ve ana sayfa yerleşimi korunarak görseller, marka adları ve katalog verileri örnek içerikle uyarlanmıştır. Canlı mağazanın ana gezinmesi ve açılır panelleri görsel referans olarak tarayıcıdan incelendi. Öğretim üyesi onayı, uzak depo erişimi ve sözlü savunma kullanıcı tarafından tamamlanır.
 
-[7 dakikalık sessiz demo](docs/demo-video.mp4) · [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
+[4 dakika 45 saniyelik sessiz demo](docs/demo-video.mp4) · [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
 
 [Son teknik kontrol](REQUIREMENTS_CHECKLIST.md) · [Önceki teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) · [148 adres ve marka sayımı](docs/KATALOG-TESLIM-SAYIMI.md) · [İlerleme](PROJECT_PROGRESS.md) · [Yapay zekâ günlüğü](AI-LOG.md)
