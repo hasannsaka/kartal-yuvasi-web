@@ -41,22 +41,28 @@ export function accountLink(tab: string) {
 
 const loginLink = (to: RouteLocationNormalized) => accountLink(to.query.action === 'register' ? 'uyelik' : 'giris')
 
+export const accountAndServiceRedirects = {
+  '/hediyekarti': '/hediye-karti',
+  '/uyeliksiz-alisveris': '/c/delivery',
+  '/cerez-ve-gizlilik-politikasi': '/gizlilik-politikasi',
+  '/u/orders': '/hesabim/siparisler',
+  '/u/returns': '/hesabim/iadeler',
+  '/u/gift-cards': '/hediye-karti',
+  '/u/favorites': '/hesabim/favoriler',
+  '/u/coupons': '/hesabim/kuponlar',
+  '/u/messages': '/hesabim/mesajlar',
+  '/u/addresses': '/hesabim/adresler',
+  '/u/info': '/hesabim/profil',
+  '/u/change-password': '/hesabim/sifre-degistir',
+}
+
 export const serviceRouteRedirects: Record<string, RouteLocationRaw | typeof loginLink> = {
+  ...accountAndServiceRedirects,
   '/iletisim/%20': informationLink('iletisim'),
   '/login': loginLink,
   '/giris': loginLink,
   '/gift-kart': { name: 'gift-card' },
   '/kisisel-verilerin-korunmasi-kanunu': informationLink('guvenlik'),
-  '/cerez-ve-gizlilik-politikasi': informationLink('cerez-aydinlatma-metni'),
-  '/u/orders': accountLink('siparisler'),
-  '/u/returns': informationLink('cayma-formu'),
-  '/u/gift-cards': { name: 'gift-card' },
-  '/u/favorites': accountLink('favoriler'),
-  '/u/coupons': accountLink('kuponlar'),
-  '/u/messages': informationLink('iletisim'),
-  '/u/addresses': { name: 'checkout-delivery' },
-  '/u/info': accountLink('profil'),
-  '/u/change-password': informationLink('sifremi-unuttum'),
   '/seremoni/magaza': { name: 'ceremony' },
   '/seremoni/sepetim': { name: 'cart' },
   '/seremoni/hakkimizda': { name: 'ceremony' },
@@ -86,7 +92,7 @@ export const privacyNotices: Record<string, [string, string]> = {
 export const articleSlugs = [
   'hakkimizda', 'sikca-sorulan-sorular', 'iletisim', 'mesafeli-satis-sozlesmesi',
   'iptal-ve-iade-kosullari', 'cayma-formu', 'korsan-ihbar', 'franchise-basvuru-formu',
-  'yurt-disi-kargo-secenegi', 'uyelik-sozlesmesi', 'guvenlik', 'cerez-tercihleri', 'tuketici-haklari',
+  'yurt-disi-kargo-secenegi', 'uyelik-sozlesmesi', 'guvenlik', 'gizlilik-politikasi', 'cerez-tercihleri', 'tuketici-haklari',
   'is-basvuru-formu', 'sifremi-unuttum', 'msue-hakkinda-yonetmelik', 'katalog', 'kampanyalar',
   ...Object.keys(privacyNotices)
 ]

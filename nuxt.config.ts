@@ -1,7 +1,8 @@
 import { catalogCategories } from './src/data/categories'
+import { accountAndServiceRedirects } from './src/data/serviceNavigation'
 import { siteTitle } from './src/data/siteIdentity'
 
-const staticPages = ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/destek']
+const staticPages = ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/gizlilik-politikasi', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/destek']
 const categoryPages = catalogCategories.filter(category => !category.routeName)
   .flatMap(({ slug }) => ['/' + slug, '/' + slug + '/**'])
 const serverPages = [
@@ -24,6 +25,7 @@ export default defineNuxtConfig({
     ...Object.fromEntries(serverPages.map(path => [path, { ssr: true }])),
     ...Object.fromEntries(staticPages.map(path => [path, { prerender: true }])),
     ...Object.fromEntries(clientPages.map(path => [path, { ssr: false }])),
+    ...Object.fromEntries(Object.entries(accountAndServiceRedirects).map(([path, to]) => [path, { redirect: { to, statusCode: 302 } }])),
   },
   hooks: {
     'nitro:init'(nitro) {

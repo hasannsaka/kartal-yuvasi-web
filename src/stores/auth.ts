@@ -1,8 +1,8 @@
 import { ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import {
-  createUserWithEmailAndPassword, onAuthStateChanged, sendPasswordResetEmail,
-  signInWithEmailAndPassword, signOut, updateProfile, type Auth,
+  createUserWithEmailAndPassword, EmailAuthProvider, onAuthStateChanged, reauthenticateWithCredential,
+  sendPasswordResetEmail, signInWithEmailAndPassword, signOut, updatePassword, updateProfile, type Auth,
 } from 'firebase/auth'
 import {
   collection, deleteDoc, doc, getDoc, getDocs, query, setDoc, where, writeBatch, type Firestore,
@@ -141,6 +141,15 @@ export const useAuthStore = defineStore('auth', () => {
 
   function resetPassword(email: string) { return sendPasswordResetEmail(services().auth, email) }
 
+  async function changePassword(current: string, next: string) {
+    const { auth } = services()
+    const user = auth.currentUser
+    if (!user?.email) throw new Error('Önce giriş yapın.')
+    await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, current))
+    if (auth.currentUser?.uid !== user.uid) throw new Error('Hesap oturumu değişti.')
+    await updatePassword(user, next)
+  }
+
   async function saveProfile(name: string) {
     const { db, uid } = userData()
     const user = services().auth.currentUser
@@ -198,6 +207,6 @@ export const useAuthStore = defineStore('auth', () => {
     return deleteDoc(doc(services().db, 'reviews', id))
   }
 
-  return { available, ready, uid, profile, connect, whenReady, register, login, logout, resetPassword,
+  return { available, ready, uid, profile, connect, whenReady, register, login, logout, resetPassword, changePassword,
     saveProfile, addresses, saveAddress, removeAddress, orders, order, saveOrder, reviews, saveReview, removeReview }
 })

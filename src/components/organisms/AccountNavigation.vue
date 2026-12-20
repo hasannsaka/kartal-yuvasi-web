@@ -5,6 +5,8 @@ const auth = useAuthStore()
 const links = [
   ['Profilim', '/hesabim/profil'], ['Siparişlerim', '/hesabim/siparisler'],
   ['Adreslerim', '/hesabim/adresler'], ['Favorilerim', '/hesabim/favoriler'], ['Yorumlarım', '/hesabim/yorumlar'],
+  ['İadelerim', '/hesabim/iadeler'], ['Kuponlarım', '/hesabim/kuponlar'], ['Mesajlarım', '/hesabim/mesajlar'],
+  ['Hediye Kartı', '/hediye-karti'], ['Şifre değiştir', '/hesabim/sifre-degistir'],
 ]
 async function leave() {
   await auth.logout()

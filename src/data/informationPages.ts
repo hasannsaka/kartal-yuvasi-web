@@ -164,7 +164,19 @@ export const informationPages: Record<string, InformationArticle> = {
       { title: 'Yerel saklama', text: 'Sepet oturumda, favoriler tarayıcının yerel saklama alanında tutulur.' },
       { title: 'Örnek işlem verileri', text: 'Sipariş takip, ödeme ve başvuru ekranları hazır seçenekler kullanır. Harita uzak bir konum servisine bağlanmadan çalışır.' }
     ],
-    links: [{ label: 'Çerez ayarları', to: informationLink('cerez-tercihleri') }]
+    links: [{ label: 'Gizlilik politikası', to: informationLink('gizlilik-politikasi') }]
+  },
+  'gizlilik-politikasi': {
+    title: 'Gizlilik Politikası',
+    sections: [
+      { title: 'Tarayıcıda tutulan bilgiler', text: 'Konuk sepeti, favoriler ve arayüz tercihleri bu tarayıcıda saklanır.' },
+      { title: 'Örnek hesap verileri', text: 'Firebase etkin olduğunda kimlik doğrulama Firebase Auth ile yapılır. Profil, sepet, favoriler, adresler ve örnek siparişler Firestore’da hesabına bağlı olarak saklanır.' },
+      { title: 'Ürün değerlendirmeleri', text: 'Ürün yorumları ve yorumda görünen ad ziyaretçilere açıktır. Dersi denerken örnek ad ve adres bilgileri kullan.' },
+    ],
+    links: [
+      { label: 'Çerez aydınlatma metni', to: informationLink('cerez-aydinlatma-metni') },
+      { label: 'Çerez tercihleri', to: informationLink('cerez-tercihleri') },
+    ],
   },
   'tuketici-haklari': {
     title: 'Tüketici Hakları',

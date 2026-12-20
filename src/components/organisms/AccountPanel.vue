@@ -34,6 +34,9 @@ function preview() {
         <RouterLink to="/hesabim/profil" @click="emit('close')">Profilim</RouterLink>
         <RouterLink to="/hesabim/siparisler" @click="emit('close')">Siparişlerim</RouterLink>
         <RouterLink to="/hesabim/adresler" @click="emit('close')">Adreslerim</RouterLink>
+        <RouterLink to="/hesabim/iadeler" @click="emit('close')">İadelerim</RouterLink>
+        <RouterLink to="/hesabim/kuponlar" @click="emit('close')">Kuponlarım</RouterLink>
+        <RouterLink to="/hesabim/mesajlar" @click="emit('close')">Mesajlarım</RouterLink>
       </nav>
       <AuthForm v-else :mode="registration ? 'register' : 'login'" embedded />
     </template>
