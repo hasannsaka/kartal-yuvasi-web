@@ -15,16 +15,22 @@ const props = defineProps({
 const emit = defineEmits(['select'])
 const slug = ref('')
 const fallbackImage = ref('')
+const linkStatus = ref<'idle' | 'pending' | 'success' | 'error'>('idle')
 const hasArchivedImage = (source?: string) => Boolean(source && /^\/images\/studio\/(piece-|print-)/.test(source))
 watch(() => props.item, async (item, _, onCleanup) => {
   slug.value = item.slug ?? ''
   fallbackImage.value = ''
-  if (import.meta.server || item.giftCard || (slug.value && item.image && !hasArchivedImage(item.image))) return
+  linkStatus.value = 'idle'
+  if (item.giftCard || (slug.value && item.image && !hasArchivedImage(item.image))) return
+  linkStatus.value = 'pending'
+  if (import.meta.server) return
 
   let active = true
   onCleanup(() => { active = false })
   const links = await loadCatalogLinks()
-  if (!active || !links) return
+  if (!active) return
+  linkStatus.value = links ? 'success' : 'error'
+  if (!links) return
   const variant = item.gender + '-' + item.jerseyVariantId
   if (!slug.value && item.productId && Object.hasOwn(links.ids, item.productId)) slug.value = links.ids[item.productId]
   if (!slug.value && Object.hasOwn(links.jerseys, variant)) slug.value = links.jerseys[variant]
@@ -48,7 +54,9 @@ const source = computed(() => hasArchivedImage(props.item.image) ? fallbackImage
     <template v-if="image">
       <img v-if="source" :src="source" alt="" loading="lazy" decoding="async" />
       <span v-else-if="item.giftCard" class="cart-product-placeholder" aria-hidden="true"><BaseIcon name="gift" /></span>
-      <span v-else class="cart-product-placeholder">Görsel bekleniyor</span>
+      <span v-else-if="linkStatus === 'pending'" class="cart-product-placeholder" role="status">Görsel bekleniyor</span>
+      <span v-else-if="linkStatus === 'error'" class="cart-product-placeholder">Görsel yüklenemedi</span>
+      <span v-else class="cart-product-placeholder">Görsel bulunamadı</span>
     </template>
     <template v-else>{{ item.name }}</template>
   </component>

@@ -16,7 +16,8 @@ const demo = useDemoStore()
 const auth = useAuthStore()
 const checkout = useCheckoutStore()
 const { error, busy, submit } = useFormValidation()
-const { data: savedAddresses } = useUserData(() => auth.uid ? auth.addresses() : Promise.resolve([]), [] as Address[])
+const { data: savedAddresses, loading: loadingAddresses, error: addressError, refresh: refreshAddresses } =
+  useUserData(() => auth.uid ? auth.addresses() : Promise.resolve([]), [] as Address[])
 const isSummary = computed(() => route.name === 'checkout-summary')
 const isPayment = computed(() => route.name === 'checkout-payment')
 const title = computed(() => isSummary.value ? 'Sipariş onayı' : isPayment.value ? 'Ödeme' : 'Adres ve kargo')
@@ -91,9 +92,14 @@ async function complete() {
             <button class="market-button">Sipariş özetine geç</button>
           </form>
           <form v-else class="market-form address-fields" novalidate @submit.prevent="next">
-            <label v-if="savedAddresses.length" class="address-wide">Kayıtlı adres
-              <select v-model="selected"><option value="">Yeni adres</option><option v-for="item in savedAddresses" :key="item.id" :value="item.id">{{ item.label }}</option></select>
-            </label>
+            <template v-if="auth.uid">
+              <p v-if="loadingAddresses" class="address-wide" role="status">Kayıtlı adresler yükleniyor…</p>
+              <p v-else-if="addressError" class="address-wide" role="alert">Kayıtlı adresler yüklenemedi. <button type="button" @click="refreshAddresses">Tekrar dene</button></p>
+              <p v-else-if="!savedAddresses.length" class="address-wide">Kayıtlı adresiniz yok. Teslimat adresini aşağıya girebilirsiniz.</p>
+              <label v-else class="address-wide">Kayıtlı adres
+                <select v-model="selected"><option value="">Yeni adres</option><option v-for="item in savedAddresses" :key="item.id" :value="item.id">{{ item.label }}</option></select>
+              </label>
+            </template>
             <label>Alıcı<input v-model.trim="checkout.address.name" maxlength="80" required></label>
             <label>İl<input v-model.trim="checkout.address.city" maxlength="60" required></label>
             <label>İlçe<input v-model.trim="checkout.address.district" maxlength="60" required></label>

@@ -14,8 +14,8 @@ import { campaigns } from '../data/campaigns'
 import { collectionBanners } from '../data/homeCollections'
 import type { Banner, Product } from '~/types/commerce'
 const [products, banners] = await Promise.all([
-  useCatalogApi<Product[]>('/products', { sort: 'newest', limit: 12 }, { lazy: true }),
-  useCatalogApi<Banner[]>('/banners', undefined, { lazy: true }),
+  useCatalogApi<Product[]>('/products', { sort: 'newest', limit: 12 }),
+  useCatalogApi<Banner[]>('/banners'),
 ])
 const { data: rows, status: productStatus, refresh: refreshProducts } = products
 const { data: slides, status: bannerStatus, refresh: refreshBanners } = banners

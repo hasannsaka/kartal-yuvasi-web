@@ -11,15 +11,23 @@ import ProductReviews from '../components/organisms/ProductReviews.vue'
 
 const route = useRoute()
 const slug = computed(() => Array.isArray(route.params.slug) ? route.params.slug.join('/') : String(route.params.slug || ''))
-const { data: result, error, status } = await useCatalogApi<Product>(() => '/products/' + encodeURIComponent(slug.value))
+const path = computed(() => '/products/' + encodeURIComponent(slug.value))
+const [details, relatedRequest] = await Promise.all([
+  useCatalogApi<Product | null>(path),
+  useCatalogApi<Product[]>(() => path.value + '/related'),
+])
+const { data: result, error, status, refresh } = details
+const { data: related, error: relatedError, status: relatedStatus, refresh: refreshRelated } = relatedRequest
 const product = computed(() => result.value?.data)
 if (import.meta.server && error.value?.statusCode === 404) {
   const event = useRequestEvent()
   if (event) setResponseStatus(event, 404)
 }
-const { data: related, error: relatedError, status: relatedStatus } = await useCatalogApi<Product[]>(() => '/products/' + encodeURIComponent(slug.value) + '/related')
 const unavailable = computed(() => Boolean(error.value && error.value.statusCode !== 404))
 const info = ref<InstanceType<typeof ProductDetailsInfo> | null>(null)
+async function retry() {
+  await Promise.all([refresh(), refreshRelated()])
+}
 useStoreSeo(() => product.value?.name ?? 'Ürün', () => product.value?.description ?? 'Spor giyim ve taraftar ürünleri kataloğu.', () => product.value?.image)
 
 const breadcrumbs = computed(() => {
@@ -40,23 +48,25 @@ const breadcrumbs = computed(() => {
 
 <template>
   <ProductDetailTemplate :breadcrumbs="breadcrumbs">
-    <p v-if="status === 'pending'" role="status">Ürün yükleniyor…</p>
-    <template v-else-if="product">
+    <p v-if="status === 'idle' || status === 'pending'" role="status">Ürün yükleniyor…</p>
+    <template v-else-if="!error && product">
       <ProductOverview :key="product.id" :product="product" @size-guide="info?.showSizeGuide()">
         <template #information>
           <ProductDetailsInfo ref="info" :product="product" />
         </template>
       </ProductOverview>
       <section class="related-products market-content">
-        <p v-if="relatedStatus === 'pending'" role="status">Benzer ürünler yükleniyor…</p>
-        <p v-else-if="relatedError" role="status">Benzer ürünler yüklenemedi.</p>
+        <p v-if="relatedStatus === 'idle' || relatedStatus === 'pending'" role="status">Benzer ürünler yükleniyor…</p>
+        <p v-else-if="relatedError" role="alert">Benzer ürünler yüklenemedi. <button type="button" @click="refreshRelated()">Tekrar dene</button></p>
         <ProductCarousel v-else-if="related?.data.length" title="Benzer ürünler" :products="related.data" />
+        <p v-else>Gösterilecek benzer ürün bulunamadı.</p>
       </section>
       <ProductReviews :key="product.slug" :slug="product.slug" />
     </template>
     <section v-else class="product-not-found">
-      <h1>{{ unavailable ? 'Ürün yüklenemedi' : 'Ürün bulunamadı' }}</h1>
-      <p>{{ unavailable ? 'Lütfen sayfayı yenileyin.' : 'Bu ürünü mağazada bulamadık.' }}</p>
+      <h1 :role="unavailable ? 'alert' : undefined">{{ unavailable ? 'Ürün yüklenemedi' : 'Ürün bulunamadı' }}</h1>
+      <p v-if="unavailable"><button type="button" @click="retry()">Tekrar dene</button></p>
+      <p v-else>Bu ürünü mağazada bulamadık.</p>
       <RouterLink to="/">Ana sayfaya dön</RouterLink>
     </section>
 

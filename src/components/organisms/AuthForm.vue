@@ -37,7 +37,7 @@ async function send() {
   emit('complete')
   if (!props.embedded) {
     const next = route.query.next
-    await navigateTo(typeof next === 'string' && /^\/(?:hesabim|c)\//.test(next) && !next.includes('\\') ? next : '/hesabim/profil')
+    await navigateTo(typeof next === 'string' && /^\/(?:hesabim|c|urunler)\//.test(next) && !next.includes('\\') ? next : '/hesabim/profil')
   }
 }
 </script>

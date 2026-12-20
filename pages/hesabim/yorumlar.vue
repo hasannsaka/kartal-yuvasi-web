@@ -16,9 +16,10 @@ async function remove(id: string) {
     <section>
       <h1>Yorumlarım</h1>
       <p v-if="loading" role="status">Yorumlar yükleniyor…</p>
-      <p v-else-if="error || action.error.value" role="alert">{{ error || action.error.value }}</p>
+      <p v-else-if="error" role="alert">{{ error }} <button type="button" @click="refresh">Tekrar dene</button></p>
       <p v-else-if="!reviews.length">Henüz yorumunuz yok.</p>
-      <article v-for="item in reviews" :key="item.id" class="market-panel">
+      <p v-if="action.error.value" role="alert">{{ action.error.value }}</p>
+      <article v-for="item in loading || error ? [] : reviews" :key="item.id" class="market-panel">
         <NuxtLink class="market-link" :to="'/urunler/' + item.productSlug">Ürünü görüntüle ve yorumu düzenle</NuxtLink>
         <p>{{ item.rating }}/5 · {{ item.text }}</p>
         <button class="market-button market-button--secondary" type="button" @click="remove(item.id)">Yorumu sil</button>

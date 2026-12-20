@@ -45,7 +45,7 @@ async function remove(id: string) {
     <p v-else-if="loadError" role="alert">{{ loadError }} <button type="button" @click="refresh">Tekrar dene</button></p>
     <EmptyState v-else-if="!addresses.length" message="Henüz adres eklemediniz." />
     <p v-if="error && !modal?.open" role="alert">{{ error }}</p>
-    <article v-for="item in addresses" :key="item.id" class="market-panel">
+    <article v-for="item in loading || loadError ? [] : addresses" :key="item.id" class="market-panel">
       <h2>{{ item.label }}</h2>
       <p>{{ item.name }} · {{ item.line }} · {{ item.district }} / {{ item.city }} {{ item.postalCode }}</p>
       <div class="market-stack">

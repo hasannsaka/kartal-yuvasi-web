@@ -4,25 +4,31 @@ import { computed, ref, watch } from 'vue'
 import ProductCard from '../molecules/ProductCard.vue'
 import { loadSearchCatalog } from '../../data/catalogSource'
 import { useFavoritesStore } from '../../stores/favorites'
+import { useAuthStore } from '../../stores/auth'
 
 const favorites = useFavoritesStore()
+const auth = useAuthStore()
 const entries = ref<Product[]>([])
-const status = ref('idle')
+const status = ref<'idle' | 'loading' | 'ready' | 'error'>('idle')
 const visible = computed(() => entries.value.filter(product => favorites.codes.includes(product.code)))
+function retrySession() { reloadNuxtApp() }
 
-watch(() => favorites.codes.length, async count => {
-  if (count && status.value === 'idle') {
-    status.value = 'loading'
-    const products = await loadSearchCatalog()
-    entries.value = products ?? []
-    status.value = products ? 'ready' : 'error'
-  }
+async function load() {
+  status.value = 'loading'
+  const products = await loadSearchCatalog()
+  entries.value = products ?? []
+  status.value = products ? 'ready' : 'error'
+}
+
+watch(() => favorites.codes.length, count => {
+  if (count && (status.value === 'idle' || status.value === 'error')) void load()
 }, { immediate: true })
 </script>
 
 <template>
-  <p v-if="status === 'loading'" role="status">Favoriler yükleniyor…</p>
-  <p v-else-if="status === 'error'" role="status">Favoriler yüklenemedi. Sayfayı yenileyebilirsin.</p>
+  <p v-if="!auth.ready || (favorites.codes.length && status === 'loading')" role="status">Favoriler yükleniyor…</p>
+  <p v-else-if="auth.sessionLoadError" role="alert">Favoriler eşitlenemedi. <button type="button" @click="retrySession">Tekrar dene</button></p>
+  <p v-else-if="favorites.codes.length && status === 'error'" role="alert">Favoriler yüklenemedi. <button type="button" @click="load()">Tekrar dene</button></p>
   <ul v-else-if="visible.length" class="favorite-products">
     <li v-for="product in visible" :key="product.code">
       <ProductCard :product="product" listing />

@@ -13,9 +13,9 @@ const router = useRouter()
 const query = computed(() => readSearchQuery(route.query.q))
 const allCollections = computed(() => route.query.kapsam === 'tumu')
 const searchText = ref(query.value)
-const { data: response, error, status } = await useCatalogApi<Product[]>(() => query.value ? '/search' : '/products', () => ({ q: query.value, limit: query.value ? 300 : 1, scope: allCollections.value ? 'all' : 'shop' }))
+const { data: response, error, status, refresh } = await useCatalogApi<Product[]>(() => query.value ? '/search' : '/products', () => ({ q: query.value, limit: query.value ? 300 : 1, scope: allCollections.value ? 'all' : 'shop' }))
 const source = computed(() => query.value ? response.value?.data ?? [] : [])
-const state = computed(() => !query.value ? 'idle' : status.value === 'pending' ? 'loading' : error.value ? 'error' : 'ready')
+const state = computed(() => !query.value ? 'idle' : status.value === 'idle' || status.value === 'pending' ? 'loading' : error.value ? 'error' : 'ready')
 const { fields, filters, sort, products, visibleProducts, loadMore, updateFilters, clearFilters } =
   useCatalogListing(source, ['q', 'kapsam'])
 useStoreSeo(() => query.value ? query.value + ' için arama' : 'Ürün ara')
@@ -37,7 +37,7 @@ function setScope() {
       <p v-if="state === 'loading'" class="search-progress" role="status">Ürünler aranıyor…</p>
 
       <CatalogListing
-        v-else-if="source.length"
+        v-else-if="state === 'ready' && source.length"
         :key="query"
         :fields="fields"
         :filters="filters"
@@ -65,9 +65,9 @@ function setScope() {
       </div>
 
       <div v-else class="search-empty">
-        <h1 v-if="state === 'error'">Arama sonuçları yüklenemedi</h1>
+        <h1 v-if="state === 'error'" role="alert">Arama sonuçları yüklenemedi</h1>
         <h1 v-else>Ürün ara</h1>
-        <p v-if="state === 'error'">Sayfayı yenileyip tekrar deneyebilirsin.</p>
+        <p v-if="state === 'error'"><button type="button" class="scope-toggle" @click="refresh()">Tekrar dene</button></p>
         <form class="empty-search-form" role="search" aria-label="Yeni arama" @submit.prevent="submit">
           <BaseInput v-model="searchText" type="search" aria-label="Arama terimi" placeholder="Ara" />
           <button type="submit" aria-label="Ara"><BaseIcon name="search" :size="22" /></button>

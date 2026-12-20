@@ -17,6 +17,7 @@ export const useAuthStore = defineStore('auth', () => {
   const available = ref(false)
   const uid = ref('')
   const profile = ref<UserProfile>()
+  const sessionLoadError = ref(false)
   let auth: Auth | undefined
   let db: Firestore | undefined
   let firstSession: Promise<void> = Promise.resolve()
@@ -65,6 +66,7 @@ export const useAuthStore = defineStore('auth', () => {
         const wasSignedIn = Boolean(activeUid)
         synchronized = false
         ready.value = false
+        sessionLoadError.value = false
         activeUid = user?.uid ?? ''
         uid.value = activeUid
         profile.value = user ? { name: user.displayName || 'Atölye üyesi', email: user.email ?? '' } : undefined
@@ -100,7 +102,10 @@ export const useAuthStore = defineStore('auth', () => {
           cart.clearGuest()
           favorites.clearGuest()
         } catch {
-          if (epoch === sessionEpoch) ui.announce('Hesap verileri yüklenemedi.')
+          if (epoch === sessionEpoch) {
+            sessionLoadError.value = true
+            ui.announce('Hesap verileri yüklenemedi.')
+          }
         } finally {
           if (epoch === sessionEpoch) {
             ready.value = true
@@ -207,6 +212,6 @@ export const useAuthStore = defineStore('auth', () => {
     return deleteDoc(doc(services().db, 'reviews', id))
   }
 
-  return { available, ready, uid, profile, connect, whenReady, register, login, logout, resetPassword, changePassword,
+  return { available, ready, uid, profile, sessionLoadError, connect, whenReady, register, login, logout, resetPassword, changePassword,
     saveProfile, addresses, saveAddress, removeAddress, orders, order, saveOrder, reviews, saveReview, removeReview }
 })

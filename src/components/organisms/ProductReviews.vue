@@ -28,7 +28,7 @@ async function post() {
   <section class="market-panel">
     <h2>Ürün yorumları</h2>
     <p v-if="loading" role="status">Yorumlar yükleniyor…</p>
-    <p v-else-if="loadError" role="alert">{{ loadError }}</p>
+    <p v-else-if="loadError" role="alert">{{ loadError }} <button v-if="auth.available" type="button" @click="refresh">Tekrar dene</button></p>
     <p v-else-if="!reviews.length">Bu ürün için henüz yorum yok.</p>
     <ul v-else class="market-list">
       <li v-for="review in reviews" :key="review.id"><strong>{{ review.author }}</strong> · <ProductRating :value="review.rating" /><p>{{ review.text }}</p></li>
@@ -39,6 +39,6 @@ async function post() {
       <p v-if="error" role="alert">{{ error }}</p>
       <button class="market-button" :disabled="busy">Yorumu kaydet</button>
     </form>
-    <NuxtLink v-else :to="{ path: '/giris', query: { next: route.path } }" class="market-link">Yorum yazmak için giriş yap</NuxtLink>
+    <NuxtLink v-else :to="{ path: '/giris', query: { next: route.fullPath } }" class="market-link">Yorum yazmak için giriş yap</NuxtLink>
   </section>
 </template>

@@ -20,8 +20,7 @@ const valid = computed(() =>
   Boolean(category.value && (!route.params.section || section.value) && (!route.params.item || item.value))
 )
 const title = computed(() => valid.value ? (item.value ?? section.value ?? category.value)?.text ?? 'Kategori bulunamadı' : 'Kategori bulunamadı')
-const { data: response, error, status } = await useCatalogApi<Product[]>(() => '/categories/' + encodeURIComponent(String(route.params.category)) + '/products', { limit: 300 })
-const unavailable = computed(() => Boolean(error.value))
+const { data: response, error, status, refresh } = await useCatalogApi<Product[]>(() => '/categories/' + encodeURIComponent(String(route.params.category)) + '/products', { limit: 300 })
 useStoreSeo(title)
 import type { Product } from '~/types/commerce'
 
@@ -39,7 +38,7 @@ const subcategories = computed(() => {
 
 <template>
   <MainTemplate>
-    <section class="catalog-page" :class="{ 'has-products': source.length }">
+    <section class="catalog-page" :class="{ 'has-products': status === 'success' && source.length }">
       <nav class="breadcrumbs" aria-label="Sayfa yolu">
         <RouterLink to="/">Ana Sayfa</RouterLink>
         <RouterLink v-if="parent" :to="categoryLocation(parent.slug)">{{ parent.text }}</RouterLink>
@@ -72,7 +71,8 @@ const subcategories = computed(() => {
         </nav>
       </details>
 
-      <p v-if="status === 'pending'" role="status">Katalog yükleniyor…</p>
+      <p v-if="status === 'idle' || status === 'pending'" role="status">Katalog yükleniyor…</p>
+      <p v-else-if="error" role="alert">Katalog yüklenemedi. <button type="button" @click="refresh()">Tekrar dene</button></p>
       <CatalogListing v-else
         :key="route.path"
         :fields="fields"
@@ -82,7 +82,7 @@ const subcategories = computed(() => {
         :sort="sort"
         :has-catalog="source.length > 0"
         inline-sort
-        :empty-message="unavailable ? 'Katalog yüklenemedi. Lütfen sayfayı yenileyin.' : valid ? category?.emptyMessage ?? 'Bu kategoride ürün bulunamadı.' : 'Bu kategori bağlantısı geçerli değil.'"
+        :empty-message="valid ? category?.emptyMessage ?? 'Bu kategoride ürün bulunamadı.' : 'Bu kategori bağlantısı geçerli değil.'"
         @update-filters="updateFilters"
         @clear-filters="clearFilters"
         @load-more="loadMore"

@@ -15,7 +15,7 @@ watch(() => route.params.id, () => { void refresh() })
     <section>
       <h1>Sipariş detayı</h1>
       <p v-if="loading" role="status">Sipariş yükleniyor…</p>
-      <p v-else-if="error" role="alert">{{ error }}</p>
+      <p v-else-if="error" role="alert">{{ error }} <button type="button" @click="refresh">Tekrar dene</button></p>
       <p v-else-if="!order">Sipariş bulunamadı.</p>
       <article v-else class="market-panel">
         <h2>Onaylandı</h2>
