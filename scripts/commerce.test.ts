@@ -31,3 +31,22 @@ test('favori ve forma numarası girdisi beklenen sonuçları verir', () => {
   assert.deepEqual(favorites.codes, [])
   assert.equal(sanitizeJerseyNumber('x09z7'), '09')
 })
+
+test('kupon, paket ücreti ve dijital kart dışındaki ürünlere kampanya sonrası uygulanır', () => {
+  const cart = useCartStore(createPinia())
+  cart.addItem({ id: 'gift', name: 'Örnek kart', price: 1000, giftCard: true,
+    giftDelivery: { sender: 'Örnek Gönderen', recipient: 'Örnek Alıcı', email: 'alici@example.invalid', date: '2099-01-01', note: '' } })
+  assert.equal(cart.digitalOnly, true)
+  assert.match(cart.applyCoupon('ATOLYE10'), /Hediye kartları/)
+  cart.addItem({ id: 'shirt', name: 'Örnek forma', price: 6749, jerseyVariantId: 'away', gender: 'Erkek' })
+  cart.setGiftWrap(cart.items[1].id, true)
+  assert.equal(cart.digitalOnly, false)
+  assert.equal(cart.applyCoupon('  atolye10  '), '')
+  assert.equal(cart.couponDiscount, 522.43)
+  assert.equal(cart.finalPrice, 5702.82)
+  cart.removeItem(cart.items[1].id)
+  assert.equal(cart.digitalOnly, true)
+  assert.equal(cart.couponDiscount, 0)
+  cart.clearCart()
+  assert.equal(cart.couponCode, '')
+})

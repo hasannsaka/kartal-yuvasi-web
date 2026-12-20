@@ -78,3 +78,13 @@
 - Mini sepet, mobil menü ve filtre, giriş penceresi, hızlı önizleme, bildirim ve adres ekleme/düzenleme pencereleri çalıştırıldı. Emülatörde geçici adres ekleme, düzenleme ve silme, ürün yorumundan giriş sonrası ürüne dönüş ve favoriye ekleme/çıkarma kontrol edildi.
 - Yerel gezinmede 158 bağlantı başarılı yanıt verdi. Ek katalog denetiminde 148 kategori adresi, 9 marka ve 261 ürün galerisi doğrulandı. Örnek veriler, görseller, Firebase yapılandırması ve demo dosyası değişmedi.
 - Sekiz katalog isteğinin boş ve hatalı yanıtları yerel üretim HTML’inde doğrulandı. Chrome ana sayfada bekleme ve yeniden denemeyi de sınadı. Node 24 ile sekiz otomatik test, TypeScript denetimi, Nuxt derlemesi ve statik üretim geçti.
+
+## İade, kupon, mesaj ve hediye kartı doğrulaması
+
+| Kontrol | Sonuç |
+|---|---|
+| Boş çalışma kopyasında `npm ci` | Node 26 ve yerel npm önbelleğiyle 1.240 paket kuruldu. |
+| `npm test` ve `npm run typecheck` | Dokuz otomatik test ve TypeScript denetimi geçti. Kuponun kampanya sonrası hesaplanması ve dijital kartın indirim dışında kalması test edildi. |
+| `npm run build` ve `npm run generate` | Üretim derlemesi ve 20 statik sayfa/veri rotasının üretimi geçti. |
+| Chrome ve üretim sunucusu | Misafir ve oturumlu fiziksel siparişler ile kargosuz hediye kartı siparişi onaya ulaştı. Kuponun reddi, uygulanması ve kayıtlı siparişte görünmesi doğrulandı. İade talebi oluşturuldu ve iptal edildi. Destek yanıtı açıldı ve okundu durumu sayfa yeniden açıldığında korundu. |
+| Yerel Auth ve Firestore emülatörleri | Örnek hesap ve sipariş oluşturuldu. Yeni koleksiyonların sahiplik kuralları, dijital siparişin kaydı ve dijital siparişe iade talebi açılmaması doğrulandı. |

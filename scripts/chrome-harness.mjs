@@ -1,8 +1,9 @@
 import { spawn } from 'node:child_process'
 import { once } from 'node:events'
 import { createServer } from 'node:http'
-import { readFile, stat } from 'node:fs/promises'
-import { extname, resolve, sep } from 'node:path'
+import { mkdtemp, readFile, rm, stat } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { extname, join, resolve, sep } from 'node:path'
 import { setTimeout as delay } from 'node:timers/promises'
 
 const mediaTypes = {
@@ -37,13 +38,20 @@ export async function openChrome() {
   const chrome = process.env.CHROME_PATH || (process.platform === 'win32'
     ? 'C:/Program Files/Google/Chrome/Application/chrome.exe'
     : 'google-chrome')
+  const profile = await mkdtemp(join(tmpdir(), 'kartal-chrome-'))
   const processHandle = spawn(chrome, [
-    '--headless', '--disable-gpu', '--no-first-run', '--remote-debugging-pipe'
-  ], { stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe'] })
+    '--headless', '--disable-gpu', '--no-first-run', '--remote-debugging-pipe', '--user-data-dir=' + profile
+  ], { stdio: ['ignore', 'ignore', 'pipe', 'pipe', 'pipe'] })
   const pending = new Map()
   const listeners = []
   let messageId = 0
   let buffer = ''
+  let stderr = ''
+  processHandle.stderr.setEncoding('utf8')
+  processHandle.stderr.on('data', chunk => { stderr = (stderr + chunk).slice(-3000) })
+  processHandle.once('close', () => {
+    void rm(profile, { recursive: true, force: true, maxRetries: 3 }).catch(() => {})
+  })
 
   function rejectPending(error) {
     for (const request of pending.values()) request.reject(error)
@@ -51,7 +59,7 @@ export async function openChrome() {
   }
 
   processHandle.on('error', rejectPending)
-  processHandle.on('exit', code => rejectPending(new Error('Chrome kapandı: ' + code)))
+  processHandle.on('exit', code => rejectPending(new Error('Chrome kapandı: ' + code + '\n' + stderr.trim())))
   processHandle.stdio[3].on('error', rejectPending)
   processHandle.stdio[4].setEncoding('utf8')
   processHandle.stdio[4].on('data', chunk => {

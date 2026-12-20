@@ -66,3 +66,7 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 ## Kapsam ve ana sayfa durumları
 
 Codex, görünür mağaza bağlantılarını, giriş penceresini ve boş mini sepeti inceleyip yerel karşılıkları dokümana işledi. Ana sayfanın ürün ve banner isteklerinde bekleme, boş sonuç ve hata ayrıldı. İlk HTTP denetimi, eski bir adresin beklenen yönlendirmeyi döndürmediğini gösterdi. Hesap ve servis adresleri Nuxt rota kurallarına alındı ve hedefleri yerel üretim sunucusunda sınandı. Chrome’da boş ve hatalı API yanıtlarıyla ana sayfa davranışı, Firebase emülatöründe geçici bir hesapla şifre değişimi kontrol edildi. GitHub teslim adresi yerel `origin` ve kimlik doğrulanmış `git ls-remote` sonucu ile eşleştirildi.
+
+## İade, kupon, mesaj ve hediye kartı
+
+İstem, PDF denetiminde örnek ekran olarak kalan dört akışı tamamlamayı ve temiz kurulumdan sipariş onayına kadar sınamayı istedi. Codex, iade ve destek mesajı verilerini hesap alt koleksiyonlarına bağladı. Örnek kuponu fiyat hesabına ve siparişe, hediye kartı teslimatını sepet ve ödeme adımlarına ekledi. Firestore emülatöründe hesap sahipliği, dijital sipariş ve iade kuralları sınandı. Chrome testinde kupon düğmesi seçicisi hesap menüsündeki çıkış düğmesine de eşleştiği için seçici kupon kartına daraltıldı.

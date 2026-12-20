@@ -32,6 +32,15 @@ Teslim projesi `kartal-yuvasi-ders`, planı **Spark**, Firestore bölgesi **euro
 
 `.env` Git dışında tutulur. Öğretim üyesi emülatör yolu ile bulut hesabı veya yerel Firebase yapılandırması olmadan hesap ve sipariş akışını inceleyebilir.
 
+### Örnek hesap ve hediye kartı akışları
+
+- İadelerim sayfasında ürün içeren bir sipariş seçip neden yazarak talep oluşturabilir ve talebi iptal edebilirsiniz.
+- Kuponlarım sayfasından veya sepetteki **İndirim Kodu** alanından `ATOLYE10` uygulanabilir. Kupon, kampanya düşüldükten sonra ürün tutarına %10 indirim sağlar. Hediye kartı, paket ve kargo ücretleri kapsam dışındadır.
+- Mesajlarım sayfasında örnek destek mesajı oluşturabilir, otomatik yanıtı açabilir ve okundu durumunu yeniden girişte görebilirsiniz.
+- Hediye kartında tutar, gönderen, alıcı, e-posta ve gönderim tarihi seçilir. Yalnızca dijital kart içeren siparişlerde fiziksel adres ve kargo gerekmez. E-posta teslimatı simüle edilir.
+
+Yeni hesap kayıtlarını ve dijital siparişi canlı Firebase’de kullanmak için güncel `firestore.rules` dosyasının ilgili projede yayımlanmış olması gerekir.
+
 ## Sayfalar ve render modları
 
 | Mod | Rotalar | Gerekçe |

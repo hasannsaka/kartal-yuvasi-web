@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict'
 import { deleteApp } from 'firebase/app'
 import { createUserWithEmailAndPassword, deleteUser, signInWithEmailAndPassword, signOut } from 'firebase/auth'
-import { deleteDoc, doc, getDocFromServer, setDoc, terminate } from 'firebase/firestore'
+import { deleteDoc, doc, getDocFromServer, setDoc, terminate, updateDoc } from 'firebase/firestore'
+import type { Order, ReturnRequest, SupportMessage } from '../types/commerce'
 import { firebaseCredentials, live, openSession } from './firebase-session'
 
 const { email, password } = firebaseCredentials()
@@ -52,6 +53,35 @@ try {
     await setDoc(review, feedback)
     assert.equal((await getDocFromServer(doc(visitor.db, 'reviews', review.id))).data()?.rating, 4)
     await assert.rejects(deleteDoc(doc(owner.db, 'reviews', review.id)), denied)
+    if (!live) {
+      const ownOrder = { ...order.data(), id: 'return-order' } as Order
+      await setDoc(doc(other.db, 'users', user.uid, 'orders', ownOrder.id), ownOrder)
+      const request: ReturnRequest = { id: ownOrder.id, reason: 'Örnek neden', createdAt: Date.now(), status: 'requested' }
+      const requestRef = doc(other.db, 'users', user.uid, 'returns', request.id)
+      const foreignReturn = doc(owner.db, 'users', user.uid, 'returns', request.id)
+      await assert.rejects(setDoc(foreignReturn, request), denied)
+      await assert.rejects(setDoc(doc(other.db, 'users', user.uid, 'returns', 'none'), { ...request, id: 'none' }), denied)
+      await setDoc(requestRef, request)
+      await assert.rejects(getDocFromServer(foreignReturn), denied)
+      await assert.rejects(updateDoc(requestRef, { reason: 'Değişiklik' }), denied)
+      await updateDoc(requestRef, { status: 'cancelled' })
+      assert.equal((await getDocFromServer(requestRef)).data()?.status, 'cancelled')
+      const digital: Order = { id: 'digital-order', createdAt: Date.now(), total: 1000, status: 'confirmed', shipping: 'digital',
+        items: [{ id: 'gift', name: 'Örnek kart', price: 1000, quantity: 1, giftCard: true }] }
+      await setDoc(doc(other.db, 'users', user.uid, 'orders', digital.id), digital)
+      await assert.rejects(setDoc(doc(other.db, 'users', user.uid, 'returns', digital.id), { ...request, id: digital.id }), denied)
+
+      const message: SupportMessage = { id: 'support', subject: 'Örnek konu', body: 'Örnek mesaj', createdAt: Date.now(), read: false }
+      const messageRef = doc(other.db, 'users', user.uid, 'messages', message.id)
+      const foreignMessage = doc(owner.db, 'users', user.uid, 'messages', message.id)
+      await setDoc(messageRef, message)
+      await assert.rejects(getDocFromServer(foreignMessage), denied)
+      await assert.rejects(updateDoc(foreignMessage, { read: true }), denied)
+      await updateDoc(messageRef, { read: true })
+      assert.equal((await getDocFromServer(messageRef)).data()?.read, true)
+      await setDoc(cart, { items: [], bagRequested: false, couponCode: 'ATOLYE10' })
+      assert.equal((await getDocFromServer(cart)).data()?.couponCode, 'ATOLYE10')
+    }
   } finally {
     await Promise.all([cart, favorites, address, review].map(async reference => {
       if ((await getDocFromServer(reference)).exists()) await deleteDoc(reference)
@@ -62,6 +92,7 @@ try {
   assert.equal(owner.auth.currentUser, null)
   await assert.rejects(getDocFromServer(profile), denied)
   console.log((live ? 'Canlı Firebase' : 'Emülatör') + ': kayıt, giriş, çıkış, sepet, favoriler, adres, örnek sipariş, hesap izolasyonu ve herkese açık yorum doğrulandı.')
+  if (!live) console.log('Emülatör: iade, mesaj, dijital sipariş ve kayıtlı kupon kuralları doğrulandı.')
 } finally {
   await Promise.all([owner, other, visitor].map(async ({ app, db }) => { await terminate(db); await deleteApp(app) }))
 }
