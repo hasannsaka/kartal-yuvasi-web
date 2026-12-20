@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { formatPrice } from '../../data/money'
+import { formatPrice, getCatalogDiscount, isValidPrice } from '../../data/money'
 import { computed } from 'vue'
 
 const props = defineProps({
@@ -8,33 +8,34 @@ const props = defineProps({
   priceFrom: Boolean
 })
 
-const discount = computed(() => {
-  if (!props.oldPrice) return 0
-
-  return Math.round(
-    (1 - props.price / props.oldPrice) * 100
-  )
+const discount = computed(() => getCatalogDiscount(props.price, props.oldPrice))
+const discountLabel = computed(() => {
+  if (discount.value === undefined) return ''
+  const whole = Math.round(discount.value)
+  if (whole === 0) return '<%1'
+  if (whole === 100) return '<%100'
+  return '%' + whole
 })
 </script>
 
 <template>
   <div class="price-container">
-    <span v-if="priceFrom" class="price-from">Başlangıç fiyatı</span>
+    <span v-if="priceFrom && isValidPrice(price)" class="price-from">Başlangıç fiyatı</span>
 
     <div class="prices">
 
-      <span v-if="oldPrice" class="old-price">
+      <span v-if="discount !== undefined && oldPrice !== undefined" class="old-price">
         {{ formatPrice(oldPrice) }}
       </span>
 
-      <span :class="{ 'sale-price': oldPrice }">
-        {{ formatPrice(price) }}
+      <span :class="{ 'sale-price': discount !== undefined }">
+        {{ isValidPrice(price) ? formatPrice(price) : 'Fiyat bilgisi yok' }}
       </span>
 
     </div>
 
-    <div v-if="oldPrice" class="discount">
-      %{{ discount }} İndirim
+    <div v-if="discount !== undefined" class="discount">
+      {{ discountLabel }} İndirim
     </div>
 
   </div>

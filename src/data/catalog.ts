@@ -1,6 +1,7 @@
 import { catalogCategories, slugify } from './categories.js'
 import type { CatalogList, Product, CatalogFilters, CatalogField } from '../../types/commerce'
 import { bestSellerProducts } from './products.js'
+import { getCatalogDiscount } from './money.js'
 
 export const catalogSortOptions = [
   { value: 'newest', label: 'En yeniler' },
@@ -24,7 +25,10 @@ const archiveItemAliases: Record<string, string> = { 'aksesuar-rozet': 'rozet', 
 
 export function getCatalogProducts(category: string, section: string | undefined, item: string | undefined, snapshot: CatalogList) {
   const { items, supplementary, orderedSections } = snapshot
-  const source = section ? [...items, ...supplementary] : items
+  const candidates = section ? [...items, ...supplementary] : items
+  const source = category === 'indirim' || section === 'indirimli'
+    ? candidates.filter(product => getCatalogDiscount(product.price, product.oldPrice) !== undefined)
+    : candidates
   const ordered = section && orderedSections?.[[section, item].filter(Boolean).join('/')]
   if (ordered) {
     const byCode = new Map(source.map(product => [product.code, product]))
@@ -32,11 +36,10 @@ export function getCatalogProducts(category: string, section: string | undefined
   }
 
   const results = source.filter(product => {
-    if (category === 'indirim' && (product.oldPrice ?? 0) <= product.price) return false
     if (section === 'one-cikanlar') return product.featured
     if (section === 'yeni-urunler') return product.isNew
     if (section === 'hediyelik-esya') return product.gift
-    if (section === 'indirimli') return (product.oldPrice ?? 0) > product.price
+    if (section === 'indirimli') return true
     if (!section) return true
 
     const sectionItems = product.sectionsByAudience?.[category]?.[section]

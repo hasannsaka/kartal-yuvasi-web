@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue'
 import { useCatalogStore } from '../../stores/catalog'
-import { formatPrice } from '../../data/money'
+import ProductPrice from '../atoms/ProductPrice.vue'
 
 const catalog = useCatalogStore()
 const panel = ref<HTMLDialogElement>()
@@ -21,7 +21,7 @@ watch(() => catalog.preview, item => {
       <div>
         <h2 id="preview-title">{{ catalog.preview.name }}</h2>
         <p>{{ catalog.preview.description }}</p>
-        <p>{{ formatPrice(catalog.preview.price) }}</p>
+        <ProductPrice :price="catalog.preview.price" :old-price="catalog.preview.oldPrice" :price-from="catalog.preview.priceFrom" />
         <div class="market-stack">
           <NuxtLink class="market-button" :to="'/urunler/' + catalog.preview.slug">Ürün detayına git</NuxtLink>
           <button class="market-button market-button--secondary" type="button" @click="catalog.closePreview">Kapat</button>

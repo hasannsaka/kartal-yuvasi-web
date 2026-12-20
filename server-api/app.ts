@@ -10,6 +10,7 @@ import type { ApiError, ApiSuccess, Brand, Pagination, Product } from '../types/
 import { slugify } from '../src/data/categories'
 import { productAliases } from '../src/data/products'
 import { prepareSearchCatalog, matchSearchProducts } from '../src/data/searchMatching'
+import { getCatalogDiscount } from '../src/data/money'
 
 const products: Product[] = productsJson as Product[]
 const brands: Brand[] = brandsJson
@@ -26,7 +27,7 @@ function failure(res: Response<ApiError>, status: number, code: string, message:
 }
 
 function belongs(product: Product, category: string) {
-  if (category === 'indirim') return (product.oldPrice ?? 0) > product.price
+  if (category === 'indirim') return getCatalogDiscount(product.price, product.oldPrice) !== undefined
   if (product.collections?.includes(category)) return true
   if (product.separateCollection) return false
   return product.category === category || Boolean(product.audiences?.includes(category))

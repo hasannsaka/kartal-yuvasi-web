@@ -8,7 +8,7 @@ import GiftDeliveryDetails from '../components/molecules/GiftDeliveryDetails.vue
 import { useCartStore } from '../stores/cart'
 import { useAuthStore } from '../stores/auth'
 import { useCheckoutStore } from '../stores/checkout'
-import { formatPrice } from '../data/money'
+import { formatPrice, toCents } from '../data/money'
 import type { Address, Order } from '~/types/commerce'
 
 const route = useRoute()
@@ -24,6 +24,7 @@ const isPayment = computed(() => route.name === 'checkout-payment')
 const title = computed(() => isSummary.value ? 'Sipariş onayı' : isPayment.value ? 'Ödeme' : 'Adres ve kargo')
 const deliveryReady = computed(() => cart.digitalOnly || checkout.validAddress)
 const shippingPrice = computed(() => cart.digitalOnly ? 0 : checkout.shippingPrice)
+const orderTotal = computed(() => (toCents(cart.finalPrice) + toCents(shippingPrice.value)) / 100)
 const giftCards = computed(() => cart.items.filter(item => item.giftDelivery))
 const confirmedGiftCards = computed(() => checkout.order?.items.filter(item => item.giftDelivery) ?? [])
 const orderId = ref('')
@@ -48,7 +49,7 @@ async function complete() {
   if (!deliveryReady.value || !checkout.payment || !cart.items.length || checkout.order) return
   orderId.value ||= crypto.randomUUID()
   const order: Order = {
-    id: orderId.value, createdAt: Date.now(), total: Math.round((cart.finalPrice + shippingPrice.value) * 100) / 100,
+    id: orderId.value, createdAt: Date.now(), total: orderTotal.value,
     status: 'confirmed', shipping: cart.digitalOnly ? 'digital' : checkout.shipping,
     ...(cart.digitalOnly ? {} : { address: { ...checkout.address } }),
     ...(cart.couponDiscount ? { coupon: { code: cart.couponCode, discount: cart.couponDiscount } } : {}),
@@ -143,7 +144,7 @@ async function complete() {
           <h2>Sepet tutarı</h2>
           <CartTotals :total-price="cart.totalPrice" :campaign-discount="cart.campaignDiscount" :coupon-discount="cart.couponDiscount" :final-price="cart.finalPrice" />
           <p v-if="!cart.digitalOnly">Kargo · {{ formatPrice(shippingPrice) }}</p>
-          <strong>Sipariş toplamı · {{ formatPrice(cart.finalPrice + shippingPrice) }}</strong>
+          <strong>Sipariş toplamı · {{ formatPrice(orderTotal) }}</strong>
         </aside>
       </div>
     </div>

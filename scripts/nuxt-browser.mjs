@@ -7,6 +7,7 @@ const base = process.env.KARTAL_URL ?? 'http://127.0.0.1:3000'
 const browser = await openChrome()
 const issues = []
 const captureDirectory = process.env.KARTAL_CAPTURE_DIR
+const homeShirt = '.product-card[href="/urunler/erkek-ic-saha-forma-ka-0001"]'
 browser.on(({ method, params }) => {
   if (method === 'Runtime.exceptionThrown') issues.push(params.exceptionDetails.exception?.description ?? params.exceptionDetails.text)
   if (method === 'Runtime.consoleAPICalled') {
@@ -41,6 +42,12 @@ async function fill(selector, value) {
 }
 async function text(selector, expected) {
   await until(browser, 'document.querySelector(' + JSON.stringify(selector) + ')?.textContent.includes(' + JSON.stringify(expected) + ')', 15000)
+}
+
+async function assertRegularPrice(selector, price) {
+  await text(selector + ' .prices > span:last-child', price)
+  assert.equal(await evaluate(browser, '!!document.querySelector(' +
+    JSON.stringify(selector + ' :is(.old-price,.discount,.sale-price)') + ')'), false, selector)
 }
 
 async function capture(name) {
@@ -175,6 +182,7 @@ try {
 
   await go('/erkek', '.catalog-products')
   assert.equal(await evaluate(browser, 'document.querySelectorAll(".product-card--listing").length'), 12)
+  await assertRegularPrice('.catalog-products ' + homeShirt, '1.850,00')
   await click('.catalog-more button')
   await until(browser, 'document.querySelectorAll(".product-card--listing").length === 24')
   await click('.sort-buttons button:nth-child(2)')
@@ -200,9 +208,43 @@ try {
   await click('.market-list a[href="/markalar/kartal-atolye"]')
   await text('h1', 'Kartal Atölye')
   await go('/indirim', '.catalog-page')
+  const saleResponse = await fetch(base + '/catalog-api/categories/indirim/products?limit=100')
+  assert.equal(saleResponse.status, 200)
+  const sale = (await saleResponse.json()).data
+  assert.equal(sale.length, 52)
+  await text('.result-count', '52 ürün')
+  for (const count of [24, 36, 48, 52]) {
+    await click('.catalog-more button')
+    await until(browser, 'document.querySelectorAll(".catalog-products .product-card").length === ' + count)
+  }
+  const saleCards = await evaluate(browser, `Array.from(document.querySelectorAll('.catalog-products .product-card'), card => ({
+    slug: card.pathname.split('/').pop(),
+    oldPrice: card.querySelector('.old-price')?.textContent.trim(),
+    current: card.querySelector('.sale-price')?.textContent.trim(),
+    discount: card.querySelector('.discount')?.textContent.trim()
+  }))`)
+  const money = new Intl.NumberFormat('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+  assert.deepEqual(new Set(saleCards.map(card => card.slug)), new Set(sale.map(product => product.slug)))
+  const offers = new Map(sale.map(product => [product.slug, product]))
+  for (const card of saleCards) {
+    const offer = offers.get(card.slug)
+    assert.ok(offer.oldPrice > offer.price)
+    assert.equal(card.oldPrice, money.format(offer.oldPrice) + ' ₺')
+    assert.equal(card.current, money.format(offer.price) + ' ₺')
+    assert.equal(card.discount, '%' + Math.round((offer.oldPrice - offer.price) / offer.oldPrice * 100) + ' İndirim')
+  }
+  await go('/urunler/cocuk-ic-saha-forma-ka-0004', '.heading-price')
+  await text('.heading-price .old-price', '1.726,00')
+  await text('.heading-price .sale-price', '1.450,00')
+  await text('.heading-price .discount', '%16')
+  await go('/urunler/cocuk-deplasman-forma-ka-0005', '.heading-price')
+  await assertRegularPrice('.heading-price', '1.450,00')
+  await text('.basket-discount', '1.087,50')
   await go('/kampanyalar', '.campaign-link')
   await go('/satis-noktalarimiz', '.store-directory')
   await go('/', '.hero-slider')
+  await assertRegularPrice(homeShirt, '1.850,00')
+  await text('.jersey-form .purchase-row strong', '1.850,00')
   await evaluate(browser, 'document.querySelector("#forma-tasarla").scrollIntoView({ block: "center" })')
   await submit('.jersey-form')
   await text('.warning-toast', 'beden')
@@ -216,6 +258,7 @@ try {
   await until(browser, 'document.querySelector(".jersey-stage > img")?.naturalWidth > 0')
   await text('.jersey-stage .print-name', 'KARTAL')
   await text('.jersey-stage .print-number', '10')
+  await text('.jersey-form .purchase-row strong', '2.100,00')
   await capture('06-forma-baskisi')
 
   await click('.search-trigger')
@@ -223,13 +266,17 @@ try {
   await fill('#search-query', 'forma')
   await submit('#site-search form')
   await find('.catalog-products a')
+  await assertRegularPrice('.catalog-products ' + homeShirt, '1.850,00')
   await capture('07-arama')
-  await click('.quick-preview-button')
+  await click('.catalog-products li:has(' + homeShirt + ') .quick-preview-button')
   await find('dialog[open][aria-labelledby="preview-title"]')
+  await assertRegularPrice('dialog[open][aria-labelledby="preview-title"]', '1.850,00')
   await capture('08-hizli-onizleme')
   await click('dialog[open] a')
   await find('.detail-add-button:not([disabled])')
   const productPath = await evaluate(browser, 'location.pathname')
+  assert.equal(productPath, '/urunler/erkek-ic-saha-forma-ka-0001')
+  await assertRegularPrice('.heading-price', '1.850,00')
   await find('.product-gallery .thumbnails button:nth-child(2)')
   const alternative = await evaluate(browser, 'document.querySelector(".product-gallery .thumbnails button:nth-child(2) img").src')
   await click('.product-gallery .thumbnails button:nth-child(2)')
@@ -250,6 +297,9 @@ try {
   await text('main', 'Sepete Git')
   await capture('11-sepete-ekleme')
   await go('/c/cart-summary', '.confirm')
+  await text('.cart-item .item-prices strong', '1.850,00')
+  await click('.cart-item button[aria-label="Aynı ürünü ekle"]')
+  await text('.totals .total dd', '3.700,00')
   await click('.coupon-toggle')
   await fill('.coupon-input input', 'HATALI')
   await submit('.coupon-input')
@@ -259,6 +309,8 @@ try {
   await text('.coupon [role="status"]', 'ATOLYE10 uygulandı')
   await go('/c/cart-summary', '.confirm')
   await text('.coupon [role="status"]', 'ATOLYE10 uygulandı')
+  await text('.totals .discount dd', '370,00')
+  await text('.totals .total dd', '3.330,00')
   await capture('12-sepet')
   await click('.confirm')
   await until(browser, 'location.pathname === "/c/delivery"')
@@ -272,6 +324,7 @@ try {
   for (const [index, value] of entries.entries()) {
     await fill('[name="delivery-' + addressFields[index] + '"]', value)
   }
+  await fill('.checkout-demo .address-fields label:last-of-type select', 'express')
   await capture('13-adres-ve-kargo')
   await submit('.checkout-demo form')
   await text('h1', 'Ödeme')
@@ -282,9 +335,11 @@ try {
   await submit('.checkout-demo form')
   await text('h1', 'Sipariş onayı')
   await text('.totals', 'Kupon')
+  await text('.checkout-grid aside > strong', '3.409,00')
   await capture('15-siparis-ozeti')
   await click('.checkout-demo button.market-button')
   await text('h2', 'Siparişiniz onaylandı')
+  await text('.checkout-demo .market-panel', '3.409,00')
   await capture('16-siparis-onayi')
   await go('/hediye-karti', '.gift-form')
   await submit('.gift-form')
@@ -321,6 +376,7 @@ try {
   await click('.checkout-demo button.market-button')
   await text('h2', 'Siparişiniz onaylandı')
   await text('.checkout-demo .gift-delivery-details', 'İyi ki varsın')
+  await text('.checkout-demo .market-panel', '1.000,00')
   console.log('Kuponlu fiziksel sipariş ve kargosuz hediye kartı siparişi onaya kadar geçti.')
   if (process.env.KARTAL_FIREBASE === 'true') {
     await go('/kayit', '.auth-frame form')
@@ -377,6 +433,7 @@ try {
     await click('.account-navigation a[href="/hesabim/favoriler"]')
     await text('h1', 'Favorilerim')
     await find('.favorite-products li')
+    await assertRegularPrice('.favorite-products ' + homeShirt, '1.850,00')
     await click('.favorite-products li button')
     await text('.account-frame', 'Henüz favori ürünün yok')
     await click('.account-navigation a[href="/hesabim/yorumlar"]')

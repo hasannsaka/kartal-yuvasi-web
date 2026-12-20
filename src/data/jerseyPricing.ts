@@ -1,4 +1,5 @@
-export const jerseyBasePrices = {
+// Cart rows saved before basePrice and printFee were recorded can still carry these prices.
+export const legacyJerseyBasePrices = {
   Erkek: 6099,
   Çocuk: 4799
 }

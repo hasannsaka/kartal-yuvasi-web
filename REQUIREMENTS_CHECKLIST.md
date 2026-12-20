@@ -88,3 +88,11 @@
 | `npm run build` ve `npm run generate` | Üretim derlemesi ve 20 statik sayfa/veri rotasının üretimi geçti. |
 | Chrome ve üretim sunucusu | Misafir ve oturumlu fiziksel siparişler ile kargosuz hediye kartı siparişi onaya ulaştı. Kuponun reddi, uygulanması ve kayıtlı siparişte görünmesi doğrulandı. İade talebi oluşturuldu ve iptal edildi. Destek yanıtı açıldı ve okundu durumu sayfa yeniden açıldığında korundu. |
 | Yerel Auth ve Firestore emülatörleri | Örnek hesap ve sipariş oluşturuldu. Yeni koleksiyonların sahiplik kuralları, dijital siparişin kaydı ve dijital siparişe iade talebi açılmaması doğrulandı. |
+
+## Fiyat ve indirim denetimi
+
+- 261 ürünün fiyatları Express, arama dizini ve vitrin kopyalarında karşılaştırıldı. KA-0001’in 619 TL ve KA-0005’in 919 TL eski fiyat alanları kendi güncel fiyatlarının altındaydı. Doğrulanamayan eski fiyatlar üç veri kaynağından da kaldırıldı. Güncel fiyatlar sırasıyla 1.850 TL ve 1.450 TL. Katalogda 52 gerçek indirimli ve 209 karşılaştırma fiyatı olmayan ürün var.
+- Katalog indirimi, geçerli eski fiyatla güncel fiyat arasındaki farkın eski fiyata bölünmesiyle hesaplanır. İndirim listesiyle fiyat bileşeni aynı kuralı kullanır. Forma kampanyası katalogdaki baskısız ürün tutarına uygulanır. Sipariş özeti ve kayıt aynı kuruş hesabını kullanır. Eski fiyatlı forma sepet satırları, ilgili katalog ürünüyle eşleştiğinde sepet yüklenirken düzeltilir. Kayıtlı siparişler kendi tutarını korur.
+- İki adet 1.850 TL deplasman forması, 650 TL/adet baskı, 1 TL hediye paketi, 1.000 TL hediye kartı ve 79 TL hızlı kargo içeren otomatik senaryoda kampanya indirimi 925 TL, ATOLYE10 indirimi 407,50 TL ve sipariş toplamı 4.747,50 TL çıktı.
+- 14 otomatik test ve TypeScript denetimi geçti. Üretim çıktısında Chrome, 52 indirimli kartın fiyat ve oranlarını API ile eşleştirdi. KA-0001’in fiyatı ana sayfa, kategori, arama, önizleme, detay, favoriler ve sepette aynıydı. İki ürün, kupon ve hızlı kargo içeren fiziksel sipariş 3.409 TL, kargosuz hediye kartı siparişi 1.000 TL ile onaylandı. Oturumlu akışlar yerel Firebase emülatöründe geçti.
+- Katalog denetiminde 148 kategori adresi, 9 marka ve 261 ürün galerisi doğrulandı. Nuxt üretim derlemesi ve statik üretim geçti. Statik üretim 20 sayfa ve veri rotası çıkardı.

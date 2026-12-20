@@ -12,10 +12,29 @@ import featured from '../src/data/featuredCatalog.json' with { type: 'json' }
 import { catalogCategories, categorySections } from '../src/data/categories'
 import { getCatalogProducts } from '../src/data/catalog'
 import { categoryTiles, collectionBanners } from '../src/data/homeCollections'
+import { getCatalogDiscount, isValidPrice } from '../src/data/money'
 import type { Product } from '../types/commerce'
 
 const products = productsData as Product[]
 const file = (path: string) => readFile(new URL('../public' + path, import.meta.url))
+
+test('261 katalog ürününün fiyat çiftleri ve indirim sınıflandırması geçerlidir', () => {
+  assert.equal(products.length, 261)
+  assert.equal(new Set(products.map(product => product.code)).size, 261)
+  const discounted = products.filter(product => product.oldPrice !== undefined)
+  assert.equal(discounted.length, 52)
+  for (const product of products) {
+    assert.ok(isValidPrice(product.price), product.code)
+    const rate = getCatalogDiscount(product.price, product.oldPrice)
+    if (product.oldPrice === undefined) assert.equal(rate, undefined, product.code)
+    else assert.ok(rate !== undefined && rate > 0 && rate < 100, product.code)
+  }
+  const sample = products[0]
+  const stale = { ...sample, code: 'INVALID', price: 0, oldPrice: 200 }
+  const snapshot = { items: [...products, stale], supplementary: [], orderedSections: { indirimli: [stale.code, discounted[0].code] } }
+  assert.deepEqual(getCatalogProducts('indirim', undefined, undefined, snapshot), discounted)
+  assert.deepEqual(getCatalogProducts('erkek', 'indirimli', undefined, snapshot), [discounted[0]])
+})
 
 test('her ürün modelinin birincil fotoğrafı ve ikinci görünümü kendine ait', async () => {
   const seen = new Map<string, string>()
@@ -69,7 +88,7 @@ test('aktif kategori bağlantıları ve arşiv alt bağlantıları doğru ürün
     const category = catalogCategories.find(item => item.slug === slug)
     assert.ok(category, slug)
     const items = products.filter(product => slug === 'indirim'
-      ? (product.oldPrice ?? 0) > product.price
+      ? getCatalogDiscount(product.price, product.oldPrice) !== undefined
       : product.collections?.includes(slug) ||
         (!product.separateCollection && (product.category === slug || product.audiences?.includes(slug))))
     const snapshot = { items, supplementary: [] }

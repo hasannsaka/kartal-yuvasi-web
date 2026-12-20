@@ -70,3 +70,9 @@ Codex, görünür mağaza bağlantılarını, giriş penceresini ve boş mini se
 ## İade, kupon, mesaj ve hediye kartı
 
 İstem, PDF denetiminde örnek ekran olarak kalan dört akışı tamamlamayı ve temiz kurulumdan sipariş onayına kadar sınamayı istedi. Codex, iade ve destek mesajı verilerini hesap alt koleksiyonlarına bağladı. Örnek kuponu fiyat hesabına ve siparişe, hediye kartı teslimatını sepet ve ödeme adımlarına ekledi. Firestore emülatöründe hesap sahipliği, dijital sipariş ve iade kuralları sınandı. Chrome testinde kupon düğmesi seçicisi hesap menüsündeki çıkış düğmesine de eşleştiği için seçici kupon kartına daraltıldı.
+
+## Katalog fiyatları ve sipariş toplamı
+
+Kullanıcı, KA-0001 için görünen negatif oranın kaynağını bulmayı, 261 ürünü taramayı ve kuponlu siparişi doğrulamayı istedi. Codex, KA-0001 ve KA-0005 için güncel fiyatın altında kalan eski fiyatları Express verisi, vitrin kopyaları ve arama dizininde buldu. Fiyat geçmişini doğrulayan bir kaynak bulunmadığı için iki eski fiyat kaldırıldı. Ortak indirim hesabı liste, önizleme, detay ve indirim uçlarına bağlandı.
+
+Forma tasarımcısının ve sepet kampanyasının katalog dışındaki eski sabit fiyatlara dayandığı da görüldü. Tasarımcı katalog fiyatını, kampanya ürünün baskı öncesi tutarını kullanır. Bilinen eski forma fiyatları, ürünle eşleşen sepet satırı yeniden açıldığında güncellenir. Kupon, kampanya sonrası uygun ürün tutarına uygulanır. Regresyon testlerine negatif, sıfır ve geçersiz fiyatlar ile adet, baskı, hediye kartı, paket ve kargo hesapları eklendi.

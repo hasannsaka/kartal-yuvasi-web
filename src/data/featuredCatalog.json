@@ -44,7 +44,6 @@
       "featured": true,
       "isNew": true,
       "gift": false,
-      "oldPrice": 619,
       "gender": "Erkek",
       "jerseyVariantId": "home",
       "collections": [
@@ -259,7 +258,6 @@
       "featured": false,
       "isNew": true,
       "gift": false,
-      "oldPrice": 919,
       "gender": "Çocuk",
       "jerseyVariantId": "away",
       "collections": [
@@ -1001,7 +999,6 @@
       "featured": true,
       "isNew": true,
       "gift": false,
-      "oldPrice": 619,
       "gender": "Erkek",
       "jerseyVariantId": "home",
       "collections": [
@@ -1305,7 +1302,6 @@
       "featured": true,
       "isNew": true,
       "gift": false,
-      "oldPrice": 619,
       "gender": "Erkek",
       "jerseyVariantId": "home",
       "collections": [

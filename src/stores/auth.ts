@@ -9,6 +9,7 @@ import {
 } from 'firebase/firestore'
 import type { Address, CartItem, Order, ReturnRequest, Review, SupportMessage, UserProfile } from '../../types/commerce'
 import { demoCoupon } from '../data/coupons'
+import { readValidCartItems } from '../data/cartPricing'
 import type { useCartStore } from './cart'
 import type { useFavoritesStore } from './favorites'
 import type { useUiStore } from './ui'
@@ -98,7 +99,7 @@ export const useAuthStore = defineStore('auth', () => {
           if (savedProfile.exists()) profile.value = savedProfile.data() as UserProfile
           const saved = savedCart.data() as { items?: CartItem[]; bagRequested?: boolean; couponCode?: string } | undefined
           const savedCodes = savedFavorites.data()?.codes as string[] | undefined
-          const newItems = new Map([...(saved?.items ?? []), ...guestItems].map(line => [line.id, line]))
+          const newItems = new Map([...readValidCartItems(saved?.items), ...guestItems].map(line => [line.id, line]))
           synchronized = true
           cart.$patch({
             items: [...newItems.values()].slice(0, 100),

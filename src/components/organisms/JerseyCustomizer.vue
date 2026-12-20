@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { CartItem, JerseyAudience } from '~/types/commerce'
-import { formatPrice } from '../../data/money'
+import { formatPrice, isValidPrice, toCents } from '../../data/money'
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
 import JerseyOption from '../molecules/JerseyOption.vue'
 import JerseyDropdown from '../molecules/JerseyDropdown.vue'
@@ -10,7 +10,7 @@ import JerseyConfirmation from '../molecules/JerseyConfirmation.vue'
 import WarningToast from '../molecules/WarningToast.vue'
 import { useJerseyPrint } from '../../composables/useJerseyPrint'
 import { useCartStore } from '../../stores/cart'
-import { jerseyBasePrices, jerseyPrintFee } from '../../data/jerseyPricing'
+import { jerseyPrintFee } from '../../data/jerseyPricing'
 import { jerseyLeagueOptions, jerseyQuantityOptions, jerseySizes, jerseyVariants } from '../../data/jerseyVariants'
 import { findJerseyProduct } from '../../data/productDetails'
 
@@ -63,9 +63,12 @@ const jerseyImage = computed(() => {
     : jersey.front
 })
 
-const price = computed(() =>
-  jerseyBasePrices[gender.value] + (showBack.value ? jerseyPrintFee : 0)
-)
+const product = computed(() => findJerseyProduct(gender.value, selectedJersey.value.id))
+const price = computed(() => {
+  const basePrice = product.value?.price
+  if (!isValidPrice(basePrice)) return undefined
+  return (toCents(basePrice) + toCents(showBack.value ? jerseyPrintFee : 0)) / 100
+})
 
 const sizes = computed(() => jerseySizes[gender.value].map(label => ({ label, value: label })))
 
@@ -95,12 +98,15 @@ function requestAddToCart() {
     return
   }
 
+  const jersey = product.value
+  if (!jersey || price.value === undefined) {
+    warning.value = 'Geçerli ürün fiyatı bulunmuyor.'
+    return
+  }
   warning.value = ''
-
-  const product = findJerseyProduct(gender.value, selectedJersey.value.id)
   pendingItem.value = {
-    productId: product?.id,
-    slug: product?.slug,
+    productId: jersey.id,
+    slug: jersey.slug,
     id: JSON.stringify([
       'custom-jersey',
       selectedJersey.value.id,
@@ -110,10 +116,10 @@ function requestAddToCart() {
       printName.value,
       printNumber.value
     ]),
-    name: product?.name ?? gender.value + ' ' + selectedJersey.value.name + ' Forma',
+    name: jersey.name,
     image: frontImage.value,
     price: price.value,
-    basePrice: jerseyBasePrices[gender.value],
+    basePrice: jersey.price,
     printFee: showBack.value ? jerseyPrintFee : 0,
     quantity: quantity.value,
     size: size.value,
@@ -230,7 +236,7 @@ function applyProduct() {
           <p v-if="mobile && warning" class="designer-warning" role="alert">{{ warning }}</p>
           <div class="purchase-row">
 
-          <strong>{{ formatPrice(price) }}</strong>
+          <strong>{{ price === undefined ? 'Fiyat bilgisi yok' : formatPrice(price) }}</strong>
 
           <JerseyDropdown v-model="quantity" class="jersey-quantity" label="Adet" :options="jerseyQuantityOptions" />
 

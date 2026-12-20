@@ -7,12 +7,9 @@ import CartProductLink from './CartProductLink.vue'
 import CartItemExtras from '../molecules/CartItemExtras.vue'
 import GiftPackageDialog from '../molecules/GiftPackageDialog.vue'
 import GiftDeliveryDetails from '../molecules/GiftDeliveryDetails.vue'
-import { getCartPriceParts, getGiftPackageTotal, giftPackage } from '../../data/cartPricing'
+import { getCartPriceParts, getGiftPackageTotal, getItemCampaignDiscount, giftPackage } from '../../data/cartPricing'
 import { formatPrice } from '../../data/money'
-import {
-  useCartStore,
-  getItemCampaignDiscount
-} from '../../stores/cart'
+import { useCartStore } from '../../stores/cart'
 
 const props = defineProps({
   item: {

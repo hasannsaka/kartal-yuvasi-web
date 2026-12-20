@@ -1,15 +1,8 @@
 import { defineStore, type Pinia } from 'pinia'
 import type { CartItem } from '../../types/commerce'
-import { jerseyBasePrices, jerseyCampaign } from '../data/jerseyPricing.js'
-import { getGiftPackageTotal, giftPackage } from '../data/cartPricing.js'
+import { getGiftPackageTotal, getItemCampaignCents, giftPackage, readValidCartItems } from '../data/cartPricing.js'
 import { demoCoupon } from '../data/coupons.js'
-
-export function getItemCampaignDiscount(item: CartItem) {
-  if (item.jerseyVariantId !== jerseyCampaign.variantId) return 0
-  if (!item.gender || !jerseyCampaign.audiences.includes(item.gender)) return 0
-
-  return jerseyBasePrices[item.gender] * jerseyCampaign.rate * item.quantity
-}
+import { isValidPrice, toCents } from '../data/money.js'
 
 const cartStorageKey = 'kartal-yuvasi:cart:v1'
 const bagStorageKey = 'kartal-yuvasi:bag:v1'
@@ -34,15 +27,7 @@ function readBagPreference() {
 function readCartItems(): CartItem[] {
   try {
     const items = JSON.parse(sessionStorage.getItem(cartStorageKey) ?? "[]")
-    if (!Array.isArray(items)) return []
-
-    return items.filter(item =>
-      typeof item?.id === 'string' &&
-      Number.isFinite(item.price) &&
-      item.price >= 0 &&
-      Number.isSafeInteger(item.quantity) &&
-      item.quantity > 0
-    )
+    return readValidCartItems(items)
   } catch {
     return []
   }
@@ -75,12 +60,13 @@ export const useCartStore = defineStore('cart', {
 
   getters: {
     digitalOnly: state => state.items.length > 0 && state.items.every(item => item.giftCard && item.giftDelivery),
-    couponEligible: state => state.items.some(item => !item.giftCard && item.price > getItemCampaignDiscount(item) / item.quantity),
+    couponEligible: state => state.items.some(item =>
+      !item.giftCard && toCents(item.price) * item.quantity > getItemCampaignCents(item)),
     couponDiscount(): number {
       if (this.couponCode !== demoCoupon.code) return 0
-      const eligible = this.items.reduce((sum, item) =>
-        item.giftCard ? sum : sum + Math.max(0, item.price * item.quantity - getItemCampaignDiscount(item)), 0)
-      return Math.round(eligible * demoCoupon.rate * 100) / 100
+      const eligibleCents = this.items.reduce((sum, item) =>
+        item.giftCard ? sum : sum + toCents(item.price) * item.quantity - getItemCampaignCents(item), 0)
+      return Math.round(eligibleCents * demoCoupon.rate) / 100
     },
     totalQuantity: (state) =>
       state.items.reduce(
@@ -89,21 +75,14 @@ export const useCartStore = defineStore('cart', {
 
     totalPrice: (state) =>
       state.items.reduce(
-        (sum, item) => sum + item.price * item.quantity + getGiftPackageTotal(item), 0
-      ),
-
-    campaignDiscount: (state) =>
-      Math.round(
-        state.items.reduce(
-          (sum, item) => sum + getItemCampaignDiscount(item),
-          0
-        ) * 100
+        (sum, item) => sum + toCents(item.price) * item.quantity + toCents(getGiftPackageTotal(item)), 0
       ) / 100,
 
+    campaignDiscount: (state) =>
+      state.items.reduce((sum, item) => sum + getItemCampaignCents(item), 0) / 100,
+
     finalPrice(): number {
-      return Math.round(
-        (this.totalPrice - this.campaignDiscount - this.couponDiscount) * 100
-      ) / 100
+      return (toCents(this.totalPrice) - toCents(this.campaignDiscount) - toCents(this.couponDiscount)) / 100
     }
   },
 
@@ -127,7 +106,7 @@ export const useCartStore = defineStore('cart', {
     addItem(product: Omit<CartItem, 'quantity'> & { quantity?: number }) {
       const quantity = Number(product.quantity ?? 1)
 
-      if (!Number.isSafeInteger(quantity) || quantity < 1) {
+      if (!isValidPrice(product.price) || !Number.isSafeInteger(quantity) || quantity < 1) {
         return
       }
 

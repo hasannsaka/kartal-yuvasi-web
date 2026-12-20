@@ -4,9 +4,10 @@ import type { CartItem, PrintPreview, Product } from '~/types/commerce'
 import { computed, ref, watch } from 'vue'
 import JerseyConfirmation from '../molecules/JerseyConfirmation.vue'
 import WarningToast from '../molecules/WarningToast.vue'
-import { getItemCampaignDiscount, useCartStore } from '../../stores/cart'
+import { useCartStore } from '../../stores/cart'
+import { getItemCampaignDiscount } from '../../data/cartPricing'
 import { jerseyCampaign, jerseyPrintFee } from '../../data/jerseyPricing'
-import { formatPrice } from '../../data/money'
+import { formatPrice, isValidPrice, toCents } from '../../data/money'
 
 const props = defineProps({
   product: { type: Object as PropType<Product>, required: true },
@@ -26,9 +27,10 @@ const pendingItem = ref<CartItem | null>(null)
 const requiresSize = computed(() => props.product.requiresSize !== false)
 const sizes = computed(() => props.product.sizes ?? [])
 const availableSizes = computed(() => props.product.availableSizes ?? sizes.value)
-const purchaseBlocked = computed(() => props.product.inStock === false || (requiresSize.value && !availableSizes.value.length))
+const purchaseBlocked = computed(() => !isValidPrice(props.product.price) ||
+  props.product.inStock === false || (requiresSize.value && !availableSizes.value.length))
 const printFee = computed(() => props.print?.active ? jerseyPrintFee : 0)
-const unitPrice = computed(() => props.product.price + printFee.value)
+const unitPrice = computed(() => (toCents(props.product.price) + toCents(printFee.value)) / 100)
 const campaignDiscount = computed(() => getItemCampaignDiscount({ ...props.product, quantity: 1 }))
 
 watch(size, () => { warning.value = ''; added.value = false })
@@ -109,6 +111,9 @@ function requestAdd() {
 
       <p v-if="product.inStock === false" class="purchase-unavailable">
         Bu ürün katalog kontrolünde stokta görünmüyordu.
+      </p>
+      <p v-else-if="!isValidPrice(product.price)" class="purchase-unavailable">
+        Geçerli ürün fiyatı bulunmuyor.
       </p>
       <p v-else-if="purchaseBlocked" class="purchase-unavailable">
         Bu ürün için doğrulanmış beden seçeneği henüz bulunmuyor.

@@ -51,6 +51,19 @@ test('ürün ve kategori sorguları fiyat süzme, sıralama ve sayfalama uygular
   }
 })
 
+test('indirim uçları yalnızca gerçekten indirimli 52 ürünü döndürür', async () => {
+  const { data: sale } = await read<Product[]>('/categories/indirim/products?limit=100')
+  assert.equal(sale.length, 52)
+  assert.ok(sale.every(product => product.price > 0 && (product.oldPrice ?? 0) > product.price))
+  const { data: listed } = await read<Product[]>('/products?category=indirim&limit=100')
+  assert.deepEqual(listed, sale)
+  for (const [slug, price] of [['erkek-ic-saha-forma-ka-0001', 1850], ['cocuk-deplasman-forma-ka-0005', 1450]] as const) {
+    const { data: product } = await read<Product>('/products/' + slug)
+    assert.equal(product.price, price)
+    assert.equal(product.oldPrice, undefined)
+  }
+})
+
 test('API hataları durum kodu ve tutarlı gövde döndürür', async () => {
   for (const [path, status, code] of [
     ['/products?sort=invalid', 400, 'INVALID_QUERY'],

@@ -27,7 +27,7 @@ function add(product: Product) {
         </RouterLink>
         <div>
           <RouterLink class="companion-name" :to="productLocation(product)">{{ product.name }}</RouterLink>
-          <ProductPrice :price="product.price" />
+          <ProductPrice :price="product.price" :old-price="product.oldPrice" />
         </div>
         <button type="button" :aria-label="product.name + ' sepete ekle'" @click="add(product)">Sepete Ekle</button>
       </li>
