@@ -1,22 +1,22 @@
 # Teslim öncesi teknik kontrol
 
-Ödev belgesinin yedi sayfası ve son kontrol listesi, yerel `358008a` sürümünün kaynak koduyla karşılaştırıldı. Denetim öncesinde 79 yerel commit vardı. Temiz npm doğrulaması, Git anlık görüntüsünden çıkarılan, `.env` ve mevcut `node_modules` içermeyen bir kopyada Node 24.24.0 ile yapıldı. Yeni bir görsel karşılaştırma yapılmadı.
+Ödev belgesinin yedi sayfası ve son kontrol listesi Nuxt 3 teslim sürümüyle karşılaştırıldı. GitHub tabanı `a68d8a9` üzerinde 84 commit içeriyordu. Aşağıdaki kaynak envanteri güncel, önceki ayrıntılı taramalar ve son çalıştırma kanıtları ilgili satırlarda belirtilmiştir.
 
 ## PDF Bölüm 1–6
 
 | Gereksinim | Sonuç ve kanıt |
 |---|---|
-| Vue 3, Nuxt 3, Composition API, strict TypeScript | Nuxt 3.21.11 ve Pinia 4. Kaynak ve testlerde 183 dosya TypeScript AST ve Vue ayrıştırıcısıyla tarandı. 128 Vue dosyasında `script setup lang="ts"`, sıfır açık `any` ve `types/commerce.ts` içinde 30 merkezi tip/arayüz. `tsconfig.json` ve `nuxt.config.ts` strict modu etkinleştiriyor. |
-| Sayfa, yerleşim, yönlendirme | 28 dosya sayfası, dört Nuxt layout ve dört yerleşim bileşeni. Altı dinamik dosya, hesap ve ödeme altında iç içe rotalar. Dört middleware içinde giriş, konuk, dolu sepet ve eski rota korumaları. |
-| Atomic Design | 15 atom, 26 molecule ve 35 organism. AST taraması atom/molecule’de store/API bağımlılığı, ters bileşen içe aktarımı veya template katmanında doğrudan veri erişimi bulmadı. Örnekler `BaseIcon.vue`, `ProductActions.vue`, `AppFooter.vue` ve `MainTemplate.vue`. |
+| Vue 3, Nuxt 3, Composition API, strict TypeScript | Nuxt 3.21.11 ve Pinia 4. Güncel AST taramasında 130 Vue dosyasının tamamı `script setup lang="ts"` kullandı. 56 TypeScript dosyasıyla birlikte taramada açık `any` bulunmadı. Ayrıca `types/commerce.ts` içinde 30 merkezi tip/arayüz. `tsconfig.json` ve `nuxt.config.ts` strict modu etkinleştiriyor. |
+| Sayfa, yerleşim, yönlendirme | 29 dosya sayfası, dört Nuxt layout ve dört yerleşim bileşeni. Altı dinamik dosya, hesap ve ödeme altında iç içe rotalar. Dört middleware içinde giriş, konuk, dolu sepet ve eski rota korumaları. |
+| Atomic Design | 15 atom, 26 molecule ve 36 organism. Önceki AST taraması atom/molecule’de store/API bağımlılığı, ters bileşen içe aktarımı veya template katmanında doğrudan veri erişimi bulmadı. Örnekler `BaseIcon.vue`, `ProductActions.vue`, `AppFooter.vue` ve `MainTemplate.vue`. |
 | Pinia ve composable | Yedi store, sekiz composable. `src/stores/` altında auth, cart, favorites, catalog ve ui mevcut. |
 | SSR 6, SSG 4, CSR 2 ve SEO | `nuxt.config.ts` içinde katalog grupları dışında on açık SSR rota kuralı, yedi SSG bilgi sayfası ve hesap, ödeme ve kimlik için CSR kuralları. Herkese açık ekranlarda `useStoreSeo` ve genel `useSeoMeta`; `README.md` rota ve gerekçe listesi içerir. Tarayıcı testi örneklenen akışlarda hidrasyon/konsol hatası bildirmedi. |
-| Yükleme, hata ve boş durumlar | Kategori, arama, ürün, marka, kampanya ve hesap ekranlarında bu dallar kaynakta mevcut. Ana sayfa ilk katalog isteğini bekler, hata durumunda örnek veri ve durum mesajı gösterir. PDF’nin tüm veri çeken ekranlarda ayrı yükleme/hata/boş durum koşulu her ekran için bağımsız olarak doğrulanmadı. |
+| Yükleme, hata ve boş durumlar | Aramada Chrome ile geciken istek, HTTP 503 ve eşleşmeyen sorgu test edildi. Yükleme, hata ve boş sonuç arayüzleri görüldü. Ana sayfa ilk katalog isteğini bekler, hata durumunda örnek veri ve durum mesajı gösterir. PDF’nin tüm veri çeken ekranlarda ayrı yükleme/hata/boş durum koşulu her ekran için bağımsız olarak doğrulanmadı. |
 | Express, JSON, CORS ve örnek veri | `server-api/app.ts` içinde 15 GET ucu, CORS ve tipli yanıt sözleşmesi. Ürün, kategori, marka ve arama listelerinde filtre, sıralama ve sayfalama uygulanıyor. Yerel API 261 ürün, 18 kategori ve dokuz marka döndürdü. [Kategori adresleri](docs/KATALOG-TESLIM-SAYIMI.md). |
-| Firebase Auth, 4+ Firestore koleksiyonu ve örnek sipariş | Altı koleksiyon yolu `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`. [İstemci eklentisi](plugins/firebase.client.ts) `.env` ve `runtimeConfig.public` ile çalışıyor. `kartal-yuvasi-ders` Spark projesi, Analytics kapalı, Firestore Frankfurt. Canlı test örnek siparişi okudu, yabancı hesabın özel kayıtlara erişimini reddetti. Yorum okuma açık, yorum değiştirme sahiplikle sınırlı. Emülatör akışı da önceki kurulumda doğrulandı. |
+| Firebase Auth, 4+ Firestore koleksiyonu ve örnek sipariş | Altı koleksiyon yolu `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`. [İstemci eklentisi](plugins/firebase.client.ts) `.env` ve `runtimeConfig.public` ile çalışıyor. `kartal-yuvasi-ders` Spark projesi, Analytics kapalı, Firestore Frankfurt. Son canlı test örnek siparişi okudu, yabancı hesabın özel kayıtlara erişimini reddetti. Yorum okuma açık, yorum değiştirme sahiplikle sınırlı. Emülatör akışı önceki kurulumda doğrulandı. Bu turda temiz klonda canlı Firebase sınandı. |
 | Formlar ve duyarlılık | `AuthForm.vue`, `AddressBook.vue`, `CheckoutDemoPage.vue` içinde giriş, kayıt, adres ve ödeme için istemci doğrulaması ve hata mesajları. Tarayıcı paketi 390, 768, 1440 ve 1920 pikselde işlevsel kontroller çalıştırdı. |
 | Referans, kapsam ve etik | Yerel katalog, özgün örnek görseller ve simüle stok/kargo/ödeme kullanılır. Katalog veri akışı kaynakta yerel Express’e gider. Hedef sitenin tüm güncel ekranlarının ve birebir görsel benzerliğin doğrulanması bu teknik tura dahil değildi. Site onayı öğretim üyesine bağlı. |
-| Ortam ve gizlilik | `.env.example` dört boş web istemcisi alanı, emülatör seçeneği ve boş canlı test hesabı alanları içeriyor. `git rev-list --objects --all` ile erişilebilir 1.075 blob tarandı. Ortam dosyası olarak yalnızca şablon bulundu. Mevcut canlı Firebase web anahtarı, canlı test parolası ve taranan yaygın kimlik bilgisi desenleri için eşleşme yok. `.env` Git tarafından dışlanıyor. |
+| Ortam ve gizlilik | `.env.example` dört boş web istemcisi alanı, emülatör seçeneği ve boş canlı test hesabı alanları içeriyor. `git rev-list --objects --all` ile erişilebilir 1.099 blob tarandı. Ortam dosyası olarak yalnızca şablon bulundu. Mevcut canlı Firebase web anahtarı, canlı test parolası ve taranan yaygın kimlik bilgisi desenleri için eşleşme yok. Ayrılmış `example.invalid` alanındaki örnek kullanıcı adı ve emülatörün yerel deneme bilgileri kasıtlı örnek veridir. `.env` Git tarafından dışlanıyor. |
 
 ## PDF Bölüm 7
 
@@ -34,20 +34,20 @@
 |---|---|
 | AI şeffaflığı | AGENTS.md teknoloji ve katman, isimlendirme, strict TS ve yasakları tanımlar. AI-LOG.md en az 10 anlamlı istem, araç ve doğrulama kaydı içerir. Günlükte doğrulama ve düzeltme adımları yer alır. |
 | Teslim belgeleri | README, örnek ortam dosyası, örnek JSON ve bir sayfalık kısa rapor mevcut. Demo 4:45, sessiz 1920×1080 MP4. Canlı mağaza ve güncel Nuxt projesi yedi ekranda yan yana gösterilir. Simüle alışveriş akışı yerel projede tam ekran kaydedildi. [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md). |
-| Git ve erişim | Denetim başlangıcında 79 yerel commit vardı ve 50 sınırı karşılanıyor. Uzak `main` ucu `1313ab8`, son teslim değişiklikleri yerelde. Öğretim üyesinin GitHub yetkisi doğrulanmadı. |
+| Git ve erişim | Teslim dalı 84 commitlik tabanı ve devamındaki bağımlılık yamasını içerir. 50 commit alt sınırı karşılanıyor. [GitHub teslim dalı](https://github.com/hasannsaka/kartal-yuvasi-web/tree/main). Öğretim üyesinin GitHub yetkisi doğrulanmadı. |
 | Öğretim üyesi ve savunma | Site onayı ve sözlü savunma repodan doğrulanamıyor. PDF’nin rubriği uygulandı; önerilen takvim ve isteğe bağlı bonuslar zorunlu teknik koşul olarak sayılmadı. |
 
 ## Çalıştırılan komutlar
 
 | Kontrol | Sonuç |
 |---|---|
-| `npm ci` | Geçti. Kurulum tamamlandı. npm, kullanım dışı bağımlılıklar ve kurulum betiği politikası uyarıları verdi. |
+| `npm ci` | Geçti. GitHub klonu, bekleyen bağımlılık commit’ine fast-forward edildi ve Node 24.24.0 ile sıfırdan kuruldu. npm kullanım dışı bağımlılık ve kurulum betiği uyarıları verdi. |
 | `npm test` | Geçti. 8 test, 0 hata. |
 | `npm run typecheck` | Geçti. |
-| `npm run build` ve `npm run generate` | İkisi de çıkış 0. Generate, 18 sayfa ve veri rotası üretti. Ürün işaretlemesi içeren statik ana sayfa ile SEO etiketli yedi bilgi sayfası dosya üzerinden doğrulandı. Paket boyutu ve Nitro cache-driver çözümleme uyarıları var. Üretim SSR sunucusu 4337 portunda açıldı. İlk HTML, Express üzerinden dokuz marka ve hesap rotasının CSR kabuğu doğrulandı. |
-| `npm run test:browser` | Geçti. Yerel Nuxt/Express, katalog, satın alma, SSG ve hata akışları. Görsel karşılaştırma yapılmadı. |
-| `npm run test:firebase -- --live` | Geçti. Canlı Firestore okuma/yazma izolasyonu, Auth ve örnek sipariş. Test sırasındaki `PERMISSION_DENIED` mesajları beklenen olumsuz senaryolardı. |
-| `npm audit --omit=dev` | 17 üretim bağımlılığı bildirimi (1 yüksek, 16 orta). Bu turda bağımlılık sürümleri değiştirilmedi. |
+| `npm run build` ve `npm run generate` | İkisi de çıkış 0. Generate, 18 sayfa ve veri rotası üretti. Ürün işaretlemesi içeren statik ana sayfa ile SEO etiketli yedi bilgi sayfası dosya üzerinden doğrulandı. Paket boyutu ve Nitro cache-driver çözümleme uyarıları var. Son temiz kurulumda üretim Nuxt sunucusu 4333 ve klondaki Express 4334 portunda çalıştırıldı. |
+| `npm run test:browser` | Geçti. Son üretim çıktısında mobil/tablet/masaüstü, hızlı önizleme, aramadan sipariş onayına alışveriş, SSG ve 404 geçti. Ek Chrome senaryosunda gecikme, HTTP 503 ve boş arama sonucu doğrulandı. |
+| `npm run test:firebase -- --live` | Temiz klonda geçti. Canlı ayarlar Git dışındaki yerel ortam dosyasından okutuldu. Auth, örnek sipariş ve Firestore okuma/yazma izolasyonu doğrulandı. Test sırasındaki `PERMISSION_DENIED` mesajları beklenen olumsuz senaryolardı. |
+| `npm audit --omit=dev` | Son bağımlılık denetiminde üretim ağacı 11 bildirim verdi (1 yüksek, 10 orta). Tam ağaçta 1 yüksek ve 23 orta bildirim kaldı. `8638e01` uyumlu Nitro yamasını içerir. |
 
 ## İletişim ve güncel video
 
@@ -60,4 +60,4 @@
 | Hedef site onayı, GitHub teslim erişimi ve savunma | Öğretim üyesi ve öğrenci tarafından doğrulanacak. |
 | Hedefin tüm güncel arayüzleri ve demo kanıtı | Tam eşleşme kanıtı yok. Güncel video canlı ana sayfa karşılaştırmasını ve çekirdek alışveriş akışını gösteriyor. |
 | Veri durumları | Tüm veri çeken ekranların ayrı yükleme/hata/boş durumları tek tek çalıştırılmadı. |
-| Bağımlılık bildirimleri | Üretim ağacında 1 yüksek ve 16 orta bildirim açık. |
+| Bağımlılık bildirimleri | Üretim ağacında 1 yüksek ve 10 orta bildirim açık. Yüksek `tar` bulgusunun yaması mevcut tüketicinin akış API’sini değiştiren ana sürümde. |

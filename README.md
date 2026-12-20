@@ -72,3 +72,5 @@ Katalog senaryoları ve statik ana sayfanın katalog verisiyle üretilmesi için
 [4 dakika 45 saniyelik sessiz demo](docs/demo-video.mp4) · [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
 
 [Son teknik kontrol](REQUIREMENTS_CHECKLIST.md) · [Önceki teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) · [148 adres ve marka sayımı](docs/KATALOG-TESLIM-SAYIMI.md) · [İlerleme](PROJECT_PROGRESS.md) · [Yapay zekâ günlüğü](AI-LOG.md)
+
+Bilinen teslim sınırları, hedef sitenin tüm güncel ekranlarıyla görsel eşdeğerlik ve tüm veri ekranlarında her durumun ayrı ayrı tarayıcıda doğrulanmasıdır. Teknik kanıtlar ve kalan bağımlılık bildirimleri [teslim kontrol listesinde](REQUIREMENTS_CHECKLIST.md) yer alır.

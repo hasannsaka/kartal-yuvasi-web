@@ -58,3 +58,7 @@ Araç Codex. Aşağıdaki istemler işin aşamalarını özetler. Git geçmişi,
 |---|---|---|
 | Chrome CDP, Vue ve Codex | Mağaza ve Seremoni iletişim sayfalarını ayır | İki canlı sayfada düzen incelendi. Ayrı Seremoni rotası ve ortak yerel doğrulama bileşeni eklendi. 390 ve 1440 px’de geçersiz ve geçerli form örnekleri çalıştırıldı. |
 | Chrome CDP, FFmpeg ve Codex | Canlı vitrinle yerel Nuxt projesinin yedi dakikalık demosunu hazırla | Önceki kayıt depo dışında yedeklendi. 31 çekim gerçek tarayıcı oturumundan alındı. Firebase parolası görüntü dışında kaldı. MP4 ve zaman kodlu anlatım birlikte hazırlandı. |
+
+## Son GitHub teslim kontrolü
+
+İstem, PDF gereksinimlerini son kez doğrulamayı ve güncel teslimi GitHub’a göndermeyi istedi. Codex yedi sayfayı kaynak envanteriyle karşılaştırdı. GitHub klonunda temiz kurulum, sekiz test, typecheck, generate, build, Chrome alışveriş senaryosu ve canlı Firebase testi geçti. Chrome’da geciktirilen arama, HTTP 503 ve boş sonuç ayrı ayrı sınandı. Kontrol listesi bu kanıtlarla güncellendi. Hedef sitenin tüm ekranları için görsel eşdeğerlik ve öğretim üyesi erişimi doğrulanamadı.
