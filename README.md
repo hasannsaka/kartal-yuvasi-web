@@ -6,7 +6,7 @@ Proje, Kartal Yuvası alışveriş akışını temel alır ve kategoriye göre g
 
 ## Öğretim üyesinin bilgisayarında çalıştırma
 
-[GitHub teslim deposunun `main` dalını](https://github.com/hasannsaka/kartal-atolye-web-yeni/tree/main) klonlayın veya teslim arşivini açın. Depoya erişim için yetkili bir GitHub hesabı gerekir. Proje kökünde Node.js **24 LTS** kullanın. Node.js 22 kullanılıyorsa en az 22.22 gerekir. Windows PowerShell’de gerekirse komutlarda `npm` yerine `npm.cmd` yazın.
+[GitHub teslim deposunun `main` dalını](https://github.com/hasannsaka/kartal-yuvasi-web/tree/main) klonlayın veya teslim arşivini açın. Depoya erişim için yetkili bir GitHub hesabı gerekir. Proje kökünde Node.js **24 LTS** kullanın. Node.js 22 kullanılıyorsa en az 22.22 gerekir. Windows PowerShell’de gerekirse komutlarda `npm` yerine `npm.cmd` yazın.
 
 ```sh
 npm ci

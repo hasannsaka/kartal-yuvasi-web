@@ -34,7 +34,7 @@
 |---|---|
 | AI şeffaflığı | AGENTS.md teknoloji ve katman, isimlendirme, strict TS ve yasakları tanımlar. AI-LOG.md en az 10 anlamlı istem, araç ve doğrulama kaydı içerir. Günlükte doğrulama ve düzeltme adımları yer alır. |
 | Teslim belgeleri | README, örnek ortam dosyası, örnek JSON ve bir sayfalık kısa rapor mevcut. Demo 4:45, sessiz 1920×1080 MP4. Canlı mağaza ve güncel Nuxt projesi yedi ekranda yan yana gösterilir. Simüle alışveriş akışı yerel projede tam ekran kaydedildi. [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md). |
-| Git ve erişim | Teslim dalı 50 commit alt sınırını karşılıyor. Kimlik doğrulanmış Git sorgusu [GitHub teslim dalına](https://github.com/hasannsaka/kartal-atolye-web-yeni/tree/main) erişti. Kimlik bilgisi kullanılmayan sorgu yetki istedi. Öğretim üyesinin GitHub hesabının erişimi ayrıca doğrulanmalı. |
+| Git ve erişim | Teslim dalı 50 commit alt sınırını karşılıyor. GitHub eski depo adını [güncel teslim dalına](https://github.com/hasannsaka/kartal-yuvasi-web/tree/main) yönlendiriyor. Kimlik doğrulanmış Git sorgusu gönderilen commit’i güncel adreste doğruladı. Oturumsuz sorgu yetki istedi. Öğretim üyesinin GitHub hesabının erişimi ayrıca doğrulanmalı. |
 | Öğretim üyesi ve savunma | Site onayı ve sözlü savunma repodan doğrulanamıyor. PDF’nin rubriği uygulandı; önerilen takvim ve isteğe bağlı bonuslar zorunlu teknik koşul olarak sayılmadı. |
 
 ## Çalıştırılan komutlar
