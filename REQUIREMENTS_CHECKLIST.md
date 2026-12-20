@@ -1,12 +1,52 @@
 # Teslim öncesi teknik kontrol
 
-Ödev belgesinin yedi sayfası ve son kontrol listesi Nuxt 3 teslim sürümüyle karşılaştırıldı. Güncel hedef sayfa ve pencere envanteri [kapsam denetiminde](docs/KAPSAM-DENETIMI.md). Aşağıdaki sürüm numaraları ve komut sonuçları önceki teslim denetiminin kaydıdır.
+## Güncel teslim durumu
 
-## PDF Bölüm 1–6
+Bu belge güncellemesinde kaynak dosyalar yeniden sayıldı ve `npm test` çalıştırıldı. Teslim dalı belge commit’iyle birlikte **96 commit** içerir.
+
+| Kalem | Doğrulanan sayı | Kaynak |
+|---|---:|---|
+| Sayfa dosyası | 33 | `pages/` altındaki `.vue` dosyaları |
+| Nuxt layout | 4 | `layouts/` |
+| Atom | 15 | `src/components/atoms/` |
+| Molekül | 27 | `src/components/molecules/` |
+| Organizma | 41 | `src/components/organisms/` |
+| Pinia store | 7 | `src/stores/` |
+| Composable | 8 | `composables/` ve `src/composables/` altında dörder dosya |
+| Middleware | 4 | `middleware/` |
+| Ürün | 261 | `server-api/data/products.json` |
+| Kategori | 18 | `server-api/data/categories.json` |
+| Marka | 9 | `server-api/data/brands.json` |
+| Express API ucu | 15 | `server-api/app.ts` içindeki GET tanımları |
+| Başarılı otomatik test | 14 | `npm test`, 0 hata |
+| Git commit | 96 | `git rev-list --count HEAD` |
+
+33 sayfa dosyası dinamik rotaların kaynak dosyalarını da içerir. Son çalışma zamanı denetiminde bu rotalardan üretilen 148 kategori adresi ve statik üretimin 20 HTML/veri rotası ayrı ölçüldü.
+
+### Teknik doğrulama ve teslim sınırları
+
+- Kod sürümü `4b7d246` için TypeScript, Nuxt üretim derlemesi, statik üretim, Chrome ve katalog denetimi geçti. Bu belge güncellemesinde otomatik test paketi yeniden çalıştırıldı.
+- Canlı `kartal-yuvasi-ders` projesindeki Firestore kural yayını sonrası kullanıcı izolasyonu yedi özel veri yolunda doğrulandı. Ürün yorumları herkese gösterilir. Uygulamadaki sekiz koleksiyon yolu `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`, `returns` ve `messages`.
+- Öğretim üyesinin hedef site onayı, depo erişimi ve sözlü savunma teslim aşamasında doğrulanır. Giriş gerektiren referans mağaza ekranlarının ve Seremoni iç sayfalarının tam görsel karşılaştırması kapsam denetiminde açık kalır. [Kapsam denetimi](docs/KAPSAM-DENETIMI.md)
+
+### Son uygulama denetimi - fiyat ve indirim (`4b7d246`)
+
+
+- 261 ürünün fiyatları Express, arama dizini ve vitrin kopyalarında karşılaştırıldı. KA-0001’in 619 TL ve KA-0005’in 919 TL eski fiyat alanları kendi güncel fiyatlarının altındaydı. Doğrulanamayan eski fiyatlar üç veri kaynağından da kaldırıldı. Güncel fiyatlar sırasıyla 1.850 TL ve 1.450 TL. Katalogda 52 gerçek indirimli ve 209 karşılaştırma fiyatı olmayan ürün var.
+- Katalog indirimi, geçerli eski fiyatla güncel fiyat arasındaki farkın eski fiyata bölünmesiyle hesaplanır. İndirim listesiyle fiyat bileşeni aynı kuralı kullanır. Forma kampanyası katalogdaki baskısız ürün tutarına uygulanır. Sipariş özeti ve kayıt aynı kuruş hesabını kullanır. Eski fiyatlı forma sepet satırları, ilgili katalog ürünüyle eşleştiğinde sepet yüklenirken düzeltilir. Kayıtlı siparişler kendi tutarını korur.
+- İki adet 1.850 TL deplasman forması, 650 TL/adet baskı, 1 TL hediye paketi, 1.000 TL hediye kartı ve 79 TL hızlı kargo içeren otomatik senaryoda kampanya indirimi 925 TL, ATOLYE10 indirimi 407,50 TL ve sipariş toplamı 4.747,50 TL çıktı.
+- 14 otomatik test ve TypeScript denetimi geçti. Üretim çıktısında Chrome, 52 indirimli kartın fiyat ve oranlarını API ile eşleştirdi. KA-0001’in fiyatı ana sayfa, kategori, arama, önizleme, detay, favoriler ve sepette aynıydı. İki ürün, kupon ve hızlı kargo içeren fiziksel sipariş 3.409 TL, kargosuz hediye kartı siparişi 1.000 TL ile onaylandı. Oturumlu akışlar yerel Firebase emülatöründe geçti.
+- Katalog denetiminde 148 kategori adresi, 9 marka ve 261 ürün galerisi doğrulandı. Nuxt üretim derlemesi ve statik üretim geçti. Statik üretim 20 sayfa ve veri rotası çıkardı.
+
+## Denetim arşivi
+
+Bu bölüm önceki sürümlerin sayımlarını ve o tarihte alınan test sonuçlarını saklar. 8 ve 9 testlik koşular, 29 sayfa gibi eski kaynak sayıları ve önceki bağımlılık taramaları kendi denetimlerine aittir.
+
+### PDF Bölüm 1–6
 
 | Gereksinim | Sonuç ve kanıt |
 |---|---|
-| Vue 3, Nuxt 3, Composition API, strict TypeScript | Nuxt 3.21.11 ve Pinia 4. Güncel AST taramasında 130 Vue dosyasının tamamı `script setup lang="ts"` kullandı. 56 TypeScript dosyasıyla birlikte taramada açık `any` bulunmadı. Ayrıca `types/commerce.ts` içinde 30 merkezi tip/arayüz. `tsconfig.json` ve `nuxt.config.ts` strict modu etkinleştiriyor. |
+| Vue 3, Nuxt 3, Composition API, strict TypeScript | Nuxt 3.21.11 ve Pinia 4. Bu denetimde taranan 130 Vue dosyasının tamamı `script setup lang="ts"` kullandı. 56 TypeScript dosyasıyla birlikte taramada açık `any` bulunmadı. Ayrıca `types/commerce.ts` içinde 30 merkezi tip/arayüz. `tsconfig.json` ve `nuxt.config.ts` strict modu etkinleştiriyor. |
 | Sayfa, yerleşim, yönlendirme | 29 dosya sayfası, dört Nuxt layout ve dört yerleşim bileşeni. Altı dinamik dosya, hesap ve ödeme altında iç içe rotalar. Dört middleware içinde giriş, konuk, dolu sepet ve eski rota korumaları. |
 | Atomic Design | 15 atom, 26 molecule ve 36 organism. Önceki AST taraması atom/molecule’de store/API bağımlılığı, ters bileşen içe aktarımı veya template katmanında doğrudan veri erişimi bulmadı. Örnekler `BaseIcon.vue`, `ProductActions.vue`, `AppFooter.vue` ve `MainTemplate.vue`. |
 | Pinia ve composable | Yedi store, sekiz composable. `src/stores/` altında auth, cart, favorites, catalog ve ui mevcut. |
@@ -18,7 +58,7 @@
 | Referans, kapsam ve etik | Yerel katalog, özgün örnek görseller ve simüle stok/kargo/ödeme kullanılır. Katalog veri akışı kaynakta yerel Express’e gider. Hedef sitenin tüm güncel ekranlarının ve birebir görsel benzerliğin doğrulanması bu teknik tura dahil değildi. Site onayı öğretim üyesine bağlı. |
 | Ortam ve gizlilik | `.env.example` dört boş web istemcisi alanı, emülatör seçeneği ve boş canlı test hesabı alanları içeriyor. `git rev-list --objects --all` ile erişilebilir 1.099 blob tarandı. Ortam dosyası olarak yalnızca şablon bulundu. Mevcut canlı Firebase web anahtarı, canlı test parolası ve taranan yaygın kimlik bilgisi desenleri için eşleşme yok. Ayrılmış `example.invalid` alanındaki örnek kullanıcı adı ve emülatörün yerel deneme bilgileri kasıtlı örnek veridir. `.env` Git tarafından dışlanıyor. |
 
-## PDF Bölüm 7
+### PDF Bölüm 7
 
 | Zorunlu grup | Kaynak ve test kanıtı |
 |---|---|
@@ -28,7 +68,7 @@
 | Bilgi | Hakkımızda, SSS, yardım, iletişim, çerez ve gizlilik bilgilendirmesi, iade koşulları ve üyelik/kullanım sözleşmesi. Gizlilik takma adı `/cerez-ve-gizlilik-politikasi`, çerez aydınlatmasına yönlenir. |
 | Sistem ve pencereler | Bilinmeyen rota HTTP 404, `error.vue` genel hata. Mini sepet, mobil menü, mobil filtre, adres ekleme/düzenleme, giriş modalı, hızlı önizleme ve toast mevcut. Tarayıcı senaryosu 404, genel hata ve alışveriş pencerelerini kontrol etti. Adres penceresi canlı hesap turunda ve önceki hesap senaryosunda kullanıldı. |
 
-## PDF Bölüm 8–11 ve teslim eki
+### PDF Bölüm 8–11 ve teslim eki
 
 | Kalem | Durum |
 |---|---|
@@ -37,7 +77,7 @@
 | Git ve erişim | Teslim dalı 50 commit alt sınırını karşılıyor. GitHub eski depo adını [güncel teslim dalına](https://github.com/hasannsaka/kartal-yuvasi-web/tree/main) yönlendiriyor. Kimlik doğrulanmış Git sorgusu gönderilen commit’i güncel adreste doğruladı. Oturumsuz sorgu yetki istedi. Öğretim üyesinin GitHub hesabının erişimi ayrıca doğrulanmalı. |
 | Öğretim üyesi ve savunma | Site onayı ve sözlü savunma repodan doğrulanamıyor. PDF’nin rubriği uygulandı; önerilen takvim ve isteğe bağlı bonuslar zorunlu teknik koşul olarak sayılmadı. |
 
-## Çalıştırılan komutlar
+### Önceki kurulum ve test sonuçları
 
 | Kontrol | Sonuç |
 |---|---|
@@ -49,11 +89,11 @@
 | `npm run test:firebase -- --live` | Temiz klonda geçti. Canlı ayarlar Git dışındaki yerel ortam dosyasından okutuldu. Auth, örnek sipariş ve Firestore okuma/yazma izolasyonu doğrulandı. Test sırasındaki `PERMISSION_DENIED` mesajları beklenen olumsuz senaryolardı. |
 | `npm audit --omit=dev` | Son bağımlılık denetiminde üretim ağacı 11 bildirim verdi (1 yüksek, 10 orta). Tam ağaçta 1 yüksek ve 23 orta bildirim kaldı. `8638e01` uyumlu Nitro yamasını içerir. |
 
-## İletişim ve güncel video
+### İletişim sayfalarının önceki doğrulaması
 
 `45e830f` ile `/seremoni/iletisim` ve `/iletisim` ayrı arayüzler sunuyor. 390 ve 1440 px Chrome testlerinde gerekli alan, hatalı girdi, geçerli yerel onay ve yatay taşma kontrol edildi. 8 otomatik test ve typecheck geçti.
 
-## Kalanlar
+### Önceki denetimdeki kalan maddeler
 
 | Konu | Durum |
 |---|---|
@@ -62,7 +102,7 @@
 | Veri durumları | Ana sayfa, kategori, arama, ürün ve benzer ürünler, marka ve kampanya verileri ile hesap listelerinde yükleme, hata ve boş sonuç ayrı gösterilir. Teslimattaki kayıtlı adres hatası, adresi elle girme akışını engellemez. |
 | Bağımlılık bildirimleri | Üretim ağacında 1 yüksek ve 10 orta bildirim açık. Yüksek `tar` bulgusunun yaması mevcut tüketicinin akış API’sini değiştiren ana sürümde. |
 
-## Kapsam düzeltmelerinin doğrulanması
+### Kapsam düzeltmelerinin doğrulanması
 
 | Denetim | Sonuç |
 |---|---|
@@ -72,14 +112,14 @@
 | Chrome | 390, 768, 1440 ve 1920 px, alışveriş akışı, hesap ekranları ve adres pencereleri geçti. Ana sayfa loading, boş yanıt, hata ve tekrar deneme senaryoları geçti. Hidrasyon ve konsol hatası kaydedilmedi. |
 | Firebase emülatörü | Örnek hesap/sipariş, kullanıcı izolasyonu ve geçici bir kullanıcıyla yeniden kimlik doğrulama ve şifre değiştirme geçti. |
 
-## Bölüm 7 son kontrolü
+### Bölüm 7 kapsam denetimi
 
 - Chrome senaryosu ana sayfa, arama, kategori filtreleri ve sayfalama, ürün detay ve galeri, marka liste ve detay, mağaza ve kampanya, sepetten sipariş onayına misafir alışverişi, giriş/kayıt/şifre sıfırlama, hesap bölümleri, statik bilgi sayfaları ve 404/genel hatayı kapsar.
 - Mini sepet, mobil menü ve filtre, giriş penceresi, hızlı önizleme, bildirim ve adres ekleme/düzenleme pencereleri çalıştırıldı. Emülatörde geçici adres ekleme, düzenleme ve silme, ürün yorumundan giriş sonrası ürüne dönüş ve favoriye ekleme/çıkarma kontrol edildi.
 - Yerel gezinmede 158 bağlantı başarılı yanıt verdi. Ek katalog denetiminde 148 kategori adresi, 9 marka ve 261 ürün galerisi doğrulandı. Örnek veriler, görseller, Firebase yapılandırması ve demo dosyası değişmedi.
 - Sekiz katalog isteğinin boş ve hatalı yanıtları yerel üretim HTML’inde doğrulandı. Chrome ana sayfada bekleme ve yeniden denemeyi de sınadı. Node 24 ile sekiz otomatik test, TypeScript denetimi, Nuxt derlemesi ve statik üretim geçti.
 
-## İade, kupon, mesaj ve hediye kartı doğrulaması
+### İade, kupon, mesaj ve hediye kartı doğrulaması
 
 | Kontrol | Sonuç |
 |---|---|
@@ -88,11 +128,3 @@
 | `npm run build` ve `npm run generate` | Üretim derlemesi ve 20 statik sayfa/veri rotasının üretimi geçti. |
 | Chrome ve üretim sunucusu | Misafir ve oturumlu fiziksel siparişler ile kargosuz hediye kartı siparişi onaya ulaştı. Kuponun reddi, uygulanması ve kayıtlı siparişte görünmesi doğrulandı. İade talebi oluşturuldu ve iptal edildi. Destek yanıtı açıldı ve okundu durumu sayfa yeniden açıldığında korundu. |
 | Yerel Auth ve Firestore emülatörleri | Örnek hesap ve sipariş oluşturuldu. Yeni koleksiyonların sahiplik kuralları, dijital siparişin kaydı ve dijital siparişe iade talebi açılmaması doğrulandı. |
-
-## Fiyat ve indirim denetimi
-
-- 261 ürünün fiyatları Express, arama dizini ve vitrin kopyalarında karşılaştırıldı. KA-0001’in 619 TL ve KA-0005’in 919 TL eski fiyat alanları kendi güncel fiyatlarının altındaydı. Doğrulanamayan eski fiyatlar üç veri kaynağından da kaldırıldı. Güncel fiyatlar sırasıyla 1.850 TL ve 1.450 TL. Katalogda 52 gerçek indirimli ve 209 karşılaştırma fiyatı olmayan ürün var.
-- Katalog indirimi, geçerli eski fiyatla güncel fiyat arasındaki farkın eski fiyata bölünmesiyle hesaplanır. İndirim listesiyle fiyat bileşeni aynı kuralı kullanır. Forma kampanyası katalogdaki baskısız ürün tutarına uygulanır. Sipariş özeti ve kayıt aynı kuruş hesabını kullanır. Eski fiyatlı forma sepet satırları, ilgili katalog ürünüyle eşleştiğinde sepet yüklenirken düzeltilir. Kayıtlı siparişler kendi tutarını korur.
-- İki adet 1.850 TL deplasman forması, 650 TL/adet baskı, 1 TL hediye paketi, 1.000 TL hediye kartı ve 79 TL hızlı kargo içeren otomatik senaryoda kampanya indirimi 925 TL, ATOLYE10 indirimi 407,50 TL ve sipariş toplamı 4.747,50 TL çıktı.
-- 14 otomatik test ve TypeScript denetimi geçti. Üretim çıktısında Chrome, 52 indirimli kartın fiyat ve oranlarını API ile eşleştirdi. KA-0001’in fiyatı ana sayfa, kategori, arama, önizleme, detay, favoriler ve sepette aynıydı. İki ürün, kupon ve hızlı kargo içeren fiziksel sipariş 3.409 TL, kargosuz hediye kartı siparişi 1.000 TL ile onaylandı. Oturumlu akışlar yerel Firebase emülatöründe geçti.
-- Katalog denetiminde 148 kategori adresi, 9 marka ve 261 ürün galerisi doğrulandı. Nuxt üretim derlemesi ve statik üretim geçti. Statik üretim 20 sayfa ve veri rotası çıkardı.

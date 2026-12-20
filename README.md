@@ -4,6 +4,20 @@ Bu site Yalova Üniversitesi Web Programlama dersi kapsamında hazırlanmış bi
 
 Proje, Kartal Yuvası alışveriş akışını temel alır ve kategoriye göre gezinme, forma kişiselleştirme, sepet, ödeme ve hesap etkileşimlerini örnekler. Kartal Atölye, katalogdaki dokuz örnek ürün markasından biridir. Katalogda yerel örnek metin ve görseller, satın almada simüle ödeme ve kargo kullanılır.
 
+## Güncel teslim durumu
+
+| Kapsam | Kaynak ve test sayıları |
+|---|---|
+| Sayfalar ve yönlendirme | 33 sayfa dosyası, 4 Nuxt layout, 4 middleware |
+| Atomic Design | 15 atom, 27 molekül, 41 organizma |
+| Durum ve ortak mantık | 7 Pinia store, 8 composable |
+| Katalog ve API | 261 ürün, 18 kategori, 9 marka, 15 Express GET ucu |
+| Doğrulama ve Git | 14 başarılı otomatik test, 0 hata, teslim dalında 96 commit |
+
+Sayfa sayısı `pages/` altındaki dosyaları ifade eder. Uçtan uca katalog denetimindeki 148 kategori adresi, dinamik rotaların açtığı sayfa örnekleridir. Fiyat denetiminde 52 geçerli indirim doğrulandı.
+
+Bu belge güncellemesinde kaynak sayıları ve `npm test` yeniden doğrulandı. TypeScript, üretim derlemesi, statik üretim ve Chrome sonuçları kod sürümü `4b7d246` üzerindeki son teknik denetime aittir. [Teslim kontrol listesi](REQUIREMENTS_CHECKLIST.md)
+
 ## Öğretim üyesinin bilgisayarında çalıştırma
 
 [GitHub teslim deposunun `main` dalını](https://github.com/hasannsaka/kartal-yuvasi-web/tree/main) klonlayın veya teslim arşivini açın. Depoya erişim için yetkili bir GitHub hesabı gerekir. Proje kökünde Node.js **24 LTS** kullanın. Node.js 22 kullanılıyorsa en az 22.22 gerekir. Windows PowerShell’de gerekirse komutlarda `npm` yerine `npm.cmd` yazın.
@@ -39,7 +53,7 @@ Teslim projesi `kartal-yuvasi-ders`, planı **Spark**, Firestore bölgesi **euro
 - Mesajlarım sayfasında örnek destek mesajı oluşturabilir, otomatik yanıtı açabilir ve okundu durumunu yeniden girişte görebilirsiniz.
 - Hediye kartında tutar, gönderen, alıcı, e-posta ve gönderim tarihi seçilir. Yalnızca dijital kart içeren siparişlerde fiziksel adres ve kargo gerekmez. E-posta teslimatı simüle edilir.
 
-Yeni hesap kayıtlarını ve dijital siparişi canlı Firebase’de kullanmak için güncel `firestore.rules` dosyasının ilgili projede yayımlanmış olması gerekir.
+İade, mesaj, kupon ve dijital sipariş kuralları canlı `kartal-yuvasi-ders` projesinde yayımlandı. Yayın sonrası kullanıcı izolasyonu geçici hesaplarla doğrulandı. [Teslim kontrol listesi](REQUIREMENTS_CHECKLIST.md)
 
 ## Sayfalar ve render modları
 
@@ -59,7 +73,7 @@ Kategori örnekleri `/erkek/mac-urunleri/forma`, `/kadin`, `/cocuk`, `/bebek`, `
 - `src/components/` atom, molecule, organism ve template katmanlarını içerir. `src/pages/` mevcut ekranları Nuxt rotalarında birleştirir.
 - `src/stores/` Pinia durumunu, `composables/` ve `src/composables/` tekrar kullanılan arayüz ve veri işlemlerini, `types/` ortak TypeScript sözleşmelerini içerir.
 - `server-api/` Express uygulamasını ve örnek katalog JSON dosyalarını içerir.
-- `plugins/firebase.client.ts` tarayıcıda Firebase başlatır. `firestore.rules` profil, sepet, favori, adres, sipariş ve yorum yazma izinlerini yönetir. Ürün yorumları herkese gösterilir.
+- `plugins/firebase.client.ts` tarayıcıda Firebase başlatır. `firestore.rules` profil, sepet, favori, adres, sipariş, iade, mesaj ve yorum izinlerini yönetir. Ürün yorumları herkese gösterilir.
 
 ## Doğrulama
 
