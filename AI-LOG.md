@@ -76,3 +76,11 @@ Codex, görünür mağaza bağlantılarını, giriş penceresini ve boş mini se
 Kullanıcı, KA-0001 için görünen negatif oranın kaynağını bulmayı, 261 ürünü taramayı ve kuponlu siparişi doğrulamayı istedi. Codex, KA-0001 ve KA-0005 için güncel fiyatın altında kalan eski fiyatları Express verisi, vitrin kopyaları ve arama dizininde buldu. Fiyat geçmişini doğrulayan bir kaynak bulunmadığı için iki eski fiyat kaldırıldı. Ortak indirim hesabı liste, önizleme, detay ve indirim uçlarına bağlandı.
 
 Forma tasarımcısının ve sepet kampanyasının katalog dışındaki eski sabit fiyatlara dayandığı da görüldü. Tasarımcı katalog fiyatını, kampanya ürünün baskı öncesi tutarını kullanır. Bilinen eski forma fiyatları, ürünle eşleşen sepet satırı yeniden açıldığında güncellenir. Kupon, kampanya sonrası uygun ürün tutarına uygulanır. Regresyon testlerine negatif, sıfır ve geçersiz fiyatlar ile adet, baskı, hediye kartı, paket ve kargo hesapları eklendi.
+
+## Sözlü anlatım videosu (v3)
+
+Hasan Saka'nın isteğiyle Codex, yalnızca Ses8 kaydını yerel olarak zaman kodlarına ayırdı. Tekrarları ve uzun sessizlikleri kısalttı. Konuşma hızı değişmedi ve yapay ses kullanılmadı.
+
+Çekimde `edeb6d4` sürümü yerel Firebase emülatörleriyle çalıştırıldı. Chrome'da örnek alışveriş ve hesap işlemleri için fare hareketleri, tıklamalar, kaydırma ve karakter girişi otomatikleştirildi. Kayıtta Windows'un standart ok imleci, tarayıcıya gönderilen fare konumlarına göre gösterildi. VS Code dosyaları komut satırından açıldı. Ekran kayıtları konuşma zamanlarına göre kesildi. Bu gösterim otomasyonla hazırlanmıştır. Canlı sipariş veya ödeme yapılmadı.
+
+Bu çekim için yeniden çalıştırılan `npm test` sonucunda 14 test geçti, hata sayısı 0 oldu. TypeScript, build ve generate sonuçları önceki teknik denetime aittir.
