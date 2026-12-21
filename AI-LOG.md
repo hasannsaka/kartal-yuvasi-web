@@ -84,3 +84,9 @@ Hasan Saka'nın isteğiyle Codex, yalnızca Ses8 kaydını yerel olarak zaman ko
 Çekimde `edeb6d4` sürümü yerel Firebase emülatörleriyle çalıştırıldı. Chrome'da örnek alışveriş ve hesap işlemleri için fare hareketleri, tıklamalar, kaydırma ve karakter girişi otomatikleştirildi. Kayıtta Windows'un standart ok imleci, tarayıcıya gönderilen fare konumlarına göre gösterildi. VS Code dosyaları komut satırından açıldı. Ekran kayıtları konuşma zamanlarına göre kesildi. Bu gösterim otomasyonla hazırlanmıştır. Canlı sipariş veya ödeme yapılmadı.
 
 Bu çekim için yeniden çalıştırılan `npm test` sonucunda 14 test geçti, hata sayısı 0 oldu. TypeScript, build ve generate sonuçları önceki teknik denetime aittir.
+
+## Son teslim denetimi
+
+İstem, iki videoyu ve alışveriş akışlarını koruyarak sayfa başlıklarını, kullanım koşullarını, güncelliğini yitiren metinleri ve teslim belgelerini düzeltmekti. Codex, sayfa bazında tanımlanan başlıkların sabit Nuxt şablonu yüzünden HTML’e yansımadığını doğruladı. Şablon düzeltildi, hareket azaltma tercihine uyan bir giriş efekti eklendi ve bilgi metinleri form alanlarıyla karşılaştırıldı.
+
+14 test, typecheck, build, generate ve Chrome konuk senaryoları geçti. Üretilen 10 HTML başlığı ve 8 yerel sunucu yanıtı kontrol edildi. Sözlü anlatımdaki 96 commit bilgisi çekim sürümüne aittir. İki video da korundu. Bu turda elle yapılan ayrı bir kod düzeltmesi bildirilmedi.

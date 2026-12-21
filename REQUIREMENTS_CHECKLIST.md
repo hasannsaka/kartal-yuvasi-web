@@ -2,7 +2,7 @@
 
 ## Güncel teslim durumu
 
-Bu belge güncellemesinde kaynak dosyalar yeniden sayıldı ve `npm test` çalıştırıldı. Teslim dalı belge commit’iyle birlikte **96 commit** içerir.
+Teslim dalı son belge güncellemesiyle **100 commit** içerir. Sözlü anlatımın 06:40 civarında belirtilen 96 commit, çekimdeki `edeb6d4` sürümüne aittir. 04:45 süren karşılaştırmalı demo ve 07:55 süren sözlü anlatım ayrı teslimlerdir.
 
 | Kalem | Doğrulanan sayı | Kaynak |
 |---|---:|---|
@@ -19,17 +19,22 @@ Bu belge güncellemesinde kaynak dosyalar yeniden sayıldı ve `npm test` çalı
 | Marka | 9 | `server-api/data/brands.json` |
 | Express API ucu | 15 | `server-api/app.ts` içindeki GET tanımları |
 | Başarılı otomatik test | 14 | `npm test`, 0 hata |
-| Git commit | 96 | `git rev-list --count HEAD` |
+| Merkezi tip ve arayüz | 34 | `types/` altında type ve interface tanımları |
+| Statik bilgi ve yardım adresi | 9 | `nuxt.config.ts` içindeki staticPages |
+| Git commit | 100 | `git rev-list --count HEAD` |
 
-33 sayfa dosyası dinamik rotaların kaynak dosyalarını da içerir. Son çalışma zamanı denetiminde bu rotalardan üretilen 148 kategori adresi ve statik üretimin 20 HTML/veri rotası ayrı ölçüldü.
+33 sayfa dosyası dinamik rotaları da kapsar. `/kullanim-kosullari` mevcut `pages/[article].vue` ile sunulur. Son statik üretimde ana sayfa ve dokuz bilgi sayfası için HTML ve veri dosyaları dahil 22 rota üretildi. Önceki katalog denetimindeki 148 kategori adresi ayrı bir ölçümdür.
 
 ### Teknik doğrulama ve teslim sınırları
 
-- Kod sürümü `4b7d246` için TypeScript, Nuxt üretim derlemesi, statik üretim, Chrome ve katalog denetimi geçti. Bu belge güncellemesinde otomatik test paketi yeniden çalıştırıldı.
-- Canlı `kartal-yuvasi-ders` projesindeki Firestore kural yayını sonrası kullanıcı izolasyonu yedi özel veri yolunda doğrulandı. Ürün yorumları herkese gösterilir. Uygulamadaki sekiz koleksiyon yolu `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`, `returns` ve `messages`.
+- `npm test` 14/14 geçti. `npm run typecheck`, `npm run build` ve `npm run generate` başarıyla tamamlandı. Paket boyutu, Nitro önbellek modülü ve Windows sembolik bağlantılarıyla ilgili derleme uyarıları görüldü.
+- Üretilen 10 HTML sayfasının başlığı benzersiz. Ana sayfa, arama, kategori, ürün, kampanya, markalar, hediye kartı aydınlatma ve kullanım koşulları adreslerinde HTML başlığı ile Open Graph başlığı karşılaştırıldı.
+- `npm run test:browser` üretim sunucusunda geçti. Mobil, tablet, masaüstü, hızlı önizleme, arama, sepet, kuponlu sipariş, dijital hediye kartı, hata ekranları ve hidrasyon denetlendi. Bu turda Firebase hesap senaryoları yeniden çalıştırılmadı.
+- Sayfa girişinde 120 ms opaklık geçişi var. Hareket azaltma tercihi etkinse geçiş uygulanmaz. Kullanım koşulları yardım menüsünde ve üyelik sözleşmesinde yer alır. Hediye kartı, teslimat, üyelik, iletişim ve iade açıklamaları güncellendi.
+- Önceki denetimde canlı `kartal-yuvasi-ders` projesindeki Firestore kural yayını sonrası kullanıcı izolasyonu yedi özel veri yolunda doğrulandı. Ürün yorumları herkese gösterilir. Uygulamadaki sekiz koleksiyon yolu `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`, `returns` ve `messages`.
 - Öğretim üyesinin hedef site onayı, depo erişimi ve sözlü savunma teslim aşamasında doğrulanır. Giriş gerektiren referans mağaza ekranlarının ve Seremoni iç sayfalarının tam görsel karşılaştırması kapsam denetiminde açık kalır. [Kapsam denetimi](docs/KAPSAM-DENETIMI.md)
 
-### Son uygulama denetimi - fiyat ve indirim (`4b7d246`)
+### Önceki uygulama denetimi - fiyat ve indirim (`4b7d246`)
 
 
 - 261 ürünün fiyatları Express, arama dizini ve vitrin kopyalarında karşılaştırıldı. KA-0001’in 619 TL ve KA-0005’in 919 TL eski fiyat alanları kendi güncel fiyatlarının altındaydı. Doğrulanamayan eski fiyatlar üç veri kaynağından da kaldırıldı. Güncel fiyatlar sırasıyla 1.850 TL ve 1.450 TL. Katalogda 52 gerçek indirimli ve 209 karşılaştırma fiyatı olmayan ürün var.

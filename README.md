@@ -4,6 +4,10 @@ Bu site Yalova Üniversitesi Web Programlama dersi kapsamında hazırlanmış bi
 
 Proje, Kartal Yuvası alışveriş akışını temel alır ve kategoriye göre gezinme, forma kişiselleştirme, sepet, ödeme ve hesap etkileşimlerini örnekler. Kartal Atölye, katalogdaki dokuz örnek ürün markasından biridir. Katalogda yerel örnek metin ve görseller, satın almada simüle ödeme ve kargo kullanılır.
 
+## Neden Kartal Yuvası?
+
+Kartal Yuvası’nı kategori filtreleri, forma kişiselleştirme ve çok adımlı sipariş sürecini aynı projede çalışabilmek için seçtim. Özellikle forma baskısı, kullanıcının ürün sayfasında yaptığı seçimin sepete ve sipariş toplamına nasıl yansıdığını incelememe olanak verdi.
+
 ## Güncel teslim durumu
 
 | Kapsam | Kaynak ve test sayıları |
@@ -12,11 +16,11 @@ Proje, Kartal Yuvası alışveriş akışını temel alır ve kategoriye göre g
 | Atomic Design | 15 atom, 27 molekül, 41 organizma |
 | Durum ve ortak mantık | 7 Pinia store, 8 composable |
 | Katalog ve API | 261 ürün, 18 kategori, 9 marka, 15 Express GET ucu |
-| Doğrulama ve Git | 14 başarılı otomatik test, 0 hata, teslim dalında 96 commit |
+| Doğrulama ve Git | 14 başarılı otomatik test, 0 hata, teslim dalında 100 commit |
 
 Sayfa sayısı `pages/` altındaki dosyaları ifade eder. Uçtan uca katalog denetimindeki 148 kategori adresi, dinamik rotaların açtığı sayfa örnekleridir. Fiyat denetiminde 52 geçerli indirim doğrulandı.
 
-Bu belge güncellemesinde kaynak sayıları ve `npm test` yeniden doğrulandı. TypeScript, üretim derlemesi, statik üretim ve Chrome sonuçları kod sürümü `4b7d246` üzerindeki son teknik denetime aittir. [Teslim kontrol listesi](REQUIREMENTS_CHECKLIST.md)
+Son kontrolde 14 test, TypeScript denetimi, üretim derlemesi, statik üretim ve Chrome konuk alışveriş senaryoları geçti. Dokuz statik sayfanın ve ana sayfanın HTML başlıkları ayrı ayrı doğrulandı. [Teslim kontrol listesi](REQUIREMENTS_CHECKLIST.md)
 
 ## Öğretim üyesinin bilgisayarında çalıştırma
 
@@ -61,7 +65,7 @@ Teslim projesi `kartal-yuvasi-ders`, planı **Spark**, Firestore bölgesi **euro
 |---|---|---|
 | SSR | `/`, `/arama`, `/:category/:section?/:item?`, `/urunler/:slug`, `/markalar`, `/markalar/:slug`, `/kampanyalar`, `/satis-noktalarimiz` | Katalog ve mağaza içeriği ilk HTML'de bulunur. Fiyat ve arama sonuçları istek sırasında yüklenir. |
 | SSR | `/hediye-karti`, `/seremoni`, `/seremoni/iletisim`, `/siparis-takip`, diğer tanınan bilgi makaleleri, 404 | Açıklamaları doğrudan açılabilir ve paylaşılabilir kılar. Tarayıcıya bağlı etkileşimler hidrasyondan sonra çalışır. |
-| SSG | `/hakkimizda`, `/sikca-sorulan-sorular`, `/iletisim`, `/gizlilik-politikasi`, `/cerez-aydinlatma-metni`, `/iptal-ve-iade-kosullari`, `/uyelik-sozlesmesi`, `/destek` | Seyrek değişen yardım içeriği statik HTML olarak hazırlanır. |
+| SSG | `/hakkimizda`, `/sikca-sorulan-sorular`, `/iletisim`, `/gizlilik-politikasi`, `/cerez-aydinlatma-metni`, `/iptal-ve-iade-kosullari`, `/uyelik-sozlesmesi`, `/kullanim-kosullari`, `/destek` | Seyrek değişen yardım içeriği statik HTML olarak hazırlanır. |
 | CSR | `/c/cart-summary`, `/c/delivery`, `/c/payment`, `/c/order-summary`, `/giris`, `/kayit`, `/sifremi-unuttum` | Sepet ve kimlik akışları tarayıcı oturumuna bağlıdır. |
 | CSR | `/hesabim`, `/hesabim/profil`, `/hesabim/adresler`, `/hesabim/favoriler`, `/hesabim/siparisler`, `/hesabim/siparisler/:id`, `/hesabim/yorumlar`, `/hesabim/iadeler`, `/hesabim/kuponlar`, `/hesabim/mesajlar`, `/hesabim/sifre-degistir` | Hesap verileri Firebase kimliğiyle istemcide alınır. |
 
@@ -93,6 +97,8 @@ Katalog senaryoları ve statik ana sayfanın katalog verisiyle üretilmesi için
 Önceki projenin gezinme yapısı, sepeti ve ana sayfa yerleşimi korunarak görseller, marka adları ve katalog verileri örnek içerikle uyarlanmıştır. Canlı mağazanın ana gezinmesi ve açılır panelleri görsel referans olarak tarayıcıdan incelendi. Öğretim üyesi onayı, uzak depo erişimi ve sözlü savunma kullanıcı tarafından tamamlanır.
 
 [4 dakika 45 saniyelik sessiz demo](docs/demo-video.mp4) · [Zaman kodlu anlatım](docs/VIDEO-ANLATIMI.md) · [Kısa proje raporu](docs/kisa-proje-raporu.pdf)
+
+Ayrı teslim edilen 7 dakika 55 saniyelik sözlü anlatım, çekim sırasındaki `edeb6d4` sürümünü (96 commit) gösterir. Sonraki dört commit video hazırlama kaydını, sayfa başlıklarını ve geçişini, bilgilendirme içeriklerini ve teslim belgelerini kapsar. Kullanım koşulları mevcut dinamik bilgi sayfasıyla sunulduğu için sayfa dosyası sayısı değişmedi.
 
 [Son teknik kontrol](REQUIREMENTS_CHECKLIST.md) · [Önceki teslim öz değerlendirmesi](docs/TESLIM-OZ-DEGERLENDIRME.md) · [148 adres ve marka sayımı](docs/KATALOG-TESLIM-SAYIMI.md) · [İlerleme](PROJECT_PROGRESS.md) · [Yapay zekâ günlüğü](AI-LOG.md)
 
