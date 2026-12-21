@@ -2,7 +2,7 @@ import { catalogCategories } from './src/data/categories'
 import { accountAndServiceRedirects } from './src/data/serviceNavigation'
 import { siteTitle } from './src/data/siteIdentity'
 
-const staticPages = ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/gizlilik-politikasi', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/destek']
+const staticPages = ['/hakkimizda', '/sikca-sorulan-sorular', '/iletisim', '/gizlilik-politikasi', '/cerez-aydinlatma-metni', '/iptal-ve-iade-kosullari', '/uyelik-sozlesmesi', '/kullanim-kosullari', '/destek']
 const categoryPages = catalogCategories.filter(category => !category.routeName)
   .flatMap(({ slug }) => ['/' + slug, '/' + slug + '/**'])
 const serverPages = [

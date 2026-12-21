@@ -27,6 +27,7 @@ export const directoryNavigation = {
       ...[
         ['Cayma Formu', 'cayma-formu'], ['İş Başvuru Formu', 'is-basvuru-formu'],
         ['Mesafeli Satış Sözleşmesi', 'mesafeli-satis-sozlesmesi'], ['Üyelik Sözleşmesi', 'uyelik-sozlesmesi'],
+        ['Kullanım Koşulları', 'kullanim-kosullari'],
         ['İptal ve İade Koşulları', 'iptal-ve-iade-kosullari'], ['Tüketici Hakları', 'tuketici-haklari'],
         ['Korsan İhbar', 'korsan-ihbar'], ['Franchise Başvurusu', 'franchise-basvuru-formu'],
         ['Yurt Dışına Kargo', 'yurt-disi-kargo-secenegi']
@@ -92,7 +93,7 @@ export const privacyNotices: Record<string, [string, string]> = {
 export const articleSlugs = [
   'hakkimizda', 'sikca-sorulan-sorular', 'iletisim', 'mesafeli-satis-sozlesmesi',
   'iptal-ve-iade-kosullari', 'cayma-formu', 'korsan-ihbar', 'franchise-basvuru-formu',
-  'yurt-disi-kargo-secenegi', 'uyelik-sozlesmesi', 'guvenlik', 'gizlilik-politikasi', 'cerez-tercihleri', 'tuketici-haklari',
+  'yurt-disi-kargo-secenegi', 'uyelik-sozlesmesi', 'kullanim-kosullari', 'guvenlik', 'gizlilik-politikasi', 'cerez-tercihleri', 'tuketici-haklari',
   'is-basvuru-formu', 'sifremi-unuttum', 'msue-hakkinda-yonetmelik', 'katalog', 'kampanyalar',
   ...Object.keys(privacyNotices)
 ]
