@@ -4,6 +4,16 @@
   box-sizing: border-box;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter-active {
+    transition: opacity 120ms ease-out;
+  }
+
+  .page-enter-from {
+    opacity: 0.94;
+  }
+}
+
 html {
   scrollbar-width: thin;
   scrollbar-color: #898989 transparent;

@@ -19,7 +19,8 @@ export default defineNuxtConfig({
   typescript: { strict: true },
   components: false,
   app: {
-    head: { htmlAttrs: { lang: 'tr' }, title: siteTitle, titleTemplate: siteTitle }
+    pageTransition: { name: 'page', mode: 'out-in' },
+    head: { htmlAttrs: { lang: 'tr' }, titleTemplate: '%s · ' + siteTitle }
   },
   routeRules: {
     ...Object.fromEntries(serverPages.map(path => [path, { ssr: true }])),
